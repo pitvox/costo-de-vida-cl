@@ -1,0 +1,63 @@
+name: Precios por región (material para empresas, manual)
+
+# Corre precios_regiones.py e informe_regional.py y deja el resultado como
+# artifact de 7 días: por región, los precios al consumidor por semana y por
+# tipo de punto de venta (JSON y CSV) y el informe en HTML. No publica nada, no
+# toca el sitio, no hace commit y no escribe en la carpeta que copia el deploy:
+# es material para ventas.
+#
+# Este repositorio es público y sus artifacts los puede bajar cualquier persona
+# con cuenta de GitHub mientras duran. Por eso aquí se arma solo el material
+# general de cada región, con datos abiertos de ODEPA (CC BY 4.0). El informe de
+# un pedido (una lista de productos) se arma en un computador propio, nunca
+# aquí, y el nombre de un cliente no va en ninguna parte del repositorio.
+#
+# Solo precios al consumidor. Los precios al por mayor no se arman aquí: la
+# guardia de sus tests no deja que un workflow los toque mientras el dueño no
+# decida otra cosa. Se suman en un computador propio.
+
+on:
+  workflow_dispatch:
+    inputs:
+      regiones:
+        description: "ID region de ODEPA separados por coma (vacío: todas)"
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  regiones:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - name: Clonar repo
+        uses: actions/checkout@v7
+
+      - name: Instalar Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias
+        run: pip install pandas numpy requests pytest
+
+      - name: Tests
+        run: python -m pytest -q tests/test_precios_regiones.py tests/test_informe_regional.py
+
+      - name: Precios por región y tipo de punto
+        env:
+          BCCH_USER: ${{ secrets.BCCH_USER }}
+          BCCH_PASS: ${{ secrets.BCCH_PASS }}
+          REGIONES: ${{ inputs.regiones }}
+        run: python -u precios_regiones.py --regiones "$REGIONES"
+
+      - name: Informe de cada región
+        run: python informe_regional.py
+
+      - name: Subir el resultado
+        uses: actions/upload-artifact@v7
+        with:
+          name: regiones
+          path: empresas/
+          retention-days: 7

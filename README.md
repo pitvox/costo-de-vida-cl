@@ -74,6 +74,30 @@ Los tests (`tests/test_mayoristas.py`) corren sin red sobre `tests/muestra_mayor
 
 **Atribución:** datos de ODEPA, Oficina de Estudios y Políticas Agrarias, [Precios mayoristas de frutas y hortalizas](https://datos.odepa.gob.cl/dataset/precios-mayoristas-de-frutas-y-hortalizas), bajo licencia [Creative Commons Atribución 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es) ([términos del portal](https://datos.odepa.gob.cl/manual/terminos-y-condiciones.pdf)). `datos/mayoristas.json` es elaboración propia sobre esos datos, modificados: solo la Región Metropolitana, precio por kilo o por unidad, filas descartadas y promedios por semana. ODEPA no hizo ni revisó este procesamiento. `tests/muestra_mayoristas.csv` es un extracto sin cambios.
 
+## Precios por región para empresas (`precios_regiones.py` e `informe_regional.py`, aparte del sitio)
+
+Material para empresas: precios al consumidor por región y por tipo de punto de venta, precios mayoristas por mercado y un informe en HTML por región. Corre aparte del sitio. `build_site.py` no lo lee, el deploy no copia su salida (`empresas/`, en `.gitignore`) y nada de esto llega a carestia.cl. En el sitio público solo se muestra la Región Metropolitana; mostrar otras regiones ahí es una decisión aparte, que estos scripts no toman.
+
+- **La misma vara de la RM:** el total de cada producto en cada región sale de `indices.series_productos` sobre las filas de esa región, la misma función que arma el catálogo del sitio, con sus compuertas: la unidad leída con certeza, los tipos de punto estables, la banda de limpieza y el mínimo de 3 puntos de venta por semana. Un producto con dos puntos de venta en una región no se muestra. `indices.py` no se modifica.
+- **Por tipo de punto:** supermercado, feria libre, carnicería y los demás, con `indices.por_tipo`. Un tipo muestra una semana solo si ese tipo tuvo al menos 3 puntos de venta en la región y el total se publica esa semana. No se rellena.
+- **Alarma:** antes de escribir, el total se vuelve a calcular con las filas del desglose y tiene que dar lo mismo, peso por peso, que `series_productos`. Si no cuadra, el script se detiene.
+- **Pesos:** cada serie va en pesos de cada fecha y en pesos de hoy. Sin credenciales del Banco Central, `--sitio indices.json` saca el IPC del `indices.json` publicado y revisa que la RM armada aquí cuadre con el sitio.
+- **Mayoristas (`--mayoristas`):** cada mercado se arma por separado con `mayoristas.armar` y su mínimo de 52 semanas. Para eso `mayoristas.leer_csv` y `mayoristas.cargar` aceptan la región (por omisión siguen leyendo solo la RM, y `datos/mayoristas.json` no cambia). El precio mayorista mezcla variedades, calidades y orígenes: no es el mismo producto que se mide al consumidor.
+- **El informe:** un solo archivo HTML por región con la tabla de la semana, el gráfico de cada producto (total, tipos de punto y mercado mayorista) y el promedio de cada mes, más un CSV. Los gráficos son Lightweight Charts, que va dentro del archivo (se baja una vez del registro de npm y se revisa su sha256). Los colores se leen de `CSS_BASE` de `build_site.py`. El texto describe precios y diferencias; no recomienda dónde comprar.
+- **Clientes:** el repositorio es público. El nombre de un cliente no va en el código, los commits ni los logs, y la lista de productos de un pedido se pasa por la línea de comandos o en un archivo fuera del repositorio. El workflow `regiones.yml` es manual y arma solo el material general de cada región, sin mayoristas: los artifacts de un repositorio público los puede bajar cualquier persona con cuenta de GitHub mientras duran.
+
+```bash
+pip install pandas numpy requests
+python precios_regiones.py --mayoristas          # empresas/region_<id>.json, uno por región
+python precios_regiones.py --regiones 8,9        # solo Biobío y La Araucanía
+python informe_regional.py                       # empresas/informe_region_<id>.html y su CSV
+python informe_regional.py --region 8 --pedido ../pedido.txt --nombre pedido
+```
+
+Los tests (`tests/test_precios_regiones.py` y `tests/test_informe_regional.py`) corren sin red. El diagnóstico que llevó a esto está en `analisis/regiones/informe.md`.
+
+**Atribución:** datos de ODEPA, Oficina de Estudios y Políticas Agrarias, [Precios al consumidor](https://datos.odepa.gob.cl) y [Precios mayoristas de frutas y hortalizas](https://datos.odepa.gob.cl/dataset/precios-mayoristas-de-frutas-y-hortalizas), bajo licencia [Creative Commons Atribución 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es). Lo que escriben estos scripts es elaboración propia sobre esos datos, modificados: precio por kilo, litro o unidad, promedio por semana, por región y por tipo de punto, sin las semanas con error de captura o con menos de 3 puntos de venta. ODEPA no hizo ni revisó este procesamiento. Gráficos del informe: TradingView Lightweight Charts™ (licencia Apache 2.0).
+
 ## Deslinde
 
 Información de consumo con fines informativos. No constituye asesoría ni recomendación de inversión. Los datos provienen de fuentes públicas de terceros y pueden contener errores o cambios de metodología.
