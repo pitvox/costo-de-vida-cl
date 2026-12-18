@@ -1,0 +1,14 @@
+idr,region,mercado,desde,hasta,filas,productos,semanas,filas_2026,productos_2026,semanas_2026,dias_por_semana_2026
+10,Región de Los Lagos,Feria Lagunitas de Puerto Montt,2014-09-15,2026-12-11,127532,65,634,9696.0,55.0,47.0,4.7
+13,Región Metropolitana de Santiago,Mapocho venta directa de Santiago,1994-03-01,2026-12-10,87957,53,1711,1174.0,9.0,50.0,4.7
+13,Región Metropolitana de Santiago,Mercado Mayorista Lo Valledor de Santiago,1994-03-01,2026-12-11,1434686,79,1711,42026.0,68.0,50.0,4.8
+13,Región Metropolitana de Santiago,Vega Central Mapocho de Santiago,1994-03-01,2026-12-11,853757,79,1711,25983.0,70.0,50.0,4.8
+13,Región Metropolitana de Santiago,Vega poniente de Santiago,1994-03-01,2011-12-30,339425,60,931,,,,
+15,Región de Arica y Parinacota,Agrícola del Norte S.A. de Arica,2014-11-10,2026-12-11,82725,69,626,5368.0,64.0,50.0,4.8
+16,Región de Ñuble,Terminal Hortofrutícola Agro Chillán,2014-11-10,2026-12-11,133994,65,627,11300.0,62.0,50.0,4.7
+4,Región de Coquimbo,Comercializadora del Agro de Limarí,2014-07-08,2026-12-09,57137,32,640,4850.0,26.0,48.0,2.0
+4,Región de Coquimbo,Terminal La Palmera de La Serena,2014-06-04,2026-12-11,226906,68,650,17142.0,58.0,50.0,4.7
+5,Región de Valparaíso,Femacal de La Calera,2014-06-06,2026-12-11,314446,72,654,20512.0,60.0,50.0,4.8
+7,Región del Maule,Macroferia Regional de Talca,2013-07-30,2026-12-11,174806,68,697,11200.0,50.0,50.0,4.8
+8,Región del Biobío,Vega Monumental Concepción,2013-07-30,2026-12-11,111811,66,694,9304.0,61.0,50.0,3.8
+9,Región de La Araucanía,Vega Modelo de Temuco,2014-09-15,2026-12-11,242947,78,639,20603.0,74.0,50.0,4.8

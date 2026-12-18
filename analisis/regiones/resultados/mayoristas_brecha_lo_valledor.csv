@@ -1,0 +1,172 @@
+mercado,slug,semanas_52,precio_mercado,precio_lo_valledor,brecha_pct,pct_semanas_mas_caro,mismo_signo_2022_2026
+Feria Lagunitas de Puerto Montt,ajo,48,2107,1460,44.3,100,True
+Feria Lagunitas de Puerto Montt,aji,45,2782,2002,39.0,87,True
+Feria Lagunitas de Puerto Montt,cebolla,48,855,536,59.6,100,True
+Feria Lagunitas de Puerto Montt,frutilla,27,1833,1132,62.0,100,True
+Feria Lagunitas de Puerto Montt,haba,26,789,398,98.2,100,True
+Feria Lagunitas de Puerto Montt,kiwi,29,1441,1266,13.9,66,True
+Feria Lagunitas de Puerto Montt,limon,48,941,477,97.3,100,True
+Feria Lagunitas de Puerto Montt,mandarina,35,969,813,19.2,66,True
+Feria Lagunitas de Puerto Montt,mango,48,3224,2495,29.3,100,True
+Feria Lagunitas de Puerto Montt,manzana,47,1270,727,74.6,100,True
+Feria Lagunitas de Puerto Montt,naranja,48,1077,558,92.8,100,True
+Feria Lagunitas de Puerto Montt,palta,48,4493,2836,58.4,100,True
+Feria Lagunitas de Puerto Montt,papa,48,531,522,1.7,48,True
+Feria Lagunitas de Puerto Montt,pera,47,1240,676,83.5,100,True
+Feria Lagunitas de Puerto Montt,pimiento,48,1974,1270,55.4,100,True
+Feria Lagunitas de Puerto Montt,platano,48,1292,961,34.4,100,True
+Feria Lagunitas de Puerto Montt,poroto_verde,38,1653,1243,33.0,97,True
+Feria Lagunitas de Puerto Montt,tomate,48,1316,802,64.2,100,True
+Feria Lagunitas de Puerto Montt,uva,30,1833,1395,31.4,97,True
+Feria Lagunitas de Puerto Montt,zanahoria,48,814,488,66.8,100,True
+Feria Lagunitas de Puerto Montt,zapallo,48,1078,781,38.0,90,True
+Agrícola del Norte S.A. de Arica,aji,28,1440,1916,-24.8,39,True
+Agrícola del Norte S.A. de Arica,cebolla,46,477,541,-11.9,33,True
+Agrícola del Norte S.A. de Arica,frutilla,37,2086,1473,41.5,81,False
+Agrícola del Norte S.A. de Arica,limon,51,1430,503,184.5,96,True
+Agrícola del Norte S.A. de Arica,mango,43,2189,2361,-7.3,33,True
+Agrícola del Norte S.A. de Arica,naranja,28,967,544,77.9,100,True
+Agrícola del Norte S.A. de Arica,palta,46,2980,2842,4.9,61,False
+Agrícola del Norte S.A. de Arica,papa,51,610,502,21.6,92,True
+Agrícola del Norte S.A. de Arica,pimiento,48,1155,1262,-8.5,31,True
+Agrícola del Norte S.A. de Arica,platano,44,1104,967,14.2,73,True
+Agrícola del Norte S.A. de Arica,poroto_verde,41,1497,1303,14.9,59,False
+Agrícola del Norte S.A. de Arica,tomate,51,423,794,-46.7,2,True
+Agrícola del Norte S.A. de Arica,zanahoria,51,708,470,50.8,78,True
+Agrícola del Norte S.A. de Arica,zapallo,26,1049,729,43.9,88,True
+Terminal Hortofrutícola Agro Chillán,ajo,52,1828,1449,26.2,100,True
+Terminal Hortofrutícola Agro Chillán,aji,34,1724,1668,3.3,38,False
+Terminal Hortofrutícola Agro Chillán,cebolla,52,562,521,7.7,71,True
+Terminal Hortofrutícola Agro Chillán,frutilla,46,1500,1265,18.6,87,True
+Terminal Hortofrutícola Agro Chillán,kiwi,31,1082,1281,-15.6,19,True
+Terminal Hortofrutícola Agro Chillán,limon,52,690,504,36.8,100,True
+Terminal Hortofrutícola Agro Chillán,mandarina,34,554,808,-31.4,12,False
+Terminal Hortofrutícola Agro Chillán,mango,50,2754,2442,12.8,88,True
+Terminal Hortofrutícola Agro Chillán,manzana,49,837,726,15.4,92,True
+Terminal Hortofrutícola Agro Chillán,naranja,52,700,573,22.2,96,True
+Terminal Hortofrutícola Agro Chillán,palta,52,3205,2836,13.0,88,True
+Terminal Hortofrutícola Agro Chillán,papa,52,458,504,-9.1,19,False
+Terminal Hortofrutícola Agro Chillán,pera,45,715,653,9.4,73,True
+Terminal Hortofrutícola Agro Chillán,pimiento,52,1666,1249,33.4,98,True
+Terminal Hortofrutícola Agro Chillán,platano,52,1010,955,5.7,71,False
+Terminal Hortofrutícola Agro Chillán,poroto_verde,34,1480,1268,16.7,79,True
+Terminal Hortofrutícola Agro Chillán,tomate,52,822,795,3.4,56,False
+Terminal Hortofrutícola Agro Chillán,uva,34,1137,1395,-18.5,24,False
+Terminal Hortofrutícola Agro Chillán,zanahoria,52,548,471,16.4,79,True
+Terminal Hortofrutícola Agro Chillán,zapallo,52,986,751,31.2,88,True
+Comercializadora del Agro de Limarí,aji,51,1355,1971,-31.3,0,True
+Comercializadora del Agro de Limarí,arandano_(blue),28,4763,5729,-16.9,25,False
+Comercializadora del Agro de Limarí,frutilla,51,2151,1463,47.0,92,True
+Comercializadora del Agro de Limarí,haba,27,330,392,-15.9,11,True
+Comercializadora del Agro de Limarí,limon,51,317,512,-38.0,0,True
+Comercializadora del Agro de Limarí,mandarina,32,586,775,-24.5,6,True
+Comercializadora del Agro de Limarí,naranja,51,494,577,-14.3,2,True
+Comercializadora del Agro de Limarí,palta,51,2453,2840,-13.6,14,True
+Comercializadora del Agro de Limarí,pimiento,51,794,1256,-36.8,0,True
+Comercializadora del Agro de Limarí,poroto_granado,26,1198,1346,-11.0,38,True
+Comercializadora del Agro de Limarí,poroto_verde,37,1020,1168,-12.6,16,True
+Comercializadora del Agro de Limarí,tomate,51,557,795,-29.9,0,True
+Comercializadora del Agro de Limarí,uva,28,900,1239,-27.3,11,True
+Terminal La Palmera de La Serena,ajo,52,1764,1449,21.7,98,True
+Terminal La Palmera de La Serena,aji,50,2060,1994,3.3,54,False
+Terminal La Palmera de La Serena,arandano_(blue),33,5386,5362,0.4,61,False
+Terminal La Palmera de La Serena,cebolla,52,584,521,12.0,85,True
+Terminal La Palmera de La Serena,frutilla,51,2159,1463,47.6,92,True
+Terminal La Palmera de La Serena,limon,51,421,512,-17.8,6,True
+Terminal La Palmera de La Serena,mandarina,30,685,758,-9.6,30,True
+Terminal La Palmera de La Serena,mango,52,2785,2462,13.1,98,True
+Terminal La Palmera de La Serena,manzana,50,830,734,13.1,100,True
+Terminal La Palmera de La Serena,naranja,51,539,577,-6.6,14,False
+Terminal La Palmera de La Serena,palta,52,2803,2836,-1.2,35,True
+Terminal La Palmera de La Serena,papa,52,578,504,14.6,96,True
+Terminal La Palmera de La Serena,pera,43,743,662,12.3,95,True
+Terminal La Palmera de La Serena,pimiento,52,1285,1249,2.8,63,False
+Terminal La Palmera de La Serena,platano,52,1080,955,13.1,88,True
+Terminal La Palmera de La Serena,poroto_granado,26,1465,1352,8.4,81,True
+Terminal La Palmera de La Serena,poroto_verde,50,1302,1273,2.2,48,True
+Terminal La Palmera de La Serena,tomate,52,744,795,-6.4,33,False
+Terminal La Palmera de La Serena,zanahoria,52,548,471,16.3,81,True
+Terminal La Palmera de La Serena,zapallo,52,1271,751,69.1,100,True
+Femacal de La Calera,ajo,52,1595,1449,10.1,85,True
+Femacal de La Calera,aji,52,2253,1964,14.7,79,False
+Femacal de La Calera,arandano_(blue),29,5268,5102,3.3,62,True
+Femacal de La Calera,cebolla,52,615,521,17.9,88,True
+Femacal de La Calera,espinaca,52,1997,1087,83.7,92,True
+Femacal de La Calera,frutilla,47,1410,1279,10.2,64,True
+Femacal de La Calera,kiwi,34,1606,1278,25.7,94,True
+Femacal de La Calera,limon,52,435,504,-13.8,23,True
+Femacal de La Calera,mandarina,30,632,752,-16.0,40,False
+Femacal de La Calera,mango,52,2763,2462,12.2,87,True
+Femacal de La Calera,manzana,51,984,738,33.4,98,True
+Femacal de La Calera,naranja,44,636,544,16.7,84,False
+Femacal de La Calera,palta,52,2967,2836,4.6,62,False
+Femacal de La Calera,papa,52,482,504,-4.4,29,False
+Femacal de La Calera,pera,46,933,651,43.3,100,True
+Femacal de La Calera,pimiento,52,1481,1249,18.6,88,True
+Femacal de La Calera,platano,52,1037,955,8.6,77,False
+Femacal de La Calera,poroto_granado,29,1275,1347,-5.4,41,False
+Femacal de La Calera,poroto_verde,52,1445,1279,13.0,81,True
+Femacal de La Calera,tomate,52,766,795,-3.7,42,True
+Femacal de La Calera,uva,40,1485,1483,0.2,50,True
+Femacal de La Calera,zanahoria,52,573,471,21.6,92,True
+Femacal de La Calera,zapallo,52,1049,751,39.6,90,True
+Macroferia Regional de Talca,ajo,50,1853,1448,28.0,100,True
+Macroferia Regional de Talca,aji,26,867,1375,-36.9,15,True
+Macroferia Regional de Talca,cebolla,32,427,457,-6.7,22,False
+Macroferia Regional de Talca,frutilla,48,1529,1335,14.6,69,True
+Macroferia Regional de Talca,kiwi,28,1201,1429,-16.0,14,False
+Macroferia Regional de Talca,limon,52,598,504,18.6,96,True
+Macroferia Regional de Talca,mandarina,36,584,813,-28.2,6,False
+Macroferia Regional de Talca,mango,26,2358,2175,8.4,85,True
+Macroferia Regional de Talca,manzana,49,813,721,12.8,90,True
+Macroferia Regional de Talca,naranja,49,604,557,8.4,69,True
+Macroferia Regional de Talca,palta,49,2993,2845,5.2,65,False
+Macroferia Regional de Talca,papa,52,432,504,-14.4,4,True
+Macroferia Regional de Talca,pera,46,720,653,10.2,85,True
+Macroferia Regional de Talca,pimiento,52,1424,1249,14.0,75,False
+Macroferia Regional de Talca,platano,52,946,955,-0.9,54,False
+Macroferia Regional de Talca,tomate,52,817,795,2.9,62,False
+Macroferia Regional de Talca,uva,36,1230,1424,-13.6,19,False
+Macroferia Regional de Talca,zanahoria,52,541,471,15.0,90,True
+Macroferia Regional de Talca,zapallo,52,822,751,9.4,63,False
+Vega Monumental Concepción,ajo,52,1611,1449,11.2,90,True
+Vega Monumental Concepción,aji,29,1759,1686,4.3,62,False
+Vega Monumental Concepción,cebolla,52,574,521,10.0,85,False
+Vega Monumental Concepción,espinaca,50,1286,1089,18.1,94,True
+Vega Monumental Concepción,frutilla,48,1679,1331,26.2,92,True
+Vega Monumental Concepción,kiwi,29,1089,1260,-13.6,28,False
+Vega Monumental Concepción,limon,52,655,504,29.9,100,True
+Vega Monumental Concepción,mandarina,35,576,818,-29.5,14,False
+Vega Monumental Concepción,mango,39,2721,2352,15.7,95,True
+Vega Monumental Concepción,manzana,45,777,701,10.9,87,True
+Vega Monumental Concepción,naranja,51,682,569,19.8,92,True
+Vega Monumental Concepción,palta,51,3189,2835,12.5,86,False
+Vega Monumental Concepción,papa,52,480,504,-4.9,29,False
+Vega Monumental Concepción,pera,42,698,648,7.8,71,True
+Vega Monumental Concepción,pimiento,52,1663,1249,33.1,100,True
+Vega Monumental Concepción,platano,52,990,955,3.7,63,False
+Vega Monumental Concepción,tomate,52,872,795,9.7,92,True
+Vega Monumental Concepción,uva,33,1435,1432,0.2,48,False
+Vega Monumental Concepción,zanahoria,52,523,471,11.1,87,True
+Vega Monumental Concepción,zapallo,50,905,765,18.2,92,True
+Vega Modelo de Temuco,ajo,52,1997,1449,37.8,100,True
+Vega Modelo de Temuco,aji,52,2607,1964,32.7,87,True
+Vega Modelo de Temuco,cebolla,52,706,521,35.3,100,True
+Vega Modelo de Temuco,frutilla,37,1701,1204,41.3,97,True
+Vega Modelo de Temuco,kiwi,37,1647,1399,17.8,73,True
+Vega Modelo de Temuco,limon,52,1022,504,102.6,100,True
+Vega Modelo de Temuco,mandarina,38,1031,817,26.2,79,True
+Vega Modelo de Temuco,mango,52,3043,2462,23.6,100,True
+Vega Modelo de Temuco,manzana,51,1321,738,79.1,100,True
+Vega Modelo de Temuco,naranja,52,1043,573,82.0,100,True
+Vega Modelo de Temuco,palta,52,3332,2836,17.5,92,True
+Vega Modelo de Temuco,papa,52,518,504,2.6,52,False
+Vega Modelo de Temuco,pera,48,1132,664,70.4,100,True
+Vega Modelo de Temuco,pimiento,52,1910,1249,52.8,100,True
+Vega Modelo de Temuco,platano,52,1428,955,49.5,100,True
+Vega Modelo de Temuco,poroto_verde,38,1575,1287,22.4,68,True
+Vega Modelo de Temuco,tomate,52,1164,795,46.5,100,True
+Vega Modelo de Temuco,tuna,27,1601,1133,41.3,81,True
+Vega Modelo de Temuco,uva,44,1950,1543,26.4,73,True
+Vega Modelo de Temuco,zanahoria,52,578,471,22.8,94,True
+Vega Modelo de Temuco,zapallo,52,1084,751,44.3,92,True

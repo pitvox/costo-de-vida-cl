@@ -1,0 +1,9 @@
+region,productos,mediana,p25,p75,mas_caros,mas_baratos,dentro_de_5,sobre_10,mismo_signo,cambia_de_signo
+Arica y Parinacota,21,12.1,2.1,17.2,18,3,6,12,13,6
+Biobío,85,-0.8,-4.4,3.7,39,46,53,10,24,59
+Coquimbo,96,2.0,-1.3,4.7,60,36,64,6,52,40
+La Araucanía,102,2.4,-0.8,6.4,68,33,62,14,60,37
+Los Lagos,94,2.8,0.3,10.0,75,18,57,25,48,43
+Maule,98,1.5,-0.7,5.0,66,31,69,8,49,45
+Valparaíso,100,1.0,-0.9,4.7,60,39,69,3,48,47
+Ñuble,97,-1.2,-6.0,2.7,46,51,58,18,50,43

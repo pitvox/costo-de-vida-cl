@@ -15,3 +15,7 @@ datos/mayoristas.json
 
 # Caché de los CSV anuales que baja mayoristas.py
 .cache/
+
+# Salida de precios_regiones.py e informe_regional.py: material para empresas,
+# no se publica (el deploy no copia esta carpeta)
+empresas/

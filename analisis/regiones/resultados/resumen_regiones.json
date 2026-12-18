@@ -1,0 +1,1099 @@
+{
+ "fuente": "ODEPA, precios al consumidor (CC BY 4.0). Elaboración propia.",
+ "sitio_generado": "2026-12-12",
+ "ipc_mes": "2026-11",
+ "ultima_semana": "2026-12-07",
+ "ventana_52": [
+  "2025-12-15",
+  "2026-12-07"
+ ],
+ "regiones": {
+  "15": {
+   "nombre": "Arica y Parinacota",
+   "primera_fila": "2014-10-06",
+   "productos_con_filas": 135,
+   "catalogo": 36,
+   "en_catalogo_rm": 36,
+   "vigentes": 24,
+   "continuos_ult52": 16,
+   "continuos_vigentes_y_en_rm": 16,
+   "excluidos_por_unidad": 2,
+   "sin_semanas_publicables": [
+    "asado_de_tira",
+    "asado_carnicero",
+    "marraqueta",
+    "mantequilla",
+    "queso_gauda",
+    "huevos",
+    "leche_entera",
+    "abastero",
+    "aceite_de_oliva",
+    "aceite_maravilla",
+    "aceite_vegetal",
+    "aceituna_amarga_(extra)",
+    "aceituna_amarga_(primera)",
+    "aceituna_amarga_(segunda)",
+    "aceituna_amarga_(tercera)",
+    "aceituna_negra_(extra)",
+    "aceituna_negra_(primera)",
+    "aceituna_negra_(segunda)",
+    "aceituna_negra_(tercera)",
+    "aceituna_sevillana_(extra)",
+    "aceituna_sevillana_(primera)",
+    "aceituna_sevillana_(segunda)",
+    "aceituna_sevillana_(tercera)",
+    "apio",
+    "arroz_grano_ancho_grado_1",
+    "arroz_grano_ancho_grado_2",
+    "arroz_grano_largo_delgado_grado_2",
+    "arvejas_verdes_partidas",
+    "arveja_verde",
+    "asiento",
+    "azucar",
+    "cerdo_costillar",
+    "cerdo_lomo",
+    "cerdo_pulpa_c/hueso",
+    "cerdo_pulpa_s/hueso",
+    "choclillo",
+    "chuleta_(centro)",
+    "chuleta_(parrillera)",
+    "cordero",
+    "espinaca",
+    "esparragos",
+    "estomaguillo_(tapabarriga)",
+    "filete",
+    "frambuesa",
+    "ganso",
+    "garbanzos_sin_piel",
+    "hallulla_corriente",
+    "hallulla_especial",
+    "hallulla_integral",
+    "harina_con_polvos_de_hornear",
+    "harina_sin_polvos_de_hornear",
+    "huachalomo",
+    "huevo_blanco_extra_grande_(extra)",
+    "huevo_blanco_grande_(primera)",
+    "leche_en_polvo_descremada",
+    "leche_en_polvo_entera",
+    "leche_fluida_descremada",
+    "lentejas_6_mm",
+    "locoto",
+    "lomo_liso",
+    "lomo_vetado",
+    "malaya",
+    "maracuya",
+    "margarina",
+    "miel",
+    "osobuco",
+    "palanca",
+    "pan_amasado",
+    "pavo_osobuco",
+    "pavo_pechuga_s/hueso",
+    "pavo_trutro_ala",
+    "pavo_trutro_corto",
+    "plateada",
+    "pollo_entero",
+    "pollo_ganso",
+    "pollo_pechuga",
+    "pollo_pechuga_deshuesada",
+    "pollo_trutro_entero",
+    "poroto_hallado",
+    "poroto_negro",
+    "poroto_tortola",
+    "posta_negra",
+    "posta_paleta",
+    "posta_rosada",
+    "punta_de_ganso",
+    "punta_paleta",
+    "punta_picana",
+    "queso_chanco",
+    "queso_mantecoso",
+    "quinoa",
+    "repollo",
+    "sobrecostilla",
+    "spaghetti_n°5",
+    "tapapecho",
+    "yoghurt",
+    "yoghurt_(vainilla_o_frutilla)"
+   ],
+   "respaldo_de_tipo": 2,
+   "semanas_producto_con_filas": 67285,
+   "semanas_descartadas_por_puntos": 56317,
+   "semanas_descartadas_8sem": 0,
+   "semanas_descartadas_52sem": 1,
+   "por_anio": {
+    "2014": {
+     "con_precio": 26,
+     "anio_completo": 0
+    },
+    "2015": {
+     "con_precio": 31,
+     "anio_completo": 18
+    },
+    "2016": {
+     "con_precio": 33,
+     "anio_completo": 17
+    },
+    "2017": {
+     "con_precio": 31,
+     "anio_completo": 18
+    },
+    "2018": {
+     "con_precio": 31,
+     "anio_completo": 18
+    },
+    "2019": {
+     "con_precio": 31,
+     "anio_completo": 17
+    },
+    "2020": {
+     "con_precio": 30,
+     "anio_completo": 16
+    },
+    "2021": {
+     "con_precio": 30,
+     "anio_completo": 13
+    },
+    "2022": {
+     "con_precio": 29,
+     "anio_completo": 14
+    },
+    "2023": {
+     "con_precio": 32,
+     "anio_completo": 15
+    },
+    "2024": {
+     "con_precio": 33,
+     "anio_completo": 16
+    },
+    "2025": {
+     "con_precio": 33,
+     "anio_completo": 18
+    },
+    "2026": {
+     "con_precio": 33,
+     "anio_completo": 16
+    }
+   },
+   "saltos_de_tipo_sobre_15pp": [],
+   "sectores": {
+    "Arica": [
+     "2014-10-06",
+     "2026-12-07"
+    ]
+   },
+   "metodo_por_tipo": {
+    "productos_con_1_tipo_estable": 5,
+    "productos_con_2_o_mas": 31,
+    "puntos_por_tipo_y_semana_mediana": 1.0,
+    "pct_tipo_semana_con_1_punto": 100.0,
+    "pct_tipo_semana_sin_filas": 4.4
+   }
+  },
+  "4": {
+   "nombre": "Coquimbo",
+   "primera_fila": "2014-06-02",
+   "productos_con_filas": 121,
+   "catalogo": 117,
+   "en_catalogo_rm": 117,
+   "vigentes": 102,
+   "continuos_ult52": 91,
+   "continuos_vigentes_y_en_rm": 91,
+   "excluidos_por_unidad": 1,
+   "sin_semanas_publicables": [
+    "arandano_(blue)",
+    "frambuesa"
+   ],
+   "respaldo_de_tipo": 2,
+   "semanas_producto_con_filas": 64249,
+   "semanas_descartadas_por_puntos": 7925,
+   "semanas_descartadas_8sem": 0,
+   "semanas_descartadas_52sem": 0,
+   "por_anio": {
+    "2014": {
+     "con_precio": 91,
+     "anio_completo": 0
+    },
+    "2015": {
+     "con_precio": 108,
+     "anio_completo": 78
+    },
+    "2016": {
+     "con_precio": 110,
+     "anio_completo": 92
+    },
+    "2017": {
+     "con_precio": 110,
+     "anio_completo": 93
+    },
+    "2018": {
+     "con_precio": 109,
+     "anio_completo": 94
+    },
+    "2019": {
+     "con_precio": 111,
+     "anio_completo": 93
+    },
+    "2020": {
+     "con_precio": 110,
+     "anio_completo": 67
+    },
+    "2021": {
+     "con_precio": 109,
+     "anio_completo": 67
+    },
+    "2022": {
+     "con_precio": 109,
+     "anio_completo": 63
+    },
+    "2023": {
+     "con_precio": 114,
+     "anio_completo": 91
+    },
+    "2024": {
+     "con_precio": 113,
+     "anio_completo": 94
+    },
+    "2025": {
+     "con_precio": 112,
+     "anio_completo": 92
+    },
+    "2026": {
+     "con_precio": 111,
+     "anio_completo": 91
+    }
+   },
+   "saltos_de_tipo_sobre_15pp": [],
+   "sectores": {
+    "Coquimbo": [
+     "2014-06-02",
+     "2026-12-07"
+    ],
+    "La Serena": [
+     "2014-06-02",
+     "2026-12-07"
+    ],
+    "Ovalle": [
+     "2014-06-02",
+     "2026-12-07"
+    ]
+   },
+   "metodo_por_tipo": {
+    "productos_con_1_tipo_estable": 48,
+    "productos_con_2_o_mas": 69,
+    "puntos_por_tipo_y_semana_mediana": 3.0,
+    "pct_tipo_semana_con_1_punto": 11.3,
+    "pct_tipo_semana_sin_filas": 2.2
+   }
+  },
+  "5": {
+   "nombre": "Valparaíso",
+   "primera_fila": "2014-07-07",
+   "productos_con_filas": 123,
+   "catalogo": 119,
+   "en_catalogo_rm": 119,
+   "vigentes": 109,
+   "continuos_ult52": 96,
+   "continuos_vigentes_y_en_rm": 95,
+   "excluidos_por_unidad": 1,
+   "sin_semanas_publicables": [
+    "locoto",
+    "maracuya"
+   ],
+   "respaldo_de_tipo": 0,
+   "semanas_producto_con_filas": 64735,
+   "semanas_descartadas_por_puntos": 1958,
+   "semanas_descartadas_8sem": 0,
+   "semanas_descartadas_52sem": 3,
+   "por_anio": {
+    "2014": {
+     "con_precio": 89,
+     "anio_completo": 0
+    },
+    "2015": {
+     "con_precio": 107,
+     "anio_completo": 78
+    },
+    "2016": {
+     "con_precio": 112,
+     "anio_completo": 92
+    },
+    "2017": {
+     "con_precio": 113,
+     "anio_completo": 94
+    },
+    "2018": {
+     "con_precio": 113,
+     "anio_completo": 94
+    },
+    "2019": {
+     "con_precio": 115,
+     "anio_completo": 96
+    },
+    "2020": {
+     "con_precio": 114,
+     "anio_completo": 96
+    },
+    "2021": {
+     "con_precio": 112,
+     "anio_completo": 95
+    },
+    "2022": {
+     "con_precio": 113,
+     "anio_completo": 95
+    },
+    "2023": {
+     "con_precio": 116,
+     "anio_completo": 97
+    },
+    "2024": {
+     "con_precio": 116,
+     "anio_completo": 98
+    },
+    "2025": {
+     "con_precio": 117,
+     "anio_completo": 96
+    },
+    "2026": {
+     "con_precio": 114,
+     "anio_completo": 96
+    }
+   },
+   "saltos_de_tipo_sobre_15pp": [],
+   "sectores": {
+    "Calera": [
+     "2015-08-03",
+     "2026-12-07"
+    ],
+    "Quillota": [
+     "2015-08-03",
+     "2026-12-07"
+    ],
+    "Quilpué": [
+     "2014-07-07",
+     "2026-11-23"
+    ],
+    "Valparaíso": [
+     "2014-07-07",
+     "2026-12-07"
+    ],
+    "Villa Alemana": [
+     "2015-08-03",
+     "2026-11-23"
+    ],
+    "Viña del Mar": [
+     "2014-07-07",
+     "2026-11-30"
+    ]
+   },
+   "metodo_por_tipo": {
+    "productos_con_1_tipo_estable": 49,
+    "productos_con_2_o_mas": 70,
+    "puntos_por_tipo_y_semana_mediana": 5.0,
+    "pct_tipo_semana_con_1_punto": 2.7,
+    "pct_tipo_semana_sin_filas": 1.4
+   }
+  },
+  "13": {
+   "nombre": "Metropolitana",
+   "primera_fila": "2008-03-17",
+   "productos_con_filas": 127,
+   "catalogo": 121,
+   "en_catalogo_rm": 121,
+   "vigentes": 115,
+   "continuos_ult52": 100,
+   "continuos_vigentes_y_en_rm": 100,
+   "excluidos_por_unidad": 0,
+   "sin_semanas_publicables": [
+    "locoto",
+    "maracuya",
+    "poroto_blanco_(inia)",
+    "poroto_coscorron",
+    "poroto_manteca"
+   ],
+   "respaldo_de_tipo": 0,
+   "semanas_producto_con_filas": 82692,
+   "semanas_descartadas_por_puntos": 2117,
+   "semanas_descartadas_8sem": 1,
+   "semanas_descartadas_52sem": 1,
+   "por_anio": {
+    "2008": {
+     "con_precio": 44,
+     "anio_completo": 0
+    },
+    "2009": {
+     "con_precio": 57,
+     "anio_completo": 31
+    },
+    "2010": {
+     "con_precio": 72,
+     "anio_completo": 46
+    },
+    "2011": {
+     "con_precio": 68,
+     "anio_completo": 47
+    },
+    "2012": {
+     "con_precio": 80,
+     "anio_completo": 48
+    },
+    "2013": {
+     "con_precio": 86,
+     "anio_completo": 72
+    },
+    "2014": {
+     "con_precio": 95,
+     "anio_completo": 73
+    },
+    "2015": {
+     "con_precio": 109,
+     "anio_completo": 79
+    },
+    "2016": {
+     "con_precio": 113,
+     "anio_completo": 95
+    },
+    "2017": {
+     "con_precio": 114,
+     "anio_completo": 95
+    },
+    "2018": {
+     "con_precio": 113,
+     "anio_completo": 95
+    },
+    "2019": {
+     "con_precio": 115,
+     "anio_completo": 98
+    },
+    "2020": {
+     "con_precio": 115,
+     "anio_completo": 99
+    },
+    "2021": {
+     "con_precio": 114,
+     "anio_completo": 98
+    },
+    "2022": {
+     "con_precio": 116,
+     "anio_completo": 98
+    },
+    "2023": {
+     "con_precio": 118,
+     "anio_completo": 100
+    },
+    "2024": {
+     "con_precio": 118,
+     "anio_completo": 101
+    },
+    "2025": {
+     "con_precio": 119,
+     "anio_completo": 102
+    },
+    "2026": {
+     "con_precio": 117,
+     "anio_completo": 99
+    }
+   },
+   "saltos_de_tipo_sobre_15pp": [],
+   "sectores": {
+    "Centro": [
+     "2010-02-08",
+     "2026-12-07"
+    ],
+    "Internet": [
+     "2020-05-11",
+     "2026-12-07"
+    ],
+    "Mercado Lo Valledor": [
+     "2013-05-20",
+     "2026-12-07"
+    ],
+    "Mercado Vega Mapocho": [
+     "2013-05-20",
+     "2026-12-07"
+    ],
+    "Norte": [
+     "2008-03-17",
+     "2026-12-07"
+    ],
+    "Oriente": [
+     "2008-03-17",
+     "2026-12-07"
+    ],
+    "Poniente": [
+     "2008-03-17",
+     "2026-12-07"
+    ],
+    "Sur": [
+     "2008-03-17",
+     "2026-12-07"
+    ]
+   },
+   "metodo_por_tipo": {
+    "productos_con_1_tipo_estable": 34,
+    "productos_con_2_o_mas": 87,
+    "puntos_por_tipo_y_semana_mediana": 5.0,
+    "pct_tipo_semana_con_1_punto": 4.2,
+    "pct_tipo_semana_sin_filas": 1.5
+   }
+  },
+  "7": {
+   "nombre": "Maule",
+   "primera_fila": "2013-07-01",
+   "productos_con_filas": 121,
+   "catalogo": 120,
+   "en_catalogo_rm": 120,
+   "vigentes": 106,
+   "continuos_ult52": 94,
+   "continuos_vigentes_y_en_rm": 94,
+   "excluidos_por_unidad": 0,
+   "sin_semanas_publicables": [],
+   "respaldo_de_tipo": 0,
+   "semanas_producto_con_filas": 68608,
+   "semanas_descartadas_por_puntos": 7073,
+   "semanas_descartadas_8sem": 0,
+   "semanas_descartadas_52sem": 0,
+   "por_anio": {
+    "2013": {
+     "con_precio": 59,
+     "anio_completo": 0
+    },
+    "2014": {
+     "con_precio": 95,
+     "anio_completo": 73
+    },
+    "2015": {
+     "con_precio": 109,
+     "anio_completo": 78
+    },
+    "2016": {
+     "con_precio": 111,
+     "anio_completo": 93
+    },
+    "2017": {
+     "con_precio": 112,
+     "anio_completo": 93
+    },
+    "2018": {
+     "con_precio": 112,
+     "anio_completo": 93
+    },
+    "2019": {
+     "con_precio": 114,
+     "anio_completo": 96
+    },
+    "2020": {
+     "con_precio": 114,
+     "anio_completo": 96
+    },
+    "2021": {
+     "con_precio": 113,
+     "anio_completo": 94
+    },
+    "2022": {
+     "con_precio": 114,
+     "anio_completo": 95
+    },
+    "2023": {
+     "con_precio": 118,
+     "anio_completo": 94
+    },
+    "2024": {
+     "con_precio": 118,
+     "anio_completo": 95
+    },
+    "2025": {
+     "con_precio": 114,
+     "anio_completo": 94
+    },
+    "2026": {
+     "con_precio": 113,
+     "anio_completo": 94
+    }
+   },
+   "saltos_de_tipo_sobre_15pp": [],
+   "sectores": {
+    "Curicó": [
+     "2013-07-08",
+     "2026-12-07"
+    ],
+    "Linares": [
+     "2014-02-03",
+     "2026-11-30"
+    ],
+    "Talca": [
+     "2013-07-01",
+     "2026-12-07"
+    ]
+   },
+   "metodo_por_tipo": {
+    "productos_con_1_tipo_estable": 55,
+    "productos_con_2_o_mas": 65,
+    "puntos_por_tipo_y_semana_mediana": 3.0,
+    "pct_tipo_semana_con_1_punto": 10.5,
+    "pct_tipo_semana_sin_filas": 1.8
+   }
+  },
+  "16": {
+   "nombre": "Ñuble",
+   "primera_fila": "2018-09-03",
+   "productos_con_filas": 121,
+   "catalogo": 119,
+   "en_catalogo_rm": 119,
+   "vigentes": 103,
+   "continuos_ult52": 87,
+   "continuos_vigentes_y_en_rm": 87,
+   "excluidos_por_unidad": 0,
+   "sin_semanas_publicables": [
+    "frambuesa"
+   ],
+   "respaldo_de_tipo": 3,
+   "semanas_producto_con_filas": 43983,
+   "semanas_descartadas_por_puntos": 8739,
+   "semanas_descartadas_8sem": 0,
+   "semanas_descartadas_52sem": 1,
+   "por_anio": {
+    "2018": {
+     "con_precio": 104,
+     "anio_completo": 0
+    },
+    "2019": {
+     "con_precio": 113,
+     "anio_completo": 94
+    },
+    "2020": {
+     "con_precio": 110,
+     "anio_completo": 93
+    },
+    "2021": {
+     "con_precio": 109,
+     "anio_completo": 85
+    },
+    "2022": {
+     "con_precio": 110,
+     "anio_completo": 91
+    },
+    "2023": {
+     "con_precio": 117,
+     "anio_completo": 89
+    },
+    "2024": {
+     "con_precio": 115,
+     "anio_completo": 94
+    },
+    "2025": {
+     "con_precio": 115,
+     "anio_completo": 90
+    },
+    "2026": {
+     "con_precio": 113,
+     "anio_completo": 87
+    }
+   },
+   "saltos_de_tipo_sobre_15pp": [],
+   "sectores": {
+    "Diguillín": [
+     "2018-09-03",
+     "2026-12-07"
+    ],
+    "Itata": [
+     "2018-10-01",
+     "2026-11-30"
+    ],
+    "Punilla": [
+     "2018-09-10",
+     "2026-12-07"
+    ]
+   },
+   "metodo_por_tipo": {
+    "productos_con_1_tipo_estable": 55,
+    "productos_con_2_o_mas": 64,
+    "puntos_por_tipo_y_semana_mediana": 2.0,
+    "pct_tipo_semana_con_1_punto": 13.0,
+    "pct_tipo_semana_sin_filas": 2.8
+   }
+  },
+  "8": {
+   "nombre": "Biobío",
+   "primera_fila": "2013-07-22",
+   "productos_con_filas": 121,
+   "catalogo": 119,
+   "en_catalogo_rm": 119,
+   "vigentes": 91,
+   "continuos_ult52": 83,
+   "continuos_vigentes_y_en_rm": 83,
+   "excluidos_por_unidad": 0,
+   "sin_semanas_publicables": [
+    "esparragos"
+   ],
+   "respaldo_de_tipo": 0,
+   "semanas_producto_con_filas": 65160,
+   "semanas_descartadas_por_puntos": 7207,
+   "semanas_descartadas_8sem": 0,
+   "semanas_descartadas_52sem": 0,
+   "por_anio": {
+    "2013": {
+     "con_precio": 82,
+     "anio_completo": 0
+    },
+    "2014": {
+     "con_precio": 95,
+     "anio_completo": 73
+    },
+    "2015": {
+     "con_precio": 109,
+     "anio_completo": 79
+    },
+    "2016": {
+     "con_precio": 113,
+     "anio_completo": 93
+    },
+    "2017": {
+     "con_precio": 114,
+     "anio_completo": 94
+    },
+    "2018": {
+     "con_precio": 113,
+     "anio_completo": 94
+    },
+    "2019": {
+     "con_precio": 115,
+     "anio_completo": 94
+    },
+    "2020": {
+     "con_precio": 111,
+     "anio_completo": 86
+    },
+    "2021": {
+     "con_precio": 102,
+     "anio_completo": 79
+    },
+    "2022": {
+     "con_precio": 108,
+     "anio_completo": 83
+    },
+    "2023": {
+     "con_precio": 107,
+     "anio_completo": 77
+    },
+    "2024": {
+     "con_precio": 109,
+     "anio_completo": 81
+    },
+    "2025": {
+     "con_precio": 103,
+     "anio_completo": 84
+    },
+    "2026": {
+     "con_precio": 101,
+     "anio_completo": 83
+    }
+   },
+   "saltos_de_tipo_sobre_15pp": [
+    [
+     2022,
+     "Feria libre",
+     18.0
+    ]
+   ],
+   "sectores": {
+    "Bulnes": [
+     "2015-11-23",
+     "2018-08-27"
+    ],
+    "Chiguayante": [
+     "2013-07-22",
+     "2026-12-07"
+    ],
+    "Chillán": [
+     "2014-10-06",
+     "2018-09-03"
+    ],
+    "Chillán Viejo": [
+     "2015-11-23",
+     "2018-09-03"
+    ],
+    "Concepción": [
+     "2013-07-22",
+     "2026-12-07"
+    ],
+    "Diguillín": [
+     "2018-09-03",
+     "2018-09-03"
+    ],
+    "Los Ángeles": [
+     "2014-10-06",
+     "2020-03-23"
+    ],
+    "Penco": [
+     "2013-07-29",
+     "2026-12-07"
+    ],
+    "Punilla": [
+     "2018-09-03",
+     "2018-09-03"
+    ],
+    "San Carlos": [
+     "2015-11-09",
+     "2018-09-03"
+    ],
+    "San Pedro de la Paz": [
+     "2013-07-22",
+     "2026-12-07"
+    ],
+    "Talcahuano-Hualpén": [
+     "2013-07-22",
+     "2026-12-07"
+    ]
+   },
+   "metodo_por_tipo": {
+    "productos_con_1_tipo_estable": 65,
+    "productos_con_2_o_mas": 54,
+    "puntos_por_tipo_y_semana_mediana": 3.0,
+    "pct_tipo_semana_con_1_punto": 11.8,
+    "pct_tipo_semana_sin_filas": 1.7
+   }
+  },
+  "9": {
+   "nombre": "La Araucanía",
+   "primera_fila": "2014-08-04",
+   "productos_con_filas": 145,
+   "catalogo": 126,
+   "en_catalogo_rm": 119,
+   "vigentes": 117,
+   "continuos_ult52": 102,
+   "continuos_vigentes_y_en_rm": 98,
+   "excluidos_por_unidad": 1,
+   "sin_semanas_publicables": [
+    "huevo_blanco_-_cuarta",
+    "huevo_de_campo_-_cuarta",
+    "huevo_de_campo_-_extra",
+    "huevo_de_campo_-_jumbo",
+    "huevo_de_campo_-_segunda",
+    "huevo_de_campo_-_super",
+    "huevo_de_campo_-_tercera",
+    "poroto_blanco_(inia)",
+    "poroto_coscorron",
+    "poroto_manteca"
+   ],
+   "respaldo_de_tipo": 0,
+   "semanas_producto_con_filas": 67717,
+   "semanas_descartadas_por_puntos": 5579,
+   "semanas_descartadas_8sem": 2,
+   "semanas_descartadas_52sem": 0,
+   "por_anio": {
+    "2014": {
+     "con_precio": 63,
+     "anio_completo": 0
+    },
+    "2015": {
+     "con_precio": 107,
+     "anio_completo": 50
+    },
+    "2016": {
+     "con_precio": 111,
+     "anio_completo": 92
+    },
+    "2017": {
+     "con_precio": 112,
+     "anio_completo": 93
+    },
+    "2018": {
+     "con_precio": 114,
+     "anio_completo": 93
+    },
+    "2019": {
+     "con_precio": 118,
+     "anio_completo": 98
+    },
+    "2020": {
+     "con_precio": 119,
+     "anio_completo": 100
+    },
+    "2021": {
+     "con_precio": 118,
+     "anio_completo": 101
+    },
+    "2022": {
+     "con_precio": 121,
+     "anio_completo": 100
+    },
+    "2023": {
+     "con_precio": 123,
+     "anio_completo": 101
+    },
+    "2024": {
+     "con_precio": 121,
+     "anio_completo": 103
+    },
+    "2025": {
+     "con_precio": 124,
+     "anio_completo": 103
+    },
+    "2026": {
+     "con_precio": 122,
+     "anio_completo": 102
+    }
+   },
+   "saltos_de_tipo_sobre_15pp": [],
+   "sectores": {
+    "Alemania - Pedro de Valdivia": [
+     "2015-12-21",
+     "2026-12-07"
+    ],
+    "Barrio Inglés - Estadio": [
+     "2015-12-21",
+     "2026-12-07"
+    ],
+    "Centro-Estación": [
+     "2014-08-04",
+     "2026-12-07"
+    ],
+    "Feria-Pinto": [
+     "2018-10-08",
+     "2026-12-07"
+    ],
+    "Padre Las Casas": [
+     "2014-09-01",
+     "2026-01-19"
+    ],
+    "Pueblo nuevo": [
+     "2015-12-21",
+     "2026-12-07"
+    ],
+    "Recabarren": [
+     "2015-12-28",
+     "2026-11-30"
+    ],
+    "Vega Modelo de Temuco": [
+     "2018-05-14",
+     "2026-12-07"
+    ]
+   },
+   "metodo_por_tipo": {
+    "productos_con_1_tipo_estable": 50,
+    "productos_con_2_o_mas": 76,
+    "puntos_por_tipo_y_semana_mediana": 5.0,
+    "pct_tipo_semana_con_1_punto": 5.5,
+    "pct_tipo_semana_sin_filas": 2.2
+   }
+  },
+  "10": {
+   "nombre": "Los Lagos",
+   "primera_fila": "2014-08-11",
+   "productos_con_filas": 122,
+   "catalogo": 118,
+   "en_catalogo_rm": 118,
+   "vigentes": 101,
+   "continuos_ult52": 91,
+   "continuos_vigentes_y_en_rm": 91,
+   "excluidos_por_unidad": 1,
+   "sin_semanas_publicables": [
+    "frambuesa",
+    "locoto"
+   ],
+   "respaldo_de_tipo": 0,
+   "semanas_producto_con_filas": 62946,
+   "semanas_descartadas_por_puntos": 8175,
+   "semanas_descartadas_8sem": 0,
+   "semanas_descartadas_52sem": 0,
+   "por_anio": {
+    "2014": {
+     "con_precio": 88,
+     "anio_completo": 0
+    },
+    "2015": {
+     "con_precio": 108,
+     "anio_completo": 77
+    },
+    "2016": {
+     "con_precio": 109,
+     "anio_completo": 91
+    },
+    "2017": {
+     "con_precio": 109,
+     "anio_completo": 92
+    },
+    "2018": {
+     "con_precio": 111,
+     "anio_completo": 92
+    },
+    "2019": {
+     "con_precio": 114,
+     "anio_completo": 94
+    },
+    "2020": {
+     "con_precio": 111,
+     "anio_completo": 91
+    },
+    "2021": {
+     "con_precio": 106,
+     "anio_completo": 86
+    },
+    "2022": {
+     "con_precio": 107,
+     "anio_completo": 81
+    },
+    "2023": {
+     "con_precio": 115,
+     "anio_completo": 92
+    },
+    "2024": {
+     "con_precio": 112,
+     "anio_completo": 95
+    },
+    "2025": {
+     "con_precio": 111,
+     "anio_completo": 92
+    },
+    "2026": {
+     "con_precio": 110,
+     "anio_completo": 90
+    }
+   },
+   "saltos_de_tipo_sobre_15pp": [],
+   "sectores": {
+    "Frutillar": [
+     "2014-09-01",
+     "2021-11-08"
+    ],
+    "Llanquihue": [
+     "2014-09-01",
+     "2026-12-07"
+    ],
+    "Osorno": [
+     "2014-08-11",
+     "2026-11-23"
+    ],
+    "Puerto Montt": [
+     "2014-08-11",
+     "2026-12-07"
+    ],
+    "Puerto Varas": [
+     "2014-09-01",
+     "2026-11-16"
+    ]
+   },
+   "metodo_por_tipo": {
+    "productos_con_1_tipo_estable": 55,
+    "productos_con_2_o_mas": 63,
+    "puntos_por_tipo_y_semana_mediana": 2.0,
+    "pct_tipo_semana_con_1_punto": 22.4,
+    "pct_tipo_semana_sin_filas": 2.2
+   }
+  }
+ },
+ "validacion_rm": {
+  "replica": 121,
+  "sitio": 121,
+  "solo_replica": [],
+  "solo_sitio": [],
+  "semanas_distintas_en": [
+   "ciruela",
+   "durazno",
+   "nectarin"
+  ],
+  "peor_diferencia_pesos_resto": 15.0,
+  "peor_diferencia_pct_resto": 0.96
+ }
+}

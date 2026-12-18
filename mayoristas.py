@@ -298,22 +298,26 @@ def _numero(s: pd.Series) -> pd.Series:
 
 
 # ---------------- Lectura ----------------
-def leer_csv(contenido: bytes) -> pd.DataFrame:
+def leer_csv(contenido: bytes, region: str = ID_REGION) -> pd.DataFrame:
     """Filas de la Región Metropolitana de un CSV anual de ODEPA, con su
     semana, la medida de su unidad (base, por_precio y por_volumen; NaN sin
     factor), el precio y el volumen por kilo o por unidad (precio_base,
-    volumen_base)."""
+    volumen_base). 'region' es el ID region de ODEPA que se lee (por omisión
+    la Metropolitana, lo único que va a datos/mayoristas.json); con None
+    entran todas, para precios_regiones.py. idr es el ID region de la fila."""
     df = pd.read_csv(io.BytesIO(contenido), dtype=str, encoding="utf-8-sig",
                      keep_default_na=False)
     df.columns = [c.strip() for c in df.columns]
     faltan = [c for c in COLUMNAS if c not in df.columns]
     if faltan:
         raise ValueError(f"al CSV le faltan columnas: {', '.join(faltan)}")
-    df = df[df["ID region"].str.strip() == ID_REGION]
+    if region is not None:
+        df = df[df["ID region"].str.strip() == region]
     unidad = df["Unidad de comercializacion"].str.strip()
     medidas = {u: medida(u) or (None, np.nan, np.nan) for u in unidad.unique()}
     out = pd.DataFrame({
         "fecha": pd.to_datetime(df["Fecha"].str.strip(), format="%Y-%m-%d", errors="coerce"),
+        "idr": df["ID region"].str.strip(),
         "mercado": df["Mercado"].str.strip(),
         "subsector": df["Subsector"].str.strip(),
         "producto": df["Producto"].str.strip(),
@@ -335,7 +339,7 @@ def leer_csv(contenido: bytes) -> pd.DataFrame:
         out.loc[incierto, "por_volumen"] = np.nan
     out["precio_base"] = out["precio"] / out["por_precio"]
     out["volumen_base"] = out["volumen"] * out["por_volumen"]
-    for c in ("mercado", "subsector", "producto", "unidad", "base"):
+    for c in ("idr", "mercado", "subsector", "producto", "unidad", "base"):
         out[c] = out[c].astype("category")
     return out.reset_index(drop=True)
 
@@ -413,8 +417,10 @@ def vigente(contenido: bytes, size, md5) -> bool:
     return False
 
 
-def cargar(cache: str = CACHE, completo: bool = False) -> pd.DataFrame:
-    """Todas las filas de Santiago de todos los años, con descarga
+def cargar(cache: str = CACHE, completo: bool = False,
+           region: str = ID_REGION) -> pd.DataFrame:
+    """Todas las filas de Santiago de todos los años (o de la región que se
+    pida; con None, de todas: ver leer_csv), con descarga
     incremental: el CSV del año en curso (el último del listado) se baja
     siempre, y los de años anteriores salen de la caché si el archivo
     guardado es el que publica el portal (vigente(): mismo md5, o mismo
@@ -441,13 +447,15 @@ def cargar(cache: str = CACHE, completo: bool = False) -> pd.DataFrame:
             origen = f"{len(contenido) / 1e6:.0f} MB"
             bajados += 1
             _guardar(ruta, contenido)
-        df = leer_csv(contenido)
-        print(f"  {anio}: {len(df)} filas de Santiago ({origen})")
+        df = leer_csv(contenido, region)
+        donde = ("de Santiago" if region == ID_REGION else
+                 "de todas las regiones" if region is None else f"de la región {region}")
+        print(f"  {anio}: {len(df)} filas {donde} ({origen})")
         frames.append(df)
     print(f"  {reusados} {'año' if reusados == 1 else 'años'} de la caché ({cache}), "
           f"{bajados} {'bajado' if bajados == 1 else 'bajados'}")
     df = pd.concat(frames, ignore_index=True)
-    for c in ("mercado", "subsector", "producto", "unidad", "base"):
+    for c in ("idr", "mercado", "subsector", "producto", "unidad", "base"):
         df[c] = df[c].astype("category")
     return df
 
