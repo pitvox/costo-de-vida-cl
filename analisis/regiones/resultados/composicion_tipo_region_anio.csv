@@ -1,0 +1,562 @@
+id_region,region,anio,tipo,participacion_filas_pct,cambio_pp
+15,Arica y Parinacota,2014,Carnicería,11.2,
+15,Arica y Parinacota,2014,Feria libre,14.6,
+15,Arica y Parinacota,2014,Mercado Minorista,30.0,
+15,Arica y Parinacota,2014,Panadería,2.3,
+15,Arica y Parinacota,2014,Supermercado,41.9,
+15,Arica y Parinacota,2015,Carnicería,10.9,-0.3
+15,Arica y Parinacota,2015,Feria libre,17.6,3.0
+15,Arica y Parinacota,2015,Mercado Minorista,28.3,-1.8
+15,Arica y Parinacota,2015,Panadería,2.0,-0.3
+15,Arica y Parinacota,2015,Supermercado,41.3,-0.6
+15,Arica y Parinacota,2016,Carnicería,13.4,2.5
+15,Arica y Parinacota,2016,Feria libre,19.1,1.5
+15,Arica y Parinacota,2016,Mercado Minorista,24.9,-3.4
+15,Arica y Parinacota,2016,Panadería,1.8,-0.2
+15,Arica y Parinacota,2016,Supermercado,40.8,-0.5
+15,Arica y Parinacota,2017,Carnicería,13.8,0.5
+15,Arica y Parinacota,2017,Feria libre,18.3,-0.8
+15,Arica y Parinacota,2017,Mercado Minorista,24.3,-0.6
+15,Arica y Parinacota,2017,Panadería,1.8,0.0
+15,Arica y Parinacota,2017,Supermercado,41.7,0.9
+15,Arica y Parinacota,2018,Carnicería,13.0,-0.8
+15,Arica y Parinacota,2018,Feria libre,19.0,0.6
+15,Arica y Parinacota,2018,Mercado Minorista,24.3,0.0
+15,Arica y Parinacota,2018,Panadería,1.7,-0.1
+15,Arica y Parinacota,2018,Supermercado,42.0,0.2
+15,Arica y Parinacota,2019,Carnicería,12.7,-0.3
+15,Arica y Parinacota,2019,Feria libre,18.1,-0.9
+15,Arica y Parinacota,2019,Mercado Minorista,24.7,0.5
+15,Arica y Parinacota,2019,Panadería,1.7,-0.1
+15,Arica y Parinacota,2019,Supermercado,42.8,0.8
+15,Arica y Parinacota,2020,Carnicería,15.0,2.3
+15,Arica y Parinacota,2020,Feria libre,18.1,0.1
+15,Arica y Parinacota,2020,Mercado Minorista,23.8,-0.9
+15,Arica y Parinacota,2020,Panadería,1.8,0.1
+15,Arica y Parinacota,2020,Supermercado,41.3,-1.5
+15,Arica y Parinacota,2021,Carnicería,15.2,0.2
+15,Arica y Parinacota,2021,Feria libre,19.1,0.9
+15,Arica y Parinacota,2021,Mercado Minorista,22.9,-0.9
+15,Arica y Parinacota,2021,Panadería,1.8,-0.0
+15,Arica y Parinacota,2021,Supermercado,41.0,-0.3
+15,Arica y Parinacota,2022,Carnicería,15.2,-0.1
+15,Arica y Parinacota,2022,Feria libre,19.7,0.6
+15,Arica y Parinacota,2022,Mercado Minorista,22.4,-0.5
+15,Arica y Parinacota,2022,Panadería,1.7,-0.1
+15,Arica y Parinacota,2022,Supermercado,41.0,0.0
+15,Arica y Parinacota,2023,Carnicería,12.2,-2.9
+15,Arica y Parinacota,2023,Feria libre,20.4,0.7
+15,Arica y Parinacota,2023,Mercado Minorista,26.0,3.6
+15,Arica y Parinacota,2023,Panadería,1.3,-0.4
+15,Arica y Parinacota,2023,Supermercado,40.0,-1.0
+15,Arica y Parinacota,2024,Carnicería,12.5,0.3
+15,Arica y Parinacota,2024,Feria libre,20.0,-0.4
+15,Arica y Parinacota,2024,Mercado Minorista,25.8,-0.2
+15,Arica y Parinacota,2024,Panadería,1.4,0.1
+15,Arica y Parinacota,2024,Supermercado,40.3,0.2
+15,Arica y Parinacota,2025,Carnicería,11.8,-0.7
+15,Arica y Parinacota,2025,Feria libre,20.9,0.9
+15,Arica y Parinacota,2025,Mercado Minorista,26.2,0.4
+15,Arica y Parinacota,2025,Panadería,1.4,-0.0
+15,Arica y Parinacota,2025,Supermercado,39.7,-0.5
+15,Arica y Parinacota,2026,Carnicería,11.2,-0.7
+15,Arica y Parinacota,2026,Feria libre,21.8,1.0
+15,Arica y Parinacota,2026,Mercado Minorista,27.0,0.9
+15,Arica y Parinacota,2026,Panadería,1.4,-0.0
+15,Arica y Parinacota,2026,Supermercado,38.6,-1.1
+4,Coquimbo,2014,Carnicería,12.7,
+4,Coquimbo,2014,Feria libre,29.5,
+4,Coquimbo,2014,Panadería,2.6,
+4,Coquimbo,2014,Supermercado,55.2,
+4,Coquimbo,2015,Carnicería,14.0,1.2
+4,Coquimbo,2015,Feria libre,30.6,1.1
+4,Coquimbo,2015,Panadería,2.9,0.3
+4,Coquimbo,2015,Supermercado,52.5,-2.6
+4,Coquimbo,2016,Carnicería,17.7,3.8
+4,Coquimbo,2016,Feria libre,26.7,-3.9
+4,Coquimbo,2016,Panadería,2.6,-0.3
+4,Coquimbo,2016,Supermercado,53.0,0.4
+4,Coquimbo,2017,Carnicería,17.2,-0.6
+4,Coquimbo,2017,Feria libre,27.2,0.5
+4,Coquimbo,2017,Panadería,2.5,-0.0
+4,Coquimbo,2017,Supermercado,53.1,0.1
+4,Coquimbo,2018,Carnicería,17.2,0.1
+4,Coquimbo,2018,Feria libre,27.7,0.5
+4,Coquimbo,2018,Panadería,2.5,-0.0
+4,Coquimbo,2018,Supermercado,52.6,-0.5
+4,Coquimbo,2019,Carnicería,17.3,0.1
+4,Coquimbo,2019,Feria libre,27.7,-0.0
+4,Coquimbo,2019,Panadería,2.5,0.0
+4,Coquimbo,2019,Supermercado,52.5,-0.1
+4,Coquimbo,2020,Carnicería,17.4,0.1
+4,Coquimbo,2020,Feria libre,29.7,2.0
+4,Coquimbo,2020,Panadería,2.6,0.1
+4,Coquimbo,2020,Supermercado,50.3,-2.2
+4,Coquimbo,2021,Carnicería,16.6,-0.8
+4,Coquimbo,2021,Feria libre,31.6,1.8
+4,Coquimbo,2021,Panadería,2.4,-0.1
+4,Coquimbo,2021,Supermercado,49.4,-0.9
+4,Coquimbo,2022,Carnicería,14.8,-1.8
+4,Coquimbo,2022,Feria libre,32.6,1.0
+4,Coquimbo,2022,Panadería,2.6,0.2
+4,Coquimbo,2022,Supermercado,50.0,0.6
+4,Coquimbo,2023,Carnicería,15.6,0.9
+4,Coquimbo,2023,Feria libre,31.5,-1.1
+4,Coquimbo,2023,Panadería,2.3,-0.3
+4,Coquimbo,2023,Supermercado,50.5,0.5
+4,Coquimbo,2024,Carnicería,14.7,-0.9
+4,Coquimbo,2024,Feria libre,32.3,0.8
+4,Coquimbo,2024,Panadería,2.3,-0.0
+4,Coquimbo,2024,Supermercado,50.6,0.1
+4,Coquimbo,2025,Carnicería,15.0,0.3
+4,Coquimbo,2025,Feria libre,33.2,0.9
+4,Coquimbo,2025,Panadería,2.3,0.1
+4,Coquimbo,2025,Supermercado,49.4,-1.2
+4,Coquimbo,2026,Carnicería,14.4,-0.6
+4,Coquimbo,2026,Feria libre,33.0,-0.3
+4,Coquimbo,2026,Panadería,2.4,0.0
+4,Coquimbo,2026,Supermercado,50.3,0.9
+5,Valparaíso,2014,Carnicería,13.0,
+5,Valparaíso,2014,Feria libre,29.2,
+5,Valparaíso,2014,Panadería,2.9,
+5,Valparaíso,2014,Supermercado,54.8,
+5,Valparaíso,2015,Carnicería,13.9,0.9
+5,Valparaíso,2015,Feria libre,29.8,0.5
+5,Valparaíso,2015,Panadería,2.8,-0.1
+5,Valparaíso,2015,Supermercado,53.5,-1.4
+5,Valparaíso,2016,Carnicería,15.4,1.5
+5,Valparaíso,2016,Feria libre,25.9,-3.9
+5,Valparaíso,2016,Panadería,2.8,-0.0
+5,Valparaíso,2016,Supermercado,55.9,2.4
+5,Valparaíso,2017,Carnicería,14.4,-1.0
+5,Valparaíso,2017,Feria libre,26.7,0.8
+5,Valparaíso,2017,Panadería,2.8,-0.0
+5,Valparaíso,2017,Supermercado,56.1,0.2
+5,Valparaíso,2018,Carnicería,13.6,-0.9
+5,Valparaíso,2018,Feria libre,28.4,1.8
+5,Valparaíso,2018,Panadería,2.5,-0.2
+5,Valparaíso,2018,Supermercado,55.4,-0.7
+5,Valparaíso,2019,Carnicería,15.5,2.0
+5,Valparaíso,2019,Feria libre,30.0,1.5
+5,Valparaíso,2019,Panadería,2.6,0.0
+5,Valparaíso,2019,Supermercado,51.9,-3.5
+5,Valparaíso,2020,Carnicería,15.5,-0.0
+5,Valparaíso,2020,Feria libre,32.4,2.4
+5,Valparaíso,2020,Panadería,2.6,0.0
+5,Valparaíso,2020,Supermercado,49.5,-2.4
+5,Valparaíso,2021,Carnicería,14.9,-0.7
+5,Valparaíso,2021,Feria libre,35.1,2.7
+5,Valparaíso,2021,Panadería,2.5,-0.1
+5,Valparaíso,2021,Supermercado,47.6,-1.9
+5,Valparaíso,2022,Carnicería,14.7,-0.2
+5,Valparaíso,2022,Feria libre,35.0,-0.1
+5,Valparaíso,2022,Panadería,2.4,-0.0
+5,Valparaíso,2022,Supermercado,47.9,0.3
+5,Valparaíso,2023,Carnicería,14.4,-0.3
+5,Valparaíso,2023,Feria libre,34.3,-0.7
+5,Valparaíso,2023,Panadería,2.5,0.1
+5,Valparaíso,2023,Supermercado,48.8,0.9
+5,Valparaíso,2024,Carnicería,14.3,-0.1
+5,Valparaíso,2024,Feria libre,34.4,0.1
+5,Valparaíso,2024,Panadería,2.5,0.1
+5,Valparaíso,2024,Supermercado,48.8,-0.0
+5,Valparaíso,2025,Carnicería,14.3,-0.0
+5,Valparaíso,2025,Feria libre,35.1,0.7
+5,Valparaíso,2025,Panadería,2.5,-0.0
+5,Valparaíso,2025,Supermercado,48.1,-0.6
+5,Valparaíso,2026,Carnicería,13.5,-0.8
+5,Valparaíso,2026,Feria libre,35.9,0.8
+5,Valparaíso,2026,Panadería,2.4,-0.1
+5,Valparaíso,2026,Supermercado,48.1,0.0
+13,Metropolitana,2008,Carnicería,8.8,
+13,Metropolitana,2008,Feria libre,42.3,
+13,Metropolitana,2008,Mercado Mayorista,0.0,
+13,Metropolitana,2008,Panadería,0.0,
+13,Metropolitana,2008,Supermercado,48.9,
+13,Metropolitana,2008,Supermercado en Línea,0.0,
+13,Metropolitana,2009,Carnicería,16.9,8.1
+13,Metropolitana,2009,Feria libre,32.7,-9.6
+13,Metropolitana,2009,Mercado Mayorista,0.0,0.0
+13,Metropolitana,2009,Panadería,0.5,0.5
+13,Metropolitana,2009,Supermercado,49.9,1.0
+13,Metropolitana,2009,Supermercado en Línea,0.0,0.0
+13,Metropolitana,2010,Carnicería,23.0,6.1
+13,Metropolitana,2010,Feria libre,25.3,-7.5
+13,Metropolitana,2010,Mercado Mayorista,0.0,0.0
+13,Metropolitana,2010,Panadería,1.0,0.5
+13,Metropolitana,2010,Supermercado,50.8,0.9
+13,Metropolitana,2010,Supermercado en Línea,0.0,0.0
+13,Metropolitana,2011,Carnicería,20.0,-2.9
+13,Metropolitana,2011,Feria libre,27.6,2.3
+13,Metropolitana,2011,Mercado Mayorista,0.0,0.0
+13,Metropolitana,2011,Panadería,1.1,0.1
+13,Metropolitana,2011,Supermercado,51.3,0.5
+13,Metropolitana,2011,Supermercado en Línea,0.0,0.0
+13,Metropolitana,2012,Carnicería,15.2,-4.8
+13,Metropolitana,2012,Feria libre,39.6,12.0
+13,Metropolitana,2012,Mercado Mayorista,0.0,0.0
+13,Metropolitana,2012,Panadería,1.0,-0.1
+13,Metropolitana,2012,Supermercado,44.1,-7.1
+13,Metropolitana,2012,Supermercado en Línea,0.0,0.0
+13,Metropolitana,2013,Carnicería,13.3,-1.9
+13,Metropolitana,2013,Feria libre,29.7,-9.9
+13,Metropolitana,2013,Mercado Mayorista,2.6,2.6
+13,Metropolitana,2013,Panadería,2.2,1.2
+13,Metropolitana,2013,Supermercado,52.2,8.1
+13,Metropolitana,2013,Supermercado en Línea,0.0,0.0
+13,Metropolitana,2014,Carnicería,12.2,-1.1
+13,Metropolitana,2014,Feria libre,34.0,4.4
+13,Metropolitana,2014,Mercado Mayorista,3.7,1.1
+13,Metropolitana,2014,Panadería,2.0,-0.2
+13,Metropolitana,2014,Supermercado,48.0,-4.2
+13,Metropolitana,2014,Supermercado en Línea,0.0,0.0
+13,Metropolitana,2015,Carnicería,13.7,1.4
+13,Metropolitana,2015,Feria libre,31.9,-2.2
+13,Metropolitana,2015,Mercado Mayorista,3.6,-0.0
+13,Metropolitana,2015,Panadería,2.4,0.4
+13,Metropolitana,2015,Supermercado,48.5,0.4
+13,Metropolitana,2015,Supermercado en Línea,0.0,0.0
+13,Metropolitana,2016,Carnicería,16.7,3.0
+13,Metropolitana,2016,Feria libre,28.7,-3.1
+13,Metropolitana,2016,Mercado Mayorista,3.3,-0.4
+13,Metropolitana,2016,Panadería,2.1,-0.3
+13,Metropolitana,2016,Supermercado,49.2,0.7
+13,Metropolitana,2016,Supermercado en Línea,0.0,0.0
+13,Metropolitana,2017,Carnicería,16.9,0.2
+13,Metropolitana,2017,Feria libre,29.3,0.6
+13,Metropolitana,2017,Mercado Mayorista,3.2,-0.1
+13,Metropolitana,2017,Panadería,2.1,-0.0
+13,Metropolitana,2017,Supermercado,48.5,-0.6
+13,Metropolitana,2017,Supermercado en Línea,0.0,0.0
+13,Metropolitana,2018,Carnicería,16.4,-0.5
+13,Metropolitana,2018,Feria libre,29.3,-0.1
+13,Metropolitana,2018,Mercado Mayorista,3.7,0.6
+13,Metropolitana,2018,Panadería,2.0,-0.1
+13,Metropolitana,2018,Supermercado,48.6,0.1
+13,Metropolitana,2018,Supermercado en Línea,0.0,0.0
+13,Metropolitana,2019,Carnicería,15.8,-0.5
+13,Metropolitana,2019,Feria libre,31.2,2.0
+13,Metropolitana,2019,Mercado Mayorista,3.9,0.2
+13,Metropolitana,2019,Panadería,2.1,0.1
+13,Metropolitana,2019,Supermercado,47.0,-1.7
+13,Metropolitana,2019,Supermercado en Línea,0.0,0.0
+13,Metropolitana,2020,Carnicería,15.3,-0.5
+13,Metropolitana,2020,Feria libre,29.2,-2.0
+13,Metropolitana,2020,Mercado Mayorista,3.9,-0.1
+13,Metropolitana,2020,Panadería,2.2,0.1
+13,Metropolitana,2020,Supermercado,44.1,-2.8
+13,Metropolitana,2020,Supermercado en Línea,5.2,5.2
+13,Metropolitana,2021,Carnicería,14.6,-0.8
+13,Metropolitana,2021,Feria libre,30.2,1.0
+13,Metropolitana,2021,Mercado Mayorista,3.7,-0.2
+13,Metropolitana,2021,Panadería,1.9,-0.3
+13,Metropolitana,2021,Supermercado,41.8,-2.3
+13,Metropolitana,2021,Supermercado en Línea,7.8,2.6
+13,Metropolitana,2022,Carnicería,14.1,-0.5
+13,Metropolitana,2022,Feria libre,31.1,0.9
+13,Metropolitana,2022,Mercado Mayorista,3.5,-0.1
+13,Metropolitana,2022,Panadería,1.9,-0.0
+13,Metropolitana,2022,Supermercado,41.2,-0.6
+13,Metropolitana,2022,Supermercado en Línea,8.3,0.4
+13,Metropolitana,2023,Carnicería,13.7,-0.4
+13,Metropolitana,2023,Feria libre,31.0,-0.1
+13,Metropolitana,2023,Mercado Mayorista,3.5,-0.0
+13,Metropolitana,2023,Panadería,1.9,-0.0
+13,Metropolitana,2023,Supermercado,41.7,0.5
+13,Metropolitana,2023,Supermercado en Línea,8.2,-0.0
+13,Metropolitana,2024,Carnicería,13.7,-0.0
+13,Metropolitana,2024,Feria libre,31.7,0.7
+13,Metropolitana,2024,Mercado Mayorista,2.6,-0.9
+13,Metropolitana,2024,Panadería,1.8,-0.1
+13,Metropolitana,2024,Supermercado,42.0,0.3
+13,Metropolitana,2024,Supermercado en Línea,8.2,-0.1
+13,Metropolitana,2025,Carnicería,13.4,-0.3
+13,Metropolitana,2025,Feria libre,32.3,0.6
+13,Metropolitana,2025,Mercado Mayorista,2.1,-0.5
+13,Metropolitana,2025,Panadería,1.8,0.0
+13,Metropolitana,2025,Supermercado,42.3,0.3
+13,Metropolitana,2025,Supermercado en Línea,8.0,-0.2
+13,Metropolitana,2026,Carnicería,12.8,-0.6
+13,Metropolitana,2026,Feria libre,33.1,0.7
+13,Metropolitana,2026,Mercado Mayorista,2.3,0.1
+13,Metropolitana,2026,Panadería,1.8,-0.0
+13,Metropolitana,2026,Supermercado,42.2,-0.1
+13,Metropolitana,2026,Supermercado en Línea,7.9,-0.1
+7,Maule,2013,Carnicería,13.2,
+7,Maule,2013,Feria libre,25.6,
+7,Maule,2013,Panadería,2.2,
+7,Maule,2013,Supermercado,59.0,
+7,Maule,2014,Carnicería,13.7,0.6
+7,Maule,2014,Feria libre,29.6,4.0
+7,Maule,2014,Panadería,2.7,0.5
+7,Maule,2014,Supermercado,54.0,-5.0
+7,Maule,2015,Carnicería,15.7,2.0
+7,Maule,2015,Feria libre,26.7,-2.9
+7,Maule,2015,Panadería,2.9,0.3
+7,Maule,2015,Supermercado,54.6,0.6
+7,Maule,2016,Carnicería,18.7,2.9
+7,Maule,2016,Feria libre,25.9,-0.8
+7,Maule,2016,Panadería,2.5,-0.5
+7,Maule,2016,Supermercado,53.0,-1.7
+7,Maule,2017,Carnicería,17.4,-1.3
+7,Maule,2017,Feria libre,29.1,3.2
+7,Maule,2017,Panadería,2.0,-0.4
+7,Maule,2017,Supermercado,51.5,-1.4
+7,Maule,2018,Carnicería,16.8,-0.5
+7,Maule,2018,Feria libre,29.2,0.2
+7,Maule,2018,Panadería,2.0,-0.0
+7,Maule,2018,Supermercado,51.9,0.4
+7,Maule,2019,Carnicería,17.7,0.8
+7,Maule,2019,Feria libre,27.2,-2.0
+7,Maule,2019,Panadería,2.2,0.2
+7,Maule,2019,Supermercado,53.0,1.1
+7,Maule,2020,Carnicería,18.3,0.6
+7,Maule,2020,Feria libre,27.2,0.0
+7,Maule,2020,Panadería,2.0,-0.1
+7,Maule,2020,Supermercado,52.5,-0.5
+7,Maule,2021,Carnicería,18.2,-0.1
+7,Maule,2021,Feria libre,30.7,3.5
+7,Maule,2021,Panadería,2.0,-0.0
+7,Maule,2021,Supermercado,49.1,-3.4
+7,Maule,2022,Carnicería,17.4,-0.8
+7,Maule,2022,Feria libre,34.1,3.3
+7,Maule,2022,Panadería,2.0,0.0
+7,Maule,2022,Supermercado,46.5,-2.6
+7,Maule,2023,Carnicería,16.2,-1.2
+7,Maule,2023,Feria libre,35.6,1.5
+7,Maule,2023,Panadería,2.1,0.1
+7,Maule,2023,Supermercado,46.1,-0.4
+7,Maule,2024,Carnicería,16.7,0.5
+7,Maule,2024,Feria libre,35.3,-0.3
+7,Maule,2024,Panadería,2.0,-0.2
+7,Maule,2024,Supermercado,46.0,-0.1
+7,Maule,2025,Carnicería,16.7,0.0
+7,Maule,2025,Feria libre,35.9,0.6
+7,Maule,2025,Panadería,2.0,0.0
+7,Maule,2025,Supermercado,45.4,-0.6
+7,Maule,2026,Carnicería,16.4,-0.3
+7,Maule,2026,Feria libre,35.3,-0.6
+7,Maule,2026,Panadería,2.1,0.1
+7,Maule,2026,Supermercado,46.2,0.8
+16,Ñuble,2018,Carnicería,17.9,
+16,Ñuble,2018,Feria libre,21.3,
+16,Ñuble,2018,Panadería,2.8,
+16,Ñuble,2018,Supermercado,58.0,
+16,Ñuble,2019,Carnicería,18.4,0.5
+16,Ñuble,2019,Feria libre,20.3,-1.0
+16,Ñuble,2019,Panadería,2.7,-0.1
+16,Ñuble,2019,Supermercado,58.6,0.6
+16,Ñuble,2020,Carnicería,19.8,1.4
+16,Ñuble,2020,Feria libre,18.6,-1.7
+16,Ñuble,2020,Panadería,2.9,0.2
+16,Ñuble,2020,Supermercado,58.7,0.1
+16,Ñuble,2021,Carnicería,18.6,-1.3
+16,Ñuble,2021,Feria libre,21.0,2.4
+16,Ñuble,2021,Panadería,2.8,-0.0
+16,Ñuble,2021,Supermercado,57.6,-1.1
+16,Ñuble,2022,Carnicería,17.7,-0.9
+16,Ñuble,2022,Feria libre,23.9,2.8
+16,Ñuble,2022,Panadería,2.6,-0.2
+16,Ñuble,2022,Supermercado,55.8,-1.8
+16,Ñuble,2023,Carnicería,16.2,-1.5
+16,Ñuble,2023,Feria libre,27.8,3.9
+16,Ñuble,2023,Panadería,2.4,-0.2
+16,Ñuble,2023,Supermercado,53.6,-2.2
+16,Ñuble,2024,Carnicería,16.4,0.2
+16,Ñuble,2024,Feria libre,24.9,-2.9
+16,Ñuble,2024,Panadería,2.5,0.1
+16,Ñuble,2024,Supermercado,56.2,2.6
+16,Ñuble,2025,Carnicería,16.0,-0.4
+16,Ñuble,2025,Feria libre,27.4,2.4
+16,Ñuble,2025,Panadería,2.5,0.0
+16,Ñuble,2025,Supermercado,54.1,-2.1
+16,Ñuble,2026,Carnicería,16.1,0.0
+16,Ñuble,2026,Feria libre,25.2,-2.2
+16,Ñuble,2026,Panadería,2.6,0.0
+16,Ñuble,2026,Supermercado,56.2,2.1
+8,Biobío,2013,Carnicería,16.6,
+8,Biobío,2013,Feria libre,17.1,
+8,Biobío,2013,Panadería,3.0,
+8,Biobío,2013,Supermercado,63.3,
+8,Biobío,2014,Carnicería,15.4,-1.1
+8,Biobío,2014,Feria libre,22.4,5.3
+8,Biobío,2014,Panadería,2.9,-0.1
+8,Biobío,2014,Supermercado,59.2,-4.1
+8,Biobío,2015,Carnicería,16.2,0.8
+8,Biobío,2015,Feria libre,26.2,3.8
+8,Biobío,2015,Panadería,2.9,-0.0
+8,Biobío,2015,Supermercado,54.7,-4.5
+8,Biobío,2016,Carnicería,19.5,3.3
+8,Biobío,2016,Feria libre,24.3,-1.8
+8,Biobío,2016,Panadería,2.8,-0.1
+8,Biobío,2016,Supermercado,53.4,-1.3
+8,Biobío,2017,Carnicería,19.5,-0.0
+8,Biobío,2017,Feria libre,24.5,0.1
+8,Biobío,2017,Panadería,2.7,-0.1
+8,Biobío,2017,Supermercado,53.4,0.0
+8,Biobío,2018,Carnicería,18.1,-1.4
+8,Biobío,2018,Feria libre,26.8,2.3
+8,Biobío,2018,Panadería,2.5,-0.2
+8,Biobío,2018,Supermercado,52.6,-0.7
+8,Biobío,2019,Carnicería,18.4,0.4
+8,Biobío,2019,Feria libre,26.2,-0.6
+8,Biobío,2019,Panadería,2.7,0.2
+8,Biobío,2019,Supermercado,52.6,0.0
+8,Biobío,2020,Carnicería,22.8,4.4
+8,Biobío,2020,Feria libre,14.8,-11.4
+8,Biobío,2020,Panadería,3.5,0.8
+8,Biobío,2020,Supermercado,58.9,6.3
+8,Biobío,2021,Carnicería,20.9,-1.9
+8,Biobío,2021,Feria libre,12.0,-2.8
+8,Biobío,2021,Panadería,3.7,0.2
+8,Biobío,2021,Supermercado,63.5,4.5
+8,Biobío,2022,Carnicería,17.1,-3.9
+8,Biobío,2022,Feria libre,29.9,18.0
+8,Biobío,2022,Panadería,3.1,-0.6
+8,Biobío,2022,Supermercado,49.9,-13.5
+8,Biobío,2023,Carnicería,15.2,-1.9
+8,Biobío,2023,Feria libre,31.4,1.5
+8,Biobío,2023,Panadería,2.7,-0.4
+8,Biobío,2023,Supermercado,50.7,0.8
+8,Biobío,2024,Carnicería,16.7,1.5
+8,Biobío,2024,Feria libre,27.7,-3.7
+8,Biobío,2024,Panadería,2.7,0.0
+8,Biobío,2024,Supermercado,52.9,2.2
+8,Biobío,2025,Carnicería,16.0,-0.7
+8,Biobío,2025,Feria libre,26.8,-1.0
+8,Biobío,2025,Panadería,2.6,-0.1
+8,Biobío,2025,Supermercado,54.6,1.8
+8,Biobío,2026,Carnicería,15.3,-0.6
+8,Biobío,2026,Feria libre,26.1,-0.7
+8,Biobío,2026,Panadería,2.8,0.2
+8,Biobío,2026,Supermercado,55.8,1.1
+9,La Araucanía,2014,Carnicería,13.7,
+9,La Araucanía,2014,Feria libre,27.9,
+9,La Araucanía,2014,Mercado Mayorista,0.0,
+9,La Araucanía,2014,Mercado Minorista,0.0,
+9,La Araucanía,2014,Panadería,2.8,
+9,La Araucanía,2014,Supermercado,55.7,
+9,La Araucanía,2015,Carnicería,14.7,1.0
+9,La Araucanía,2015,Feria libre,29.0,1.1
+9,La Araucanía,2015,Mercado Mayorista,0.0,0.0
+9,La Araucanía,2015,Mercado Minorista,0.0,0.0
+9,La Araucanía,2015,Panadería,2.5,-0.3
+9,La Araucanía,2015,Supermercado,53.8,-1.8
+9,La Araucanía,2016,Carnicería,19.0,4.3
+9,La Araucanía,2016,Feria libre,20.2,-8.8
+9,La Araucanía,2016,Mercado Mayorista,0.0,0.0
+9,La Araucanía,2016,Mercado Minorista,0.0,0.0
+9,La Araucanía,2016,Panadería,2.8,0.3
+9,La Araucanía,2016,Supermercado,58.0,4.2
+9,La Araucanía,2017,Carnicería,18.4,-0.6
+9,La Araucanía,2017,Feria libre,19.5,-0.7
+9,La Araucanía,2017,Mercado Mayorista,0.0,0.0
+9,La Araucanía,2017,Mercado Minorista,0.0,0.0
+9,La Araucanía,2017,Panadería,2.7,-0.1
+9,La Araucanía,2017,Supermercado,59.4,1.4
+9,La Araucanía,2018,Carnicería,17.1,-1.3
+9,La Araucanía,2018,Feria libre,20.2,0.7
+9,La Araucanía,2018,Mercado Mayorista,0.2,0.2
+9,La Araucanía,2018,Mercado Minorista,3.3,3.3
+9,La Araucanía,2018,Panadería,2.6,-0.1
+9,La Araucanía,2018,Supermercado,56.6,-2.7
+9,La Araucanía,2019,Carnicería,16.6,-0.6
+9,La Araucanía,2019,Feria libre,20.8,0.6
+9,La Araucanía,2019,Mercado Mayorista,0.7,0.5
+9,La Araucanía,2019,Mercado Minorista,5.9,2.6
+9,La Araucanía,2019,Panadería,2.4,-0.2
+9,La Araucanía,2019,Supermercado,53.7,-2.9
+9,La Araucanía,2020,Carnicería,15.3,-1.3
+9,La Araucanía,2020,Feria libre,23.3,2.5
+9,La Araucanía,2020,Mercado Mayorista,0.6,-0.0
+9,La Araucanía,2020,Mercado Minorista,7.3,1.4
+9,La Araucanía,2020,Panadería,2.3,-0.1
+9,La Araucanía,2020,Supermercado,51.2,-2.6
+9,La Araucanía,2021,Carnicería,14.4,-0.9
+9,La Araucanía,2021,Feria libre,24.7,1.5
+9,La Araucanía,2021,Mercado Mayorista,0.6,-0.1
+9,La Araucanía,2021,Mercado Minorista,9.4,2.1
+9,La Araucanía,2021,Panadería,2.2,-0.1
+9,La Araucanía,2021,Supermercado,48.6,-2.6
+9,La Araucanía,2022,Carnicería,15.3,0.9
+9,La Araucanía,2022,Feria libre,21.7,-3.1
+9,La Araucanía,2022,Mercado Mayorista,0.6,0.0
+9,La Araucanía,2022,Mercado Minorista,10.3,0.9
+9,La Araucanía,2022,Panadería,2.4,0.2
+9,La Araucanía,2022,Supermercado,49.7,1.1
+9,La Araucanía,2023,Carnicería,15.0,-0.3
+9,La Araucanía,2023,Feria libre,20.6,-1.1
+9,La Araucanía,2023,Mercado Mayorista,1.1,0.5
+9,La Araucanía,2023,Mercado Minorista,10.2,-0.2
+9,La Araucanía,2023,Panadería,2.3,-0.0
+9,La Araucanía,2023,Supermercado,50.8,1.1
+9,La Araucanía,2024,Carnicería,14.4,-0.6
+9,La Araucanía,2024,Feria libre,20.3,-0.3
+9,La Araucanía,2024,Mercado Mayorista,1.4,0.4
+9,La Araucanía,2024,Mercado Minorista,9.4,-0.8
+9,La Araucanía,2024,Panadería,2.4,0.0
+9,La Araucanía,2024,Supermercado,52.1,1.2
+9,La Araucanía,2025,Carnicería,13.4,-1.0
+9,La Araucanía,2025,Feria libre,21.0,0.6
+9,La Araucanía,2025,Mercado Mayorista,1.4,-0.1
+9,La Araucanía,2025,Mercado Minorista,8.7,-0.7
+9,La Araucanía,2025,Panadería,2.3,-0.0
+9,La Araucanía,2025,Supermercado,53.1,1.1
+9,La Araucanía,2026,Carnicería,14.0,0.5
+9,La Araucanía,2026,Feria libre,19.1,-1.9
+9,La Araucanía,2026,Mercado Mayorista,2.5,1.1
+9,La Araucanía,2026,Mercado Minorista,10.0,1.3
+9,La Araucanía,2026,Panadería,2.3,-0.1
+9,La Araucanía,2026,Supermercado,52.3,-0.9
+10,Los Lagos,2014,Carnicería,14.7,
+10,Los Lagos,2014,Feria libre,15.0,
+10,Los Lagos,2014,Panadería,3.0,
+10,Los Lagos,2014,Supermercado,67.3,
+10,Los Lagos,2015,Carnicería,11.2,-3.5
+10,Los Lagos,2015,Feria libre,15.7,0.7
+10,Los Lagos,2015,Panadería,2.4,-0.6
+10,Los Lagos,2015,Supermercado,70.7,3.3
+10,Los Lagos,2016,Carnicería,14.8,3.6
+10,Los Lagos,2016,Feria libre,10.0,-5.7
+10,Los Lagos,2016,Panadería,2.5,0.0
+10,Los Lagos,2016,Supermercado,72.7,2.1
+10,Los Lagos,2017,Carnicería,13.1,-1.7
+10,Los Lagos,2017,Feria libre,9.0,-1.1
+10,Los Lagos,2017,Panadería,2.9,0.4
+10,Los Lagos,2017,Supermercado,75.1,2.4
+10,Los Lagos,2018,Carnicería,12.7,-0.4
+10,Los Lagos,2018,Feria libre,9.5,0.6
+10,Los Lagos,2018,Panadería,2.7,-0.2
+10,Los Lagos,2018,Supermercado,75.1,-0.0
+10,Los Lagos,2019,Carnicería,15.3,2.6
+10,Los Lagos,2019,Feria libre,11.0,1.4
+10,Los Lagos,2019,Panadería,2.5,-0.2
+10,Los Lagos,2019,Supermercado,71.3,-3.8
+10,Los Lagos,2020,Carnicería,11.9,-3.4
+10,Los Lagos,2020,Feria libre,9.3,-1.6
+10,Los Lagos,2020,Panadería,2.6,0.1
+10,Los Lagos,2020,Supermercado,76.2,4.9
+10,Los Lagos,2021,Carnicería,11.3,-0.6
+10,Los Lagos,2021,Feria libre,9.2,-0.1
+10,Los Lagos,2021,Panadería,2.7,0.1
+10,Los Lagos,2021,Supermercado,76.8,0.6
+10,Los Lagos,2022,Carnicería,13.3,2.0
+10,Los Lagos,2022,Feria libre,12.8,3.6
+10,Los Lagos,2022,Panadería,3.1,0.4
+10,Los Lagos,2022,Supermercado,70.8,-6.1
+10,Los Lagos,2023,Carnicería,15.0,1.7
+10,Los Lagos,2023,Feria libre,13.5,0.7
+10,Los Lagos,2023,Panadería,2.8,-0.3
+10,Los Lagos,2023,Supermercado,68.7,-2.0
+10,Los Lagos,2024,Carnicería,16.4,1.4
+10,Los Lagos,2024,Feria libre,14.1,0.6
+10,Los Lagos,2024,Panadería,3.0,0.2
+10,Los Lagos,2024,Supermercado,66.5,-2.2
+10,Los Lagos,2025,Carnicería,16.4,-0.0
+10,Los Lagos,2025,Feria libre,14.8,0.7
+10,Los Lagos,2025,Panadería,3.1,0.1
+10,Los Lagos,2025,Supermercado,65.8,-0.7
+10,Los Lagos,2026,Carnicería,17.1,0.8
+10,Los Lagos,2026,Feria libre,15.8,1.0
+10,Los Lagos,2026,Panadería,2.7,-0.4
+10,Los Lagos,2026,Supermercado,64.3,-1.4

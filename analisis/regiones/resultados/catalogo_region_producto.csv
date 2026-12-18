@@ -1,0 +1,996 @@
+id_region,region,slug,label,unidad,grupo,primera_semana,ultima_semana,semanas_con_precio,semanas_ult52,vigente,en_catalogo_rm,primer_anio_completo
+15,Arica y Parinacota,tomate,Tomate,kg,Hortalizas,2014-10-06,2026-12-07,636,52,True,True,2015.0
+15,Arica y Parinacota,palta,Palta,kg,Frutas,2014-10-06,2026-12-07,591,52,True,True,2015.0
+15,Arica y Parinacota,limon,Limón,kg,Frutas,2014-10-06,2026-12-07,636,52,True,True,2015.0
+15,Arica y Parinacota,lechuga,Lechuga,un,Hortalizas,2014-10-06,2026-12-07,636,52,True,True,2015.0
+15,Arica y Parinacota,pimiento,Pimiento,un,Hortalizas,2014-10-13,2026-12-07,634,52,True,True,2015.0
+15,Arica y Parinacota,manzana,Manzana,kg,Frutas,2014-10-06,2026-12-07,620,52,True,True,2015.0
+15,Arica y Parinacota,platano,Plátano,kg,Frutas,2014-10-06,2026-12-07,636,52,True,True,2015.0
+15,Arica y Parinacota,naranja,Naranja,kg,Frutas,2014-10-06,2026-12-07,636,52,True,True,2015.0
+15,Arica y Parinacota,pera,Pera,kg,Frutas,2014-10-06,2026-12-07,581,52,True,True,2015.0
+15,Arica y Parinacota,mandarina,Mandarina,kg,Frutas,2014-10-06,2026-12-07,414,41,True,True,
+15,Arica y Parinacota,ajo,Ajo,un,Hortalizas,2014-10-06,2026-12-07,552,52,True,True,2015.0
+15,Arica y Parinacota,alcachofa,Alcachofa,un,Hortalizas,2015-10-05,2026-09-07,237,7,False,True,
+15,Arica y Parinacota,arandano_(blue),Arándano (blue),kg,Frutas,2023-12-11,2026-01-05,10,4,False,True,
+15,Arica y Parinacota,brocoli,Brócoli,un,Hortalizas,2014-10-06,2026-12-07,636,52,True,True,2015.0
+15,Arica y Parinacota,cereza,Cereza,kg,Frutas,2014-12-08,2026-12-07,129,14,True,True,
+15,Arica y Parinacota,chirimoya,Chirimoya,kg,Frutas,2014-10-06,2026-12-07,115,19,True,True,
+15,Arica y Parinacota,choclo,Choclo,un,Hortalizas,2014-10-13,2026-07-06,421,27,False,True,2015.0
+15,Arica y Parinacota,ciruela,Ciruela,kg,Frutas,2015-01-12,2026-05-25,217,21,False,True,
+15,Arica y Parinacota,coliflor,Coliflor,un,Hortalizas,2014-10-06,2026-12-07,626,48,True,True,2015.0
+15,Arica y Parinacota,damasco,Damasco,kg,Frutas,2014-12-01,2026-12-07,80,10,True,True,
+15,Arica y Parinacota,durazno,Durazno,kg,Frutas,2014-12-01,2026-12-07,248,19,True,True,
+15,Arica y Parinacota,frutilla,Frutilla,kg,Frutas,2015-01-12,2026-12-07,302,50,True,True,2025.0
+15,Arica y Parinacota,haba,Haba,kg,Hortalizas,2016-08-08,2018-11-19,29,0,False,True,
+15,Arica y Parinacota,kiwi,Kiwi,kg,Frutas,2014-10-06,2026-12-07,417,34,True,True,2024.0
+15,Arica y Parinacota,mango,Mango,kg,Frutas,2014-11-03,2026-12-07,605,51,True,True,2015.0
+15,Arica y Parinacota,melon,Melón,un,Hortalizas,2015-01-12,2026-04-27,200,20,False,True,
+15,Arica y Parinacota,nectarin,Nectarín,kg,Frutas,2014-12-01,2026-12-07,245,20,True,True,
+15,Arica y Parinacota,papa,Papa,kg,Hortalizas,2014-10-06,2026-12-07,636,52,True,True,2015.0
+15,Arica y Parinacota,poroto_granado,Poroto granado,kg,Hortalizas,2014-12-01,2026-05-04,36,14,False,True,
+15,Arica y Parinacota,poroto_verde,Poroto verde,kg,Hortalizas,2014-10-13,2026-08-31,519,33,False,True,2015.0
+15,Arica y Parinacota,sandia,Sandia,kg,Hortalizas,2016-01-25,2016-02-22,5,0,False,True,
+15,Arica y Parinacota,tuna,Tuna,kg,Frutas,2017-04-03,2026-11-23,95,31,False,True,
+15,Arica y Parinacota,uva,Uva,kg,Frutas,2015-01-12,2026-05-25,252,20,False,True,
+15,Arica y Parinacota,zanahoria,Zanahoria,kg,Hortalizas,2014-10-27,2026-12-07,633,52,True,True,2015.0
+15,Arica y Parinacota,zapallo,Zapallo,kg,Hortalizas,2014-10-06,2026-12-07,395,29,True,True,2015.0
+15,Arica y Parinacota,zapallo_italiano,Zapallo italiano,kg,Hortalizas,2016-01-04,2024-10-28,17,0,False,True,
+4,Coquimbo,asado_de_tira,Asado de tira,kg,Carne bovina,2015-12-14,2026-12-07,522,52,True,True,2016.0
+4,Coquimbo,asado_carnicero,Asado carnicero,kg,Carne bovina,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,tomate,Tomate,kg,Hortalizas,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,palta,Palta,kg,Frutas,2014-06-02,2026-12-07,647,52,True,True,2015.0
+4,Coquimbo,limon,Limón,kg,Frutas,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,marraqueta,Marraqueta,kg,Pan,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,lechuga,Lechuga,un,Hortalizas,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,pepino,Pepino,un,Hortalizas,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,pimiento,Pimiento,un,Hortalizas,2014-06-02,2026-12-07,633,52,True,True,2015.0
+4,Coquimbo,manzana,Manzana,kg,Frutas,2014-06-02,2026-12-07,635,52,True,True,2015.0
+4,Coquimbo,platano,Plátano,kg,Frutas,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,naranja,Naranja,kg,Frutas,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,pera,Pera,kg,Frutas,2014-06-02,2026-12-07,610,51,True,True,2015.0
+4,Coquimbo,mandarina,Mandarina,kg,Frutas,2014-06-09,2026-12-07,445,50,True,True,2024.0
+4,Coquimbo,mantequilla,Mantequilla,kg,Lácteos - Huevos - Margarinas,2014-06-02,2026-12-07,571,52,True,True,2015.0
+4,Coquimbo,queso_gauda,Queso Gauda,kg,Lácteos - Huevos - Margarinas,2014-06-02,2026-12-07,571,52,True,True,2015.0
+4,Coquimbo,huevos,Huevos,un,Lácteos - Huevos - Margarinas,2014-06-02,2026-12-07,650,52,True,True,2015.0
+4,Coquimbo,leche_entera,Leche entera,l,Lácteos - Huevos - Margarinas,2014-06-02,2026-12-07,571,52,True,True,2015.0
+4,Coquimbo,abastero,Abastero,kg,Carne bovina,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,aceite_de_oliva,Aceite de oliva,l,Abarrotes y otros,2024-12-16,2026-12-07,104,52,True,True,2025.0
+4,Coquimbo,aceite_maravilla,Aceite maravilla,l,Abarrotes y otros,2014-06-02,2026-12-07,571,52,True,True,2015.0
+4,Coquimbo,aceite_vegetal,Aceite vegetal,l,Abarrotes y otros,2014-06-02,2026-12-07,571,52,True,True,2015.0
+4,Coquimbo,ajo,Ajo,un,Hortalizas,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,alcachofa,Alcachofa,un,Hortalizas,2014-09-22,2026-11-30,355,34,False,True,
+4,Coquimbo,apio,Apio,un,Hortalizas,2014-06-02,2026-12-07,647,52,True,True,2015.0
+4,Coquimbo,arroz_grano_ancho_grado_1,Arroz grano ancho grado 1,kg,Abarrotes y otros,2014-06-02,2026-12-07,571,52,True,True,2015.0
+4,Coquimbo,arroz_grano_ancho_grado_2,Arroz grano ancho grado 2,kg,Abarrotes y otros,2014-06-02,2026-12-07,571,52,True,True,2015.0
+4,Coquimbo,arroz_grano_largo_delgado_grado_2,Arroz grano largo delgado grado 2,kg,Abarrotes y otros,2014-06-02,2026-12-07,566,52,True,True,2015.0
+4,Coquimbo,arvejas_verdes_partidas,Arvejas verdes partidas,kg,Abarrotes y otros,2015-12-14,2026-12-07,569,52,True,True,2016.0
+4,Coquimbo,arveja_verde,Arveja Verde,kg,Hortalizas,2016-08-29,2026-10-26,48,1,False,True,
+4,Coquimbo,asiento,Asiento,kg,Carne bovina,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,azucar,Azúcar,kg,Abarrotes y otros,2014-06-02,2026-12-07,570,51,True,True,2015.0
+4,Coquimbo,brocoli,Brócoli,un,Hortalizas,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,cerdo_costillar,Cerdo Costillar,kg,Carne de Cerdo - Ave - Cordero,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,cerdo_lomo,Cerdo Lomo,kg,Carne de Cerdo - Ave - Cordero,2014-06-02,2026-12-07,626,52,True,True,2015.0
+4,Coquimbo,cerdo_pulpa_c/hueso,Cerdo Pulpa c/hueso,kg,Carne de Cerdo - Ave - Cordero,2015-07-13,2026-12-07,568,50,True,True,2016.0
+4,Coquimbo,cerdo_pulpa_s/hueso,Cerdo Pulpa s/hueso,kg,Carne de Cerdo - Ave - Cordero,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,cereza,Cereza,kg,Frutas,2014-11-24,2026-12-07,165,16,True,True,
+4,Coquimbo,chirimoya,Chirimoya,kg,Frutas,2014-09-15,2026-12-07,128,20,True,True,
+4,Coquimbo,choclillo,Choclillo,kg,Carne bovina,2015-10-05,2026-12-07,584,52,True,True,2016.0
+4,Coquimbo,choclo,Choclo,un,Hortalizas,2014-06-02,2026-12-07,614,52,True,True,2015.0
+4,Coquimbo,chuleta_(centro),Chuleta (centro),kg,Carne de Cerdo - Ave - Cordero,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,chuleta_(parrillera),Chuleta (Parrillera),kg,Carne de Cerdo - Ave - Cordero,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,ciruela,Ciruela,kg,Frutas,2015-01-12,2026-12-07,229,26,True,True,
+4,Coquimbo,coliflor,Coliflor,un,Hortalizas,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,cordero,Cordero,kg,Carne de Cerdo - Ave - Cordero,2016-12-26,2019-06-10,106,0,False,True,2018.0
+4,Coquimbo,damasco,Damasco,kg,Frutas,2014-11-24,2026-12-07,99,12,True,True,
+4,Coquimbo,durazno,Durazno,kg,Frutas,2014-11-24,2026-12-07,246,19,True,True,
+4,Coquimbo,espinaca,Espinaca,kg,Hortalizas,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,esparragos,Espárragos,kg,Hortalizas,2022-11-28,2025-11-17,24,0,False,True,
+4,Coquimbo,estomaguillo_(tapabarriga),Estomaguillo (Tapabarriga),kg,Carne bovina,2015-10-05,2026-12-07,583,52,True,True,2016.0
+4,Coquimbo,filete,Filete,kg,Carne bovina,2014-06-02,2026-12-07,648,52,True,True,2015.0
+4,Coquimbo,frutilla,Frutilla,kg,Frutas,2014-11-17,2026-12-07,253,16,True,True,
+4,Coquimbo,ganso,Ganso,kg,Carne bovina,2015-10-05,2026-12-07,583,52,True,True,2016.0
+4,Coquimbo,garbanzos_sin_piel,Garbanzos sin piel,kg,Abarrotes y otros,2014-06-02,2026-12-07,650,52,True,True,2015.0
+4,Coquimbo,haba,Haba,kg,Hortalizas,2014-09-22,2026-06-08,222,14,False,True,
+4,Coquimbo,hallulla_corriente,Hallulla corriente,kg,Pan,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,hallulla_especial,Hallulla especial,kg,Pan,2014-06-02,2026-12-07,626,52,True,True,2015.0
+4,Coquimbo,hallulla_integral,Hallulla integral,kg,Pan,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,harina_con_polvos_de_hornear,Harina con polvos de hornear,kg,Abarrotes y otros,2014-06-02,2026-12-07,570,51,True,True,2015.0
+4,Coquimbo,harina_sin_polvos_de_hornear,Harina sin polvos de hornear,kg,Abarrotes y otros,2014-06-02,2026-12-07,570,51,True,True,2015.0
+4,Coquimbo,huachalomo,Huachalomo,kg,Carne bovina,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,huevo_blanco_extra_grande_(extra),Huevo blanco extra grande (extra),un,Lácteos - Huevos - Margarinas,2026-06-08,2026-12-07,26,26,True,True,
+4,Coquimbo,huevo_blanco_grande_(primera),Huevo blanco grande (primera),un,Lácteos - Huevos - Margarinas,2014-06-02,2026-12-07,486,52,True,True,2015.0
+4,Coquimbo,kiwi,Kiwi,kg,Frutas,2014-06-09,2026-12-07,447,34,True,True,2016.0
+4,Coquimbo,leche_en_polvo_descremada,Leche en Polvo Descremada,kg,Lácteos - Huevos - Margarinas,2014-06-02,2026-12-07,570,51,True,True,2015.0
+4,Coquimbo,leche_en_polvo_entera,Leche en Polvo Entera,kg,Lácteos - Huevos - Margarinas,2014-06-02,2026-12-07,570,51,True,True,2015.0
+4,Coquimbo,leche_fluida_descremada,Leche Fluida Descremada,l,Lácteos - Huevos - Margarinas,2014-06-02,2026-12-07,571,52,True,True,2015.0
+4,Coquimbo,lentejas_6_mm,Lentejas 6 mm,kg,Abarrotes y otros,2014-06-02,2026-12-07,650,52,True,True,2015.0
+4,Coquimbo,lomo_liso,Lomo Liso,kg,Carne bovina,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,lomo_vetado,Lomo Vetado,kg,Carne bovina,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,malaya,Malaya,kg,Carne bovina,2015-12-14,2024-12-16,288,0,False,True,2016.0
+4,Coquimbo,mango,Mango,kg,Frutas,2014-10-27,2026-12-07,632,52,True,True,2015.0
+4,Coquimbo,margarina,Margarina,kg,Lácteos - Huevos - Margarinas,2014-06-02,2026-12-07,571,52,True,True,2015.0
+4,Coquimbo,melon,Melón,un,Hortalizas,2015-01-05,2026-04-20,211,19,False,True,
+4,Coquimbo,miel,Miel,kg,Abarrotes y otros,2019-01-21,2023-11-06,168,0,False,True,2019.0
+4,Coquimbo,nectarin,Nectarín,kg,Frutas,2014-11-24,2026-12-07,252,22,True,True,
+4,Coquimbo,osobuco,Osobuco,kg,Carne bovina,2014-08-25,2026-12-07,579,52,True,True,2015.0
+4,Coquimbo,palanca,Palanca,kg,Carne bovina,2015-12-14,2026-12-07,561,52,True,True,2016.0
+4,Coquimbo,pan_amasado,Pan amasado,kg,Pan,2014-08-25,2026-12-07,638,52,True,True,2015.0
+4,Coquimbo,papa,Papa,kg,Hortalizas,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,pavo_osobuco,Pavo Osobuco,kg,Carne de Cerdo - Ave - Cordero,2015-12-14,2025-03-24,473,0,False,True,2016.0
+4,Coquimbo,pavo_pechuga_s/hueso,Pavo Pechuga s/hueso,kg,Carne de Cerdo - Ave - Cordero,2014-06-02,2026-10-05,376,17,False,True,2015.0
+4,Coquimbo,pavo_trutro_ala,Pavo Trutro Ala,kg,Carne de Cerdo - Ave - Cordero,2015-12-14,2026-12-07,510,14,True,True,2016.0
+4,Coquimbo,pavo_trutro_corto,Pavo Trutro Corto,kg,Carne de Cerdo - Ave - Cordero,2014-06-02,2026-07-20,537,5,False,True,2015.0
+4,Coquimbo,plateada,Plateada,kg,Carne bovina,2014-08-25,2026-12-07,642,52,True,True,2015.0
+4,Coquimbo,pollo_entero,Pollo Entero,kg,Carne de Cerdo - Ave - Cordero,2014-06-02,2026-12-07,639,52,True,True,2015.0
+4,Coquimbo,pollo_ganso,Pollo Ganso,kg,Carne bovina,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,pollo_pechuga,Pollo Pechuga,kg,Carne de Cerdo - Ave - Cordero,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,pollo_pechuga_deshuesada,Pollo Pechuga Deshuesada,kg,Carne de Cerdo - Ave - Cordero,2015-08-03,2026-12-07,593,52,True,True,2016.0
+4,Coquimbo,pollo_trutro_entero,Pollo Trutro Entero,kg,Carne de Cerdo - Ave - Cordero,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,poroto_granado,Poroto granado,kg,Hortalizas,2014-11-24,2026-12-07,293,27,True,True,
+4,Coquimbo,poroto_hallado,Poroto Hallado,kg,Abarrotes y otros,2014-06-02,2026-12-07,588,51,True,True,2015.0
+4,Coquimbo,poroto_negro,Poroto Negro,kg,Abarrotes y otros,2015-12-14,2026-12-07,563,52,True,True,2016.0
+4,Coquimbo,poroto_tortola,Poroto Tórtola,kg,Abarrotes y otros,2014-06-02,2026-12-07,649,52,True,True,2015.0
+4,Coquimbo,poroto_verde,Poroto verde,kg,Hortalizas,2014-06-02,2026-12-07,644,50,True,True,2015.0
+4,Coquimbo,posta_negra,Posta Negra,kg,Carne bovina,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,posta_paleta,Posta Paleta,kg,Carne bovina,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,posta_rosada,Posta Rosada,kg,Carne bovina,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,punta_de_ganso,Punta de Ganso,kg,Carne bovina,2015-12-07,2026-12-07,567,52,True,True,2016.0
+4,Coquimbo,punta_paleta,Punta paleta,kg,Carne bovina,2015-10-05,2026-12-07,584,52,True,True,2016.0
+4,Coquimbo,punta_picana,Punta picana,kg,Carne bovina,2015-10-05,2026-12-07,580,52,True,True,2016.0
+4,Coquimbo,queso_chanco,Queso Chanco,kg,Lácteos - Huevos - Margarinas,2014-06-02,2026-12-07,571,52,True,True,2015.0
+4,Coquimbo,queso_mantecoso,Queso Mantecoso,kg,Lácteos - Huevos - Margarinas,2014-06-02,2026-12-07,571,52,True,True,2015.0
+4,Coquimbo,quinoa,Quinoa,kg,Abarrotes y otros,2019-01-21,2026-12-07,329,52,True,True,2019.0
+4,Coquimbo,repollo,Repollo,un,Hortalizas,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,sandia,Sandia,un,Hortalizas,2015-01-05,2026-03-30,200,16,False,True,
+4,Coquimbo,sobrecostilla,Sobrecostilla,kg,Carne bovina,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,spaghetti_n°5,Spaghetti N°5,kg,Abarrotes y otros,2014-06-02,2026-12-07,571,52,True,True,2015.0
+4,Coquimbo,tapapecho,Tapapecho,kg,Carne bovina,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,tuna,Tuna,kg,Frutas,2014-06-09,2026-11-09,157,36,False,True,2025.0
+4,Coquimbo,uva,Uva,kg,Frutas,2014-06-02,2026-06-29,315,29,False,True,
+4,Coquimbo,yoghurt,Yoghurt,kg,Lácteos - Huevos - Margarinas,2023-07-03,2026-12-07,180,52,True,True,2024.0
+4,Coquimbo,yoghurt_(vainilla_o_frutilla),Yoghurt (vainilla ó frutilla),kg,Lácteos - Huevos - Margarinas,2014-06-02,2023-06-26,391,0,False,True,2015.0
+4,Coquimbo,zanahoria,Zanahoria,kg,Hortalizas,2014-10-27,2026-12-07,633,52,True,True,2015.0
+4,Coquimbo,zapallo,Zapallo,kg,Hortalizas,2014-06-02,2026-12-07,654,52,True,True,2015.0
+4,Coquimbo,zapallo_italiano,Zapallo italiano,un,Hortalizas,2014-06-02,2026-12-07,654,52,True,True,2015.0
+5,Valparaíso,asado_de_tira,Asado de tira,kg,Carne bovina,2015-12-14,2026-12-07,574,52,True,True,2016.0
+5,Valparaíso,asado_carnicero,Asado carnicero,kg,Carne bovina,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,tomate,Tomate,kg,Hortalizas,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,palta,Palta,kg,Frutas,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,limon,Limón,kg,Frutas,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,marraqueta,Marraqueta,kg,Pan,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,lechuga,Lechuga,un,Hortalizas,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,pepino,Pepino,un,Hortalizas,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,pimiento,Pimiento,un,Hortalizas,2014-07-07,2026-12-07,619,52,True,True,2015.0
+5,Valparaíso,manzana,Manzana,kg,Frutas,2014-07-07,2026-12-07,634,52,True,True,2015.0
+5,Valparaíso,platano,Plátano,kg,Frutas,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,naranja,Naranja,kg,Frutas,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,pera,Pera,kg,Frutas,2014-07-07,2026-12-07,625,52,True,True,2015.0
+5,Valparaíso,mandarina,Mandarina,kg,Frutas,2014-07-07,2026-12-07,441,52,True,True,2024.0
+5,Valparaíso,mantequilla,Mantequilla,kg,Lácteos - Huevos - Margarinas,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,queso_gauda,Queso Gauda,kg,Lácteos - Huevos - Margarinas,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,huevos,Huevos,un,Lácteos - Huevos - Margarinas,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,leche_entera,Leche entera,l,Lácteos - Huevos - Margarinas,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,abastero,Abastero,kg,Carne bovina,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,aceite_de_oliva,Aceite de oliva,l,Abarrotes y otros,2024-12-16,2026-12-07,104,52,True,True,2025.0
+5,Valparaíso,aceite_maravilla,Aceite maravilla,l,Abarrotes y otros,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,aceite_vegetal,Aceite vegetal,l,Abarrotes y otros,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,ajo,Ajo,un,Hortalizas,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,alcachofa,Alcachofa,un,Hortalizas,2014-09-22,2026-12-07,375,33,True,True,
+5,Valparaíso,apio,Apio,un,Hortalizas,2014-07-07,2026-12-07,641,52,True,True,2015.0
+5,Valparaíso,arroz_grano_ancho_grado_1,Arroz grano ancho grado 1,kg,Abarrotes y otros,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,arroz_grano_ancho_grado_2,Arroz grano ancho grado 2,kg,Abarrotes y otros,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,arroz_grano_largo_delgado_grado_2,Arroz grano largo delgado grado 2,kg,Abarrotes y otros,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,arvejas_verdes_partidas,Arvejas verdes partidas,kg,Abarrotes y otros,2015-12-14,2026-12-07,574,52,True,True,2016.0
+5,Valparaíso,arveja_verde,Arveja Verde,kg,Hortalizas,2016-04-04,2026-11-30,305,17,False,True,2019.0
+5,Valparaíso,arandano_(blue),Arándano (blue),kg,Frutas,2016-10-24,2026-12-07,247,41,True,True,
+5,Valparaíso,asiento,Asiento,kg,Carne bovina,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,azucar,Azúcar,kg,Abarrotes y otros,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,brocoli,Brócoli,un,Hortalizas,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,cerdo_costillar,Cerdo Costillar,kg,Carne de Cerdo - Ave - Cordero,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,cerdo_lomo,Cerdo Lomo,kg,Carne de Cerdo - Ave - Cordero,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,cerdo_pulpa_c/hueso,Cerdo Pulpa c/hueso,kg,Carne de Cerdo - Ave - Cordero,2015-07-27,2026-12-07,594,52,True,True,2016.0
+5,Valparaíso,cerdo_pulpa_s/hueso,Cerdo Pulpa s/hueso,kg,Carne de Cerdo - Ave - Cordero,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,cereza,Cereza,kg,Frutas,2014-11-24,2026-12-07,186,19,True,True,
+5,Valparaíso,chirimoya,Chirimoya,kg,Frutas,2014-09-22,2026-12-07,130,20,True,True,
+5,Valparaíso,choclillo,Choclillo,kg,Carne bovina,2015-10-05,2026-12-07,584,52,True,True,2016.0
+5,Valparaíso,choclo,Choclo,un,Hortalizas,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,chuleta_(centro),Chuleta (centro),kg,Carne de Cerdo - Ave - Cordero,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,chuleta_(parrillera),Chuleta (Parrillera),kg,Carne de Cerdo - Ave - Cordero,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,ciruela,Ciruela,kg,Frutas,2015-01-12,2026-12-07,233,26,True,True,
+5,Valparaíso,coliflor,Coliflor,un,Hortalizas,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,cordero,Cordero,kg,Carne de Cerdo - Ave - Cordero,2016-12-26,2020-12-14,175,0,False,True,2017.0
+5,Valparaíso,damasco,Damasco,kg,Frutas,2014-11-24,2026-12-07,106,11,True,True,
+5,Valparaíso,durazno,Durazno,kg,Frutas,2014-11-24,2026-12-07,265,24,True,True,
+5,Valparaíso,espinaca,Espinaca,kg,Hortalizas,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,esparragos,Espárragos,kg,Hortalizas,2018-12-10,2026-12-07,69,12,True,True,
+5,Valparaíso,estomaguillo_(tapabarriga),Estomaguillo (Tapabarriga),kg,Carne bovina,2015-10-05,2026-12-07,584,52,True,True,2016.0
+5,Valparaíso,filete,Filete,kg,Carne bovina,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,frambuesa,Frambuesa,kg,Frutas,2016-12-19,2026-12-07,138,3,True,True,
+5,Valparaíso,frutilla,Frutilla,kg,Frutas,2014-10-27,2026-12-07,527,52,True,True,2020.0
+5,Valparaíso,ganso,Ganso,kg,Carne bovina,2015-10-05,2026-12-07,584,52,True,True,2016.0
+5,Valparaíso,garbanzos_sin_piel,Garbanzos sin piel,kg,Abarrotes y otros,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,haba,Haba,kg,Hortalizas,2014-09-22,2026-12-07,308,19,True,True,
+5,Valparaíso,hallulla_corriente,Hallulla corriente,kg,Pan,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,hallulla_especial,Hallulla especial,kg,Pan,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,hallulla_integral,Hallulla integral,kg,Pan,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,harina_con_polvos_de_hornear,Harina con polvos de hornear,kg,Abarrotes y otros,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,harina_sin_polvos_de_hornear,Harina sin polvos de hornear,kg,Abarrotes y otros,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,huachalomo,Huachalomo,kg,Carne bovina,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,huevo_blanco_extra_grande_(extra),Huevo blanco extra grande (extra),un,Lácteos - Huevos - Margarinas,2025-12-29,2026-12-07,50,50,True,True,2026.0
+5,Valparaíso,huevo_blanco_grande_(primera),Huevo blanco grande (primera),un,Lácteos - Huevos - Margarinas,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,kiwi,Kiwi,kg,Frutas,2014-07-07,2026-12-07,451,34,True,True,2016.0
+5,Valparaíso,leche_en_polvo_descremada,Leche en Polvo Descremada,kg,Lácteos - Huevos - Margarinas,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,leche_en_polvo_entera,Leche en Polvo Entera,kg,Lácteos - Huevos - Margarinas,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,leche_fluida_descremada,Leche Fluida Descremada,l,Lácteos - Huevos - Margarinas,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,lentejas_6_mm,Lentejas 6 mm,kg,Abarrotes y otros,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,lomo_liso,Lomo Liso,kg,Carne bovina,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,lomo_vetado,Lomo Vetado,kg,Carne bovina,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,malaya,Malaya,kg,Carne bovina,2016-05-16,2026-11-30,405,50,False,True,2017.0
+5,Valparaíso,mango,Mango,kg,Frutas,2014-10-27,2026-12-07,633,52,True,True,2015.0
+5,Valparaíso,margarina,Margarina,kg,Lácteos - Huevos - Margarinas,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,melon,Melón,un,Hortalizas,2015-01-05,2026-04-27,219,20,False,True,
+5,Valparaíso,miel,Miel,kg,Abarrotes y otros,2019-01-21,2026-12-07,412,52,True,True,2019.0
+5,Valparaíso,nectarin,Nectarín,kg,Frutas,2014-11-24,2026-12-07,258,22,True,True,
+5,Valparaíso,osobuco,Osobuco,kg,Carne bovina,2014-09-01,2026-12-07,641,52,True,True,2015.0
+5,Valparaíso,palanca,Palanca,kg,Carne bovina,2015-12-14,2026-12-07,574,52,True,True,2016.0
+5,Valparaíso,pan_amasado,Pan amasado,kg,Pan,2014-09-01,2026-12-07,641,52,True,True,2015.0
+5,Valparaíso,papa,Papa,kg,Hortalizas,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,pavo_osobuco,Pavo Osobuco,kg,Carne de Cerdo - Ave - Cordero,2015-12-14,2025-03-31,486,0,False,True,2016.0
+5,Valparaíso,pavo_pechuga_s/hueso,Pavo Pechuga s/hueso,kg,Carne de Cerdo - Ave - Cordero,2014-07-07,2026-12-07,591,22,True,True,2015.0
+5,Valparaíso,pavo_trutro_ala,Pavo Trutro Ala,kg,Carne de Cerdo - Ave - Cordero,2015-12-14,2025-03-31,486,0,False,True,2016.0
+5,Valparaíso,pavo_trutro_corto,Pavo Trutro Corto,kg,Carne de Cerdo - Ave - Cordero,2014-07-07,2025-04-07,562,0,False,True,2015.0
+5,Valparaíso,plateada,Plateada,kg,Carne bovina,2014-09-01,2026-12-07,641,52,True,True,2015.0
+5,Valparaíso,pollo_entero,Pollo Entero,kg,Carne de Cerdo - Ave - Cordero,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,pollo_ganso,Pollo Ganso,kg,Carne bovina,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,pollo_pechuga,Pollo Pechuga,kg,Carne de Cerdo - Ave - Cordero,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,pollo_pechuga_deshuesada,Pollo Pechuga Deshuesada,kg,Carne de Cerdo - Ave - Cordero,2015-08-03,2026-12-07,593,52,True,True,2016.0
+5,Valparaíso,pollo_trutro_entero,Pollo Trutro Entero,kg,Carne de Cerdo - Ave - Cordero,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,poroto_granado,Poroto granado,kg,Hortalizas,2014-12-01,2026-12-07,318,29,True,True,
+5,Valparaíso,poroto_hallado,Poroto Hallado,kg,Abarrotes y otros,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,poroto_negro,Poroto Negro,kg,Abarrotes y otros,2015-12-14,2026-12-07,574,52,True,True,2016.0
+5,Valparaíso,poroto_tortola,Poroto Tórtola,kg,Abarrotes y otros,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,poroto_verde,Poroto verde,kg,Hortalizas,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,posta_negra,Posta Negra,kg,Carne bovina,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,posta_paleta,Posta Paleta,kg,Carne bovina,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,posta_rosada,Posta Rosada,kg,Carne bovina,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,punta_de_ganso,Punta de Ganso,kg,Carne bovina,2015-12-07,2026-12-07,575,52,True,True,2016.0
+5,Valparaíso,punta_paleta,Punta paleta,kg,Carne bovina,2015-10-05,2026-12-07,584,52,True,True,2016.0
+5,Valparaíso,punta_picana,Punta picana,kg,Carne bovina,2015-10-05,2026-12-07,584,52,True,True,2016.0
+5,Valparaíso,queso_chanco,Queso Chanco,kg,Lácteos - Huevos - Margarinas,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,queso_mantecoso,Queso Mantecoso,kg,Lácteos - Huevos - Margarinas,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,quinoa,Quinoa,kg,Abarrotes y otros,2019-01-21,2026-12-07,412,52,True,True,2019.0
+5,Valparaíso,repollo,Repollo,un,Hortalizas,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,sandia,Sandia,un,Hortalizas,2015-01-05,2026-11-23,221,21,False,True,
+5,Valparaíso,sobrecostilla,Sobrecostilla,kg,Carne bovina,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,spaghetti_n°5,Spaghetti N°5,kg,Abarrotes y otros,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,tapapecho,Tapapecho,kg,Carne bovina,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,tuna,Tuna,kg,Frutas,2017-02-20,2026-12-07,169,46,True,True,2023.0
+5,Valparaíso,uva,Uva,kg,Frutas,2015-01-05,2026-08-24,356,37,False,True,2023.0
+5,Valparaíso,yoghurt,Yoghurt,kg,Lácteos - Huevos - Margarinas,2023-07-03,2026-12-07,180,52,True,True,2024.0
+5,Valparaíso,yoghurt_(vainilla_o_frutilla),Yoghurt (vainilla ó frutilla),kg,Lácteos - Huevos - Margarinas,2014-07-07,2023-06-26,469,0,False,True,2015.0
+5,Valparaíso,zanahoria,Zanahoria,kg,Hortalizas,2014-10-27,2026-12-07,633,52,True,True,2015.0
+5,Valparaíso,zapallo,Zapallo,kg,Hortalizas,2014-07-07,2026-12-07,649,52,True,True,2015.0
+5,Valparaíso,zapallo_italiano,Zapallo italiano,un,Hortalizas,2014-07-07,2026-12-07,649,52,True,True,2015.0
+13,Metropolitana,asado_de_tira,Asado de tira,kg,Carne bovina,2015-12-14,2026-12-07,574,52,True,True,2016.0
+13,Metropolitana,asado_carnicero,Asado carnicero,kg,Carne bovina,2008-08-11,2026-12-07,957,52,True,True,2009.0
+13,Metropolitana,tomate,Tomate,kg,Hortalizas,2008-03-17,2026-12-07,971,52,True,True,2009.0
+13,Metropolitana,cebolla,Cebolla,un,Hortalizas,2008-03-17,2026-12-07,971,52,True,True,2009.0
+13,Metropolitana,palta,Palta,kg,Frutas,2008-03-17,2026-12-07,970,52,True,True,2009.0
+13,Metropolitana,limon,Limón,kg,Frutas,2008-03-17,2026-12-07,971,52,True,True,2009.0
+13,Metropolitana,marraqueta,Marraqueta,kg,Pan,2009-07-27,2026-12-07,907,52,True,True,2010.0
+13,Metropolitana,lechuga,Lechuga,un,Hortalizas,2008-03-17,2026-12-07,971,52,True,True,2009.0
+13,Metropolitana,pepino,Pepino,un,Hortalizas,2008-05-05,2026-12-07,971,52,True,True,2009.0
+13,Metropolitana,pimiento,Pimiento,un,Hortalizas,2008-03-17,2026-12-07,967,52,True,True,2009.0
+13,Metropolitana,manzana,Manzana,kg,Frutas,2008-03-17,2026-12-07,928,52,True,True,2009.0
+13,Metropolitana,platano,Plátano,kg,Frutas,2008-03-17,2026-12-07,971,52,True,True,2009.0
+13,Metropolitana,naranja,Naranja,kg,Frutas,2008-03-17,2026-12-07,952,52,True,True,2009.0
+13,Metropolitana,pera,Pera,kg,Frutas,2008-03-17,2026-12-07,888,52,True,True,2009.0
+13,Metropolitana,mandarina,Mandarina,kg,Frutas,2009-06-22,2026-12-07,522,52,True,True,2024.0
+13,Metropolitana,mantequilla,Mantequilla,kg,Lácteos - Huevos - Margarinas,2012-12-31,2026-12-07,728,52,True,True,2013.0
+13,Metropolitana,queso_gauda,Queso Gauda,kg,Lácteos - Huevos - Margarinas,2009-12-28,2026-12-07,885,52,True,True,2010.0
+13,Metropolitana,huevos,Huevos,un,Lácteos - Huevos - Margarinas,2014-05-26,2026-12-07,655,52,True,True,2015.0
+13,Metropolitana,leche_entera,Leche entera,l,Lácteos - Huevos - Margarinas,2009-07-27,2026-12-07,907,52,True,True,2010.0
+13,Metropolitana,abastero,Abastero,kg,Carne bovina,2008-12-15,2026-12-07,939,52,True,True,2009.0
+13,Metropolitana,aceite_de_oliva,Aceite de oliva,l,Abarrotes y otros,2024-12-16,2026-12-07,104,52,True,True,2025.0
+13,Metropolitana,aceite_maravilla,Aceite maravilla,l,Abarrotes y otros,2012-12-31,2026-12-07,728,52,True,True,2013.0
+13,Metropolitana,aceite_vegetal,Aceite vegetal,l,Abarrotes y otros,2012-12-31,2026-12-07,728,52,True,True,2013.0
+13,Metropolitana,ajo,Ajo,un,Hortalizas,2008-05-05,2026-12-07,965,52,True,True,2009.0
+13,Metropolitana,alcachofa,Alcachofa,un,Hortalizas,2008-09-22,2026-12-07,405,36,True,True,
+13,Metropolitana,apio,Apio,un,Hortalizas,2008-05-05,2026-12-07,886,52,True,True,2013.0
+13,Metropolitana,arroz_grano_ancho_grado_1,Arroz grano ancho grado 1,kg,Abarrotes y otros,2010-05-24,2026-12-07,864,52,True,True,2011.0
+13,Metropolitana,arroz_grano_ancho_grado_2,Arroz grano ancho grado 2,kg,Abarrotes y otros,2010-05-24,2026-12-07,864,52,True,True,2011.0
+13,Metropolitana,arroz_grano_largo_delgado_grado_2,Arroz grano largo delgado grado 2,kg,Abarrotes y otros,2010-05-24,2026-12-07,864,52,True,True,2011.0
+13,Metropolitana,arvejas_verdes_partidas,Arvejas verdes partidas,kg,Abarrotes y otros,2015-12-07,2026-12-07,575,52,True,True,2016.0
+13,Metropolitana,arveja_verde,Arveja Verde,kg,Hortalizas,2016-02-15,2026-12-07,384,35,True,True,2019.0
+13,Metropolitana,arandano_(blue),Arándano (blue),kg,Frutas,2016-11-28,2026-12-07,313,52,True,True,2025.0
+13,Metropolitana,asiento,Asiento,kg,Carne bovina,2008-08-11,2026-12-07,957,52,True,True,2009.0
+13,Metropolitana,azucar,Azúcar,kg,Abarrotes y otros,2012-12-31,2026-12-07,728,52,True,True,2013.0
+13,Metropolitana,brocoli,Brócoli,un,Hortalizas,2008-11-24,2026-12-07,909,52,True,True,2009.0
+13,Metropolitana,cerdo_costillar,Cerdo Costillar,kg,Carne de Cerdo - Ave - Cordero,2008-08-11,2026-12-07,957,52,True,True,2009.0
+13,Metropolitana,cerdo_lomo,Cerdo Lomo,kg,Carne de Cerdo - Ave - Cordero,2010-01-25,2026-12-07,803,52,True,True,2010.0
+13,Metropolitana,cerdo_pulpa_c/hueso,Cerdo Pulpa c/hueso,kg,Carne de Cerdo - Ave - Cordero,2009-07-13,2026-12-07,628,52,True,True,2016.0
+13,Metropolitana,cerdo_pulpa_s/hueso,Cerdo Pulpa s/hueso,kg,Carne de Cerdo - Ave - Cordero,2009-07-13,2026-12-07,909,52,True,True,2010.0
+13,Metropolitana,cereza,Cereza,kg,Frutas,2008-12-29,2026-12-07,225,19,True,True,
+13,Metropolitana,chirimoya,Chirimoya,kg,Frutas,2013-09-30,2026-12-07,152,21,True,True,
+13,Metropolitana,choclillo,Choclillo,kg,Carne bovina,2015-09-28,2026-12-07,585,52,True,True,2016.0
+13,Metropolitana,choclo,Choclo,un,Hortalizas,2008-03-17,2026-12-07,860,52,True,True,2013.0
+13,Metropolitana,chuleta_(centro),Chuleta (centro),kg,Carne de Cerdo - Ave - Cordero,2012-12-31,2026-12-07,728,52,True,True,2013.0
+13,Metropolitana,chuleta_(parrillera),Chuleta (Parrillera),kg,Carne de Cerdo - Ave - Cordero,2012-12-31,2026-12-07,728,52,True,True,2013.0
+13,Metropolitana,ciruela,Ciruela,kg,Frutas,2010-01-25,2026-12-07,281,27,True,True,
+13,Metropolitana,coliflor,Coliflor,un,Hortalizas,2008-05-05,2026-12-07,944,52,True,True,2009.0
+13,Metropolitana,cordero,Cordero,kg,Carne de Cerdo - Ave - Cordero,2016-12-26,2026-12-07,475,42,True,True,2017.0
+13,Metropolitana,damasco,Damasco,kg,Frutas,2009-12-14,2026-12-07,141,12,True,True,
+13,Metropolitana,durazno,Durazno,kg,Frutas,2008-03-17,2026-12-07,382,24,True,True,
+13,Metropolitana,espinaca,Espinaca,kg,Hortalizas,2010-07-26,2026-12-07,728,52,True,True,2014.0
+13,Metropolitana,esparragos,Espárragos,kg,Hortalizas,2010-11-15,2026-12-07,80,16,True,True,
+13,Metropolitana,estomaguillo_(tapabarriga),Estomaguillo (Tapabarriga),kg,Carne bovina,2015-09-28,2026-12-07,585,52,True,True,2016.0
+13,Metropolitana,filete,Filete,kg,Carne bovina,2012-12-31,2026-12-07,728,52,True,True,2013.0
+13,Metropolitana,frambuesa,Frambuesa,kg,Frutas,2016-12-05,2026-12-07,186,3,True,True,
+13,Metropolitana,frutilla,Frutilla,kg,Frutas,2010-11-15,2026-12-07,561,52,True,True,2020.0
+13,Metropolitana,ganso,Ganso,kg,Carne bovina,2015-09-28,2026-12-07,585,52,True,True,2016.0
+13,Metropolitana,garbanzos_sin_piel,Garbanzos sin piel,kg,Abarrotes y otros,2012-12-31,2026-12-07,728,52,True,True,2013.0
+13,Metropolitana,haba,Haba,kg,Hortalizas,2008-10-13,2026-12-07,352,21,True,True,
+13,Metropolitana,hallulla_corriente,Hallulla corriente,kg,Pan,2009-07-27,2026-12-07,907,52,True,True,2010.0
+13,Metropolitana,hallulla_especial,Hallulla especial,kg,Pan,2009-07-27,2026-12-07,907,52,True,True,2010.0
+13,Metropolitana,hallulla_integral,Hallulla integral,kg,Pan,2010-02-22,2026-12-07,877,52,True,True,2010.0
+13,Metropolitana,harina_con_polvos_de_hornear,Harina con polvos de hornear,kg,Abarrotes y otros,2012-12-31,2026-12-07,728,52,True,True,2013.0
+13,Metropolitana,harina_sin_polvos_de_hornear,Harina sin polvos de hornear,kg,Abarrotes y otros,2012-12-31,2026-12-07,728,52,True,True,2013.0
+13,Metropolitana,huachalomo,Huachalomo,kg,Carne bovina,2008-09-01,2026-12-07,866,52,True,True,2009.0
+13,Metropolitana,huevo_blanco_extra_grande_(extra),Huevo blanco extra grande (extra),un,Lácteos - Huevos - Margarinas,2025-12-29,2026-12-07,50,50,True,True,2026.0
+13,Metropolitana,huevo_blanco_grande_(primera),Huevo blanco grande (primera),un,Lácteos - Huevos - Margarinas,2012-12-31,2026-12-07,728,52,True,True,2013.0
+13,Metropolitana,kiwi,Kiwi,kg,Frutas,2008-05-26,2026-12-07,668,35,True,True,2010.0
+13,Metropolitana,leche_en_polvo_descremada,Leche en Polvo Descremada,kg,Lácteos - Huevos - Margarinas,2010-02-22,2026-12-07,877,52,True,True,2010.0
+13,Metropolitana,leche_en_polvo_entera,Leche en Polvo Entera,kg,Lácteos - Huevos - Margarinas,2009-07-27,2026-12-07,907,52,True,True,2010.0
+13,Metropolitana,leche_fluida_descremada,Leche Fluida Descremada,l,Lácteos - Huevos - Margarinas,2010-02-22,2026-12-07,877,52,True,True,2010.0
+13,Metropolitana,lentejas_6_mm,Lentejas 6 mm,kg,Abarrotes y otros,2012-12-31,2026-12-07,728,52,True,True,2013.0
+13,Metropolitana,lomo_liso,Lomo Liso,kg,Carne bovina,2008-08-11,2026-12-07,957,52,True,True,2009.0
+13,Metropolitana,lomo_vetado,Lomo Vetado,kg,Carne bovina,2008-08-11,2026-12-07,957,52,True,True,2009.0
+13,Metropolitana,malaya,Malaya,kg,Carne bovina,2015-12-14,2026-12-07,574,52,True,True,2016.0
+13,Metropolitana,mango,Mango,kg,Frutas,2014-10-20,2026-12-07,634,52,True,True,2015.0
+13,Metropolitana,margarina,Margarina,kg,Lácteos - Huevos - Margarinas,2012-12-31,2026-12-07,728,52,True,True,2013.0
+13,Metropolitana,melon,Melón,un,Hortalizas,2008-03-17,2026-05-11,318,22,False,True,
+13,Metropolitana,miel,Miel,kg,Abarrotes y otros,2019-01-21,2026-12-07,412,52,True,True,2019.0
+13,Metropolitana,nectarin,Nectarín,kg,Frutas,2008-12-08,2026-12-07,380,23,True,True,
+13,Metropolitana,osobuco,Osobuco,kg,Carne bovina,2014-08-25,2026-12-07,642,52,True,True,2015.0
+13,Metropolitana,palanca,Palanca,kg,Carne bovina,2015-12-14,2026-12-07,574,52,True,True,2016.0
+13,Metropolitana,pan_amasado,Pan amasado,kg,Pan,2014-08-25,2026-12-07,642,52,True,True,2015.0
+13,Metropolitana,papa,Papa,kg,Hortalizas,2008-03-17,2026-12-07,971,52,True,True,2009.0
+13,Metropolitana,pavo_osobuco,Pavo Osobuco,kg,Carne de Cerdo - Ave - Cordero,2015-12-14,2025-05-05,491,0,False,True,2016.0
+13,Metropolitana,pavo_pechuga_s/hueso,Pavo Pechuga s/hueso,kg,Carne de Cerdo - Ave - Cordero,2010-01-25,2026-12-07,881,52,True,True,2010.0
+13,Metropolitana,pavo_trutro_ala,Pavo Trutro Ala,kg,Carne de Cerdo - Ave - Cordero,2015-12-14,2026-12-07,541,37,True,True,2016.0
+13,Metropolitana,pavo_trutro_corto,Pavo Trutro Corto,kg,Carne de Cerdo - Ave - Cordero,2010-01-25,2025-10-06,820,0,False,True,2010.0
+13,Metropolitana,pepino_dulce,Pepino dulce,kg,Hortalizas,2009-04-06,2010-07-19,37,0,False,True,
+13,Metropolitana,plateada,Plateada,kg,Carne bovina,2014-08-25,2026-12-07,642,52,True,True,2015.0
+13,Metropolitana,pollo_entero,Pollo Entero,kg,Carne de Cerdo - Ave - Cordero,2011-03-28,2026-12-07,820,52,True,True,2011.0
+13,Metropolitana,pollo_ganso,Pollo Ganso,kg,Carne bovina,2010-01-25,2026-12-07,789,52,True,True,2010.0
+13,Metropolitana,pollo_pechuga,Pollo Pechuga,kg,Carne de Cerdo - Ave - Cordero,2008-08-11,2026-12-07,957,52,True,True,2009.0
+13,Metropolitana,pollo_pechuga_deshuesada,Pollo Pechuga Deshuesada,kg,Carne de Cerdo - Ave - Cordero,2015-07-27,2026-12-07,594,52,True,True,2016.0
+13,Metropolitana,pollo_trutro_entero,Pollo Trutro Entero,kg,Carne de Cerdo - Ave - Cordero,2009-07-13,2026-12-07,909,52,True,True,2010.0
+13,Metropolitana,poroto_granado,Poroto granado,kg,Hortalizas,2008-03-17,2026-12-07,457,29,True,True,
+13,Metropolitana,poroto_hallado,Poroto Hallado,kg,Abarrotes y otros,2012-12-31,2026-12-07,728,52,True,True,2013.0
+13,Metropolitana,poroto_negro,Poroto Negro,kg,Abarrotes y otros,2015-12-14,2026-12-07,574,52,True,True,2016.0
+13,Metropolitana,poroto_tortola,Poroto Tórtola,kg,Abarrotes y otros,2012-12-31,2026-12-07,728,52,True,True,2013.0
+13,Metropolitana,poroto_verde,Poroto verde,kg,Hortalizas,2008-03-17,2026-12-07,948,52,True,True,2009.0
+13,Metropolitana,posta_negra,Posta Negra,kg,Carne bovina,2008-08-11,2026-12-07,956,52,True,True,2009.0
+13,Metropolitana,posta_paleta,Posta Paleta,kg,Carne bovina,2008-09-01,2026-12-07,862,52,True,True,2009.0
+13,Metropolitana,posta_rosada,Posta Rosada,kg,Carne bovina,2008-08-11,2026-12-07,867,52,True,True,2009.0
+13,Metropolitana,punta_de_ganso,Punta de Ganso,kg,Carne bovina,2015-12-07,2026-12-07,575,52,True,True,2016.0
+13,Metropolitana,punta_paleta,Punta paleta,kg,Carne bovina,2015-09-28,2026-12-07,585,52,True,True,2016.0
+13,Metropolitana,punta_picana,Punta picana,kg,Carne bovina,2015-09-28,2026-12-07,585,52,True,True,2016.0
+13,Metropolitana,queso_chanco,Queso Chanco,kg,Lácteos - Huevos - Margarinas,2009-12-28,2026-12-07,885,52,True,True,2010.0
+13,Metropolitana,queso_mantecoso,Queso Mantecoso,kg,Lácteos - Huevos - Margarinas,2009-12-28,2026-12-07,885,52,True,True,2010.0
+13,Metropolitana,quinoa,Quinoa,kg,Abarrotes y otros,2019-01-21,2026-12-07,412,52,True,True,2019.0
+13,Metropolitana,repollo,Repollo,un,Hortalizas,2008-05-05,2026-12-07,968,52,True,True,2009.0
+13,Metropolitana,sandia,Sandia,un,Hortalizas,2008-03-17,2026-12-07,305,25,True,True,
+13,Metropolitana,sobrecostilla,Sobrecostilla,kg,Carne bovina,2008-09-01,2026-12-07,954,52,True,True,2009.0
+13,Metropolitana,spaghetti_n°5,Spaghetti N°5,kg,Abarrotes y otros,2012-12-31,2026-12-07,728,52,True,True,2013.0
+13,Metropolitana,tapapecho,Tapapecho,kg,Carne bovina,2010-01-25,2026-12-07,871,52,True,True,2010.0
+13,Metropolitana,tuna,Tuna,kg,Frutas,2008-05-12,2026-12-07,214,51,True,True,2023.0
+13,Metropolitana,uva,Uva,kg,Frutas,2008-03-17,2026-08-24,428,37,False,True,2023.0
+13,Metropolitana,yoghurt,Yoghurt,kg,Lácteos - Huevos - Margarinas,2023-07-03,2026-12-07,180,52,True,True,2024.0
+13,Metropolitana,yoghurt_(vainilla_o_frutilla),Yoghurt (vainilla ó frutilla),kg,Lácteos - Huevos - Margarinas,2012-12-31,2023-06-26,548,0,False,True,2013.0
+13,Metropolitana,zanahoria,Zanahoria,kg,Hortalizas,2013-12-30,2026-12-07,639,52,True,True,2015.0
+13,Metropolitana,zapallo,Zapallo,kg,Hortalizas,2008-03-17,2026-12-07,969,52,True,True,2009.0
+13,Metropolitana,zapallo_italiano,Zapallo italiano,un,Hortalizas,2008-05-05,2026-12-07,971,52,True,True,2009.0
+7,Maule,asado_de_tira,Asado de tira,kg,Carne bovina,2015-12-14,2026-12-07,570,49,True,True,2016.0
+7,Maule,asado_carnicero,Asado carnicero,kg,Carne bovina,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,tomate,Tomate,kg,Hortalizas,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,cebolla,Cebolla,un,Hortalizas,2013-07-08,2026-12-07,694,51,True,True,2014.0
+7,Maule,palta,Palta,kg,Frutas,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,limon,Limón,kg,Frutas,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,marraqueta,Marraqueta,kg,Pan,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,lechuga,Lechuga,un,Hortalizas,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,pepino,Pepino,un,Hortalizas,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,pimiento,Pimiento,un,Hortalizas,2013-07-08,2026-12-07,680,52,True,True,2014.0
+7,Maule,manzana,Manzana,kg,Frutas,2013-07-08,2026-12-07,686,52,True,True,2014.0
+7,Maule,platano,Plátano,kg,Frutas,2013-07-08,2026-12-07,700,52,True,True,2014.0
+7,Maule,naranja,Naranja,kg,Frutas,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,pera,Pera,kg,Frutas,2013-07-08,2026-12-07,676,52,True,True,2014.0
+7,Maule,mandarina,Mandarina,kg,Frutas,2013-07-08,2026-12-07,454,46,True,True,2024.0
+7,Maule,mantequilla,Mantequilla,kg,Lácteos - Huevos - Margarinas,2014-02-03,2026-12-07,670,51,True,True,2014.0
+7,Maule,queso_gauda,Queso Gauda,kg,Lácteos - Huevos - Margarinas,2014-02-03,2026-12-07,670,51,True,True,2014.0
+7,Maule,huevos,Huevos,un,Lácteos - Huevos - Margarinas,2014-06-02,2026-12-07,648,51,True,True,2015.0
+7,Maule,leche_entera,Leche entera,l,Lácteos - Huevos - Margarinas,2014-02-03,2026-12-07,670,51,True,True,2014.0
+7,Maule,abastero,Abastero,kg,Carne bovina,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,aceite_de_oliva,Aceite de oliva,l,Abarrotes y otros,2024-12-16,2026-12-07,103,51,True,True,2025.0
+7,Maule,aceite_maravilla,Aceite maravilla,l,Abarrotes y otros,2014-02-03,2026-12-07,670,51,True,True,2014.0
+7,Maule,aceite_vegetal,Aceite vegetal,l,Abarrotes y otros,2014-02-03,2026-12-07,670,51,True,True,2014.0
+7,Maule,ajo,Ajo,un,Hortalizas,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,alcachofa,Alcachofa,un,Hortalizas,2014-09-22,2026-11-30,346,28,False,True,
+7,Maule,apio,Apio,un,Hortalizas,2013-07-08,2026-12-07,685,52,True,True,2014.0
+7,Maule,arroz_grano_ancho_grado_1,Arroz grano ancho grado 1,kg,Abarrotes y otros,2014-02-03,2026-12-07,670,51,True,True,2014.0
+7,Maule,arroz_grano_ancho_grado_2,Arroz grano ancho grado 2,kg,Abarrotes y otros,2014-02-03,2026-12-07,670,51,True,True,2014.0
+7,Maule,arroz_grano_largo_delgado_grado_2,Arroz grano largo delgado grado 2,kg,Abarrotes y otros,2014-02-03,2026-12-07,670,51,True,True,2014.0
+7,Maule,arvejas_verdes_partidas,Arvejas verdes partidas,kg,Abarrotes y otros,2015-12-07,2026-12-07,575,52,True,True,2016.0
+7,Maule,arveja_verde,Arveja Verde,kg,Hortalizas,2016-09-26,2026-12-07,186,10,True,True,
+7,Maule,arandano_(blue),Arándano (blue),kg,Frutas,2016-12-26,2026-12-07,195,20,True,True,
+7,Maule,asiento,Asiento,kg,Carne bovina,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,azucar,Azúcar,kg,Abarrotes y otros,2014-02-03,2026-12-07,670,51,True,True,2014.0
+7,Maule,brocoli,Brócoli,un,Hortalizas,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,cerdo_costillar,Cerdo Costillar,kg,Carne de Cerdo - Ave - Cordero,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,cerdo_lomo,Cerdo Lomo,kg,Carne de Cerdo - Ave - Cordero,2013-07-08,2026-12-07,683,52,True,True,2014.0
+7,Maule,cerdo_pulpa_c/hueso,Cerdo Pulpa c/hueso,kg,Carne de Cerdo - Ave - Cordero,2015-07-13,2026-12-07,592,50,True,True,2016.0
+7,Maule,cerdo_pulpa_s/hueso,Cerdo Pulpa s/hueso,kg,Carne de Cerdo - Ave - Cordero,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,cereza,Cereza,kg,Frutas,2013-12-16,2026-12-07,158,13,True,True,
+7,Maule,chirimoya,Chirimoya,kg,Frutas,2013-10-07,2026-12-07,132,19,True,True,
+7,Maule,choclillo,Choclillo,kg,Carne bovina,2015-10-05,2026-12-07,584,52,True,True,2016.0
+7,Maule,choclo,Choclo,un,Hortalizas,2013-07-22,2026-12-07,678,52,True,True,2014.0
+7,Maule,chuleta_(centro),Chuleta (centro),kg,Carne de Cerdo - Ave - Cordero,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,chuleta_(parrillera),Chuleta (Parrillera),kg,Carne de Cerdo - Ave - Cordero,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,ciruela,Ciruela,kg,Frutas,2014-01-13,2026-12-07,247,25,True,True,
+7,Maule,coliflor,Coliflor,un,Hortalizas,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,cordero,Cordero,kg,Carne de Cerdo - Ave - Cordero,2017-01-02,2024-12-23,274,0,False,True,2019.0
+7,Maule,damasco,Damasco,kg,Frutas,2013-12-16,2026-12-07,106,10,True,True,
+7,Maule,durazno,Durazno,kg,Frutas,2013-12-30,2026-12-07,276,22,True,True,
+7,Maule,espinaca,Espinaca,kg,Hortalizas,2013-07-08,2026-12-07,694,52,True,True,2014.0
+7,Maule,esparragos,Espárragos,kg,Hortalizas,2022-11-07,2026-11-30,44,5,False,True,
+7,Maule,estomaguillo_(tapabarriga),Estomaguillo (Tapabarriga),kg,Carne bovina,2015-10-05,2026-12-07,584,52,True,True,2016.0
+7,Maule,filete,Filete,kg,Carne bovina,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,frambuesa,Frambuesa,kg,Frutas,2018-01-22,2025-02-03,67,0,False,True,
+7,Maule,frutilla,Frutilla,kg,Frutas,2013-10-14,2026-12-07,443,39,True,True,2020.0
+7,Maule,ganso,Ganso,kg,Carne bovina,2015-10-05,2026-12-07,584,52,True,True,2016.0
+7,Maule,garbanzos_sin_piel,Garbanzos sin piel,kg,Abarrotes y otros,2014-02-03,2026-12-07,671,52,True,True,2014.0
+7,Maule,haba,Haba,kg,Hortalizas,2014-10-06,2026-12-07,205,6,True,True,
+7,Maule,hallulla_corriente,Hallulla corriente,kg,Pan,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,hallulla_especial,Hallulla especial,kg,Pan,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,hallulla_integral,Hallulla integral,kg,Pan,2013-07-08,2026-12-07,700,52,True,True,2014.0
+7,Maule,harina_con_polvos_de_hornear,Harina con polvos de hornear,kg,Abarrotes y otros,2014-02-03,2026-12-07,670,51,True,True,2014.0
+7,Maule,harina_sin_polvos_de_hornear,Harina sin polvos de hornear,kg,Abarrotes y otros,2014-02-03,2026-12-07,670,51,True,True,2014.0
+7,Maule,huachalomo,Huachalomo,kg,Carne bovina,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,huevo_blanco_extra_grande_(extra),Huevo blanco extra grande (extra),un,Lácteos - Huevos - Margarinas,2026-01-05,2026-12-07,48,48,True,True,2026.0
+7,Maule,huevo_blanco_grande_(primera),Huevo blanco grande (primera),un,Lácteos - Huevos - Margarinas,2014-02-03,2026-12-07,666,51,True,True,2014.0
+7,Maule,kiwi,Kiwi,kg,Frutas,2013-07-08,2026-12-07,479,34,True,True,2016.0
+7,Maule,leche_en_polvo_descremada,Leche en Polvo Descremada,kg,Lácteos - Huevos - Margarinas,2014-02-03,2026-12-07,669,51,True,True,2014.0
+7,Maule,leche_en_polvo_entera,Leche en Polvo Entera,kg,Lácteos - Huevos - Margarinas,2014-02-03,2026-12-07,670,51,True,True,2014.0
+7,Maule,leche_fluida_descremada,Leche Fluida Descremada,l,Lácteos - Huevos - Margarinas,2014-02-03,2026-12-07,670,51,True,True,2014.0
+7,Maule,lentejas_6_mm,Lentejas 6 mm,kg,Abarrotes y otros,2014-02-03,2026-12-07,671,52,True,True,2014.0
+7,Maule,lomo_liso,Lomo Liso,kg,Carne bovina,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,lomo_vetado,Lomo Vetado,kg,Carne bovina,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,malaya,Malaya,kg,Carne bovina,2015-12-21,2026-12-07,573,52,True,True,2016.0
+7,Maule,mango,Mango,kg,Frutas,2014-11-03,2026-12-07,631,52,True,True,2015.0
+7,Maule,margarina,Margarina,kg,Lácteos - Huevos - Margarinas,2014-02-03,2026-12-07,669,51,True,True,2014.0
+7,Maule,melon,Melón,un,Hortalizas,2013-12-16,2026-03-23,217,15,False,True,
+7,Maule,miel,Miel,kg,Abarrotes y otros,2019-01-21,2026-12-07,347,23,True,True,2019.0
+7,Maule,nectarin,Nectarín,kg,Frutas,2013-12-23,2026-12-07,272,21,True,True,
+7,Maule,osobuco,Osobuco,kg,Carne bovina,2014-09-08,2026-12-07,639,51,True,True,2015.0
+7,Maule,palanca,Palanca,kg,Carne bovina,2015-12-14,2026-12-07,574,52,True,True,2016.0
+7,Maule,pan_amasado,Pan amasado,kg,Pan,2014-09-08,2026-12-07,640,52,True,True,2015.0
+7,Maule,papa,Papa,kg,Hortalizas,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,pavo_osobuco,Pavo Osobuco,kg,Carne de Cerdo - Ave - Cordero,2015-12-14,2024-12-09,418,0,False,True,2016.0
+7,Maule,pavo_pechuga_s/hueso,Pavo Pechuga s/hueso,kg,Carne de Cerdo - Ave - Cordero,2013-08-19,2024-07-29,124,0,False,True,2014.0
+7,Maule,pavo_trutro_ala,Pavo Trutro Ala,kg,Carne de Cerdo - Ave - Cordero,2015-12-14,2025-03-10,431,0,False,True,2016.0
+7,Maule,pavo_trutro_corto,Pavo Trutro Corto,kg,Carne de Cerdo - Ave - Cordero,2013-07-08,2024-12-09,505,0,False,True,2014.0
+7,Maule,plateada,Plateada,kg,Carne bovina,2014-09-08,2026-12-07,640,52,True,True,2015.0
+7,Maule,pollo_entero,Pollo Entero,kg,Carne de Cerdo - Ave - Cordero,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,pollo_ganso,Pollo Ganso,kg,Carne bovina,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,pollo_pechuga,Pollo Pechuga,kg,Carne de Cerdo - Ave - Cordero,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,pollo_pechuga_deshuesada,Pollo Pechuga Deshuesada,kg,Carne de Cerdo - Ave - Cordero,2015-07-27,2026-12-07,590,52,True,True,2016.0
+7,Maule,pollo_trutro_entero,Pollo Trutro Entero,kg,Carne de Cerdo - Ave - Cordero,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,poroto_granado,Poroto granado,kg,Hortalizas,2014-01-13,2026-06-01,314,25,False,True,
+7,Maule,poroto_hallado,Poroto Hallado,kg,Abarrotes y otros,2014-02-03,2026-12-07,671,52,True,True,2014.0
+7,Maule,poroto_negro,Poroto Negro,kg,Abarrotes y otros,2015-12-14,2026-12-07,574,52,True,True,2016.0
+7,Maule,poroto_tortola,Poroto Tórtola,kg,Abarrotes y otros,2014-02-03,2026-12-07,671,52,True,True,2014.0
+7,Maule,poroto_verde,Poroto verde,kg,Hortalizas,2013-07-08,2026-12-07,693,45,True,True,2014.0
+7,Maule,posta_negra,Posta Negra,kg,Carne bovina,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,posta_paleta,Posta Paleta,kg,Carne bovina,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,posta_rosada,Posta Rosada,kg,Carne bovina,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,punta_de_ganso,Punta de Ganso,kg,Carne bovina,2015-12-07,2026-12-07,574,51,True,True,2016.0
+7,Maule,punta_paleta,Punta paleta,kg,Carne bovina,2015-10-05,2026-12-07,584,52,True,True,2016.0
+7,Maule,punta_picana,Punta picana,kg,Carne bovina,2015-10-05,2026-12-07,584,52,True,True,2016.0
+7,Maule,queso_chanco,Queso Chanco,kg,Lácteos - Huevos - Margarinas,2014-02-03,2026-12-07,670,51,True,True,2014.0
+7,Maule,queso_mantecoso,Queso Mantecoso,kg,Lácteos - Huevos - Margarinas,2014-02-03,2026-12-07,670,51,True,True,2014.0
+7,Maule,quinoa,Quinoa,kg,Abarrotes y otros,2019-01-21,2026-12-07,398,48,True,True,2019.0
+7,Maule,repollo,Repollo,un,Hortalizas,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,sandia,Sandia,un,Hortalizas,2013-12-23,2026-04-06,223,17,False,True,
+7,Maule,sobrecostilla,Sobrecostilla,kg,Carne bovina,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,spaghetti_n°5,Spaghetti N°5,kg,Abarrotes y otros,2014-02-03,2026-12-07,670,51,True,True,2014.0
+7,Maule,tapapecho,Tapapecho,kg,Carne bovina,2013-07-08,2026-12-07,701,52,True,True,2014.0
+7,Maule,tuna,Tuna,kg,Frutas,2014-03-24,2026-11-23,104,24,False,True,
+7,Maule,uva,Uva,kg,Frutas,2014-01-20,2026-08-17,355,32,False,True,2023.0
+7,Maule,yoghurt,Yoghurt,kg,Lácteos - Huevos - Margarinas,2023-07-03,2026-12-07,179,51,True,True,2024.0
+7,Maule,yoghurt_(vainilla_o_frutilla),Yoghurt (vainilla ó frutilla),kg,Lácteos - Huevos - Margarinas,2014-02-03,2023-06-26,491,0,False,True,2014.0
+7,Maule,zanahoria,Zanahoria,kg,Hortalizas,2014-10-27,2026-12-07,633,52,True,True,2015.0
+7,Maule,zapallo,Zapallo,kg,Hortalizas,2013-07-08,2026-12-07,700,51,True,True,2014.0
+7,Maule,zapallo_italiano,Zapallo italiano,un,Hortalizas,2013-07-08,2026-12-07,701,52,True,True,2014.0
+16,Ñuble,asado_de_tira,Asado de tira,kg,Carne bovina,2018-10-01,2026-12-07,414,50,True,True,2019.0
+16,Ñuble,asado_carnicero,Asado carnicero,kg,Carne bovina,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,tomate,Tomate,kg,Hortalizas,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,cebolla,Cebolla,un,Hortalizas,2018-10-01,2026-12-07,422,51,True,True,2019.0
+16,Ñuble,palta,Palta,kg,Frutas,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,limon,Limón,kg,Frutas,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,marraqueta,Marraqueta,kg,Pan,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,lechuga,Lechuga,un,Hortalizas,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,pepino,Pepino,un,Hortalizas,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,pimiento,Pimiento,un,Hortalizas,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,manzana,Manzana,kg,Frutas,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,platano,Plátano,kg,Frutas,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,naranja,Naranja,kg,Frutas,2018-09-10,2026-12-07,429,52,True,True,2019.0
+16,Ñuble,pera,Pera,kg,Frutas,2018-09-10,2026-12-07,428,51,True,True,2019.0
+16,Ñuble,mandarina,Mandarina,kg,Frutas,2018-09-10,2026-12-07,284,39,True,True,2024.0
+16,Ñuble,mantequilla,Mantequilla,kg,Lácteos - Huevos - Margarinas,2018-10-01,2026-12-07,424,49,True,True,2019.0
+16,Ñuble,queso_gauda,Queso Gauda,kg,Lácteos - Huevos - Margarinas,2018-10-08,2026-12-07,360,36,True,True,2019.0
+16,Ñuble,huevos,Huevos,un,Lácteos - Huevos - Margarinas,2018-10-01,2026-12-07,358,50,True,True,2019.0
+16,Ñuble,leche_entera,Leche entera,l,Lácteos - Huevos - Margarinas,2018-10-01,2026-12-07,424,49,True,True,2019.0
+16,Ñuble,abastero,Abastero,kg,Carne bovina,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,aceite_de_oliva,Aceite de oliva,l,Abarrotes y otros,2024-12-16,2026-12-07,101,49,True,True,2025.0
+16,Ñuble,aceite_maravilla,Aceite maravilla,l,Abarrotes y otros,2018-10-01,2026-12-07,424,49,True,True,2019.0
+16,Ñuble,aceite_vegetal,Aceite vegetal,l,Abarrotes y otros,2018-10-01,2026-12-07,424,49,True,True,2019.0
+16,Ñuble,ajo,Ajo,un,Hortalizas,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,alcachofa,Alcachofa,un,Hortalizas,2018-10-01,2026-12-07,218,32,True,True,
+16,Ñuble,apio,Apio,un,Hortalizas,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,arroz_grano_ancho_grado_1,Arroz grano ancho grado 1,kg,Abarrotes y otros,2018-10-01,2026-12-07,424,49,True,True,2019.0
+16,Ñuble,arroz_grano_ancho_grado_2,Arroz grano ancho grado 2,kg,Abarrotes y otros,2018-10-01,2026-12-07,424,49,True,True,2019.0
+16,Ñuble,arroz_grano_largo_delgado_grado_2,Arroz grano largo delgado grado 2,kg,Abarrotes y otros,2018-10-01,2026-12-07,418,49,True,True,2019.0
+16,Ñuble,arvejas_verdes_partidas,Arvejas verdes partidas,kg,Abarrotes y otros,2018-10-01,2026-12-07,406,52,True,True,2019.0
+16,Ñuble,arveja_verde,Arveja Verde,kg,Hortalizas,2019-03-04,2026-11-30,95,8,False,True,
+16,Ñuble,arandano_(blue),Arándano (blue),kg,Frutas,2019-01-21,2026-12-07,81,29,True,True,
+16,Ñuble,asiento,Asiento,kg,Carne bovina,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,azucar,Azúcar,kg,Abarrotes y otros,2018-10-01,2026-12-07,422,49,True,True,2019.0
+16,Ñuble,brocoli,Brócoli,un,Hortalizas,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,cerdo_costillar,Cerdo Costillar,kg,Carne de Cerdo - Ave - Cordero,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,cerdo_lomo,Cerdo Lomo,kg,Carne de Cerdo - Ave - Cordero,2018-09-10,2026-12-07,415,52,True,True,2019.0
+16,Ñuble,cerdo_pulpa_c/hueso,Cerdo Pulpa c/hueso,kg,Carne de Cerdo - Ave - Cordero,2018-10-01,2024-01-22,184,0,False,True,2019.0
+16,Ñuble,cerdo_pulpa_s/hueso,Cerdo Pulpa s/hueso,kg,Carne de Cerdo - Ave - Cordero,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,cereza,Cereza,kg,Frutas,2018-11-26,2026-12-07,96,14,True,True,
+16,Ñuble,chirimoya,Chirimoya,kg,Frutas,2018-11-05,2026-11-23,46,15,False,True,
+16,Ñuble,choclillo,Choclillo,kg,Carne bovina,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,choclo,Choclo,un,Hortalizas,2018-12-10,2026-05-11,241,22,False,True,2023.0
+16,Ñuble,chuleta_(centro),Chuleta (centro),kg,Carne de Cerdo - Ave - Cordero,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,chuleta_(parrillera),Chuleta (Parrillera),kg,Carne de Cerdo - Ave - Cordero,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,ciruela,Ciruela,kg,Frutas,2019-01-21,2026-12-07,137,26,True,True,
+16,Ñuble,coliflor,Coliflor,un,Hortalizas,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,cordero,Cordero,kg,Carne de Cerdo - Ave - Cordero,2020-01-06,2024-06-10,26,0,False,True,
+16,Ñuble,damasco,Damasco,kg,Frutas,2018-12-10,2026-12-07,54,8,True,True,
+16,Ñuble,durazno,Durazno,kg,Frutas,2018-11-26,2026-12-07,167,24,True,True,
+16,Ñuble,espinaca,Espinaca,kg,Hortalizas,2018-09-10,2026-12-07,372,34,True,True,2019.0
+16,Ñuble,esparragos,Espárragos,kg,Hortalizas,2022-11-14,2026-12-07,49,10,True,True,
+16,Ñuble,estomaguillo_(tapabarriga),Estomaguillo (Tapabarriga),kg,Carne bovina,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,filete,Filete,kg,Carne bovina,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,frutilla,Frutilla,kg,Frutas,2018-10-15,2026-12-07,154,39,True,True,2025.0
+16,Ñuble,ganso,Ganso,kg,Carne bovina,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,garbanzos_sin_piel,Garbanzos sin piel,kg,Abarrotes y otros,2018-10-01,2026-12-07,426,52,True,True,2019.0
+16,Ñuble,haba,Haba,kg,Hortalizas,2018-10-01,2026-12-07,98,11,True,True,
+16,Ñuble,hallulla_corriente,Hallulla corriente,kg,Pan,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,hallulla_especial,Hallulla especial,kg,Pan,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,hallulla_integral,Hallulla integral,kg,Pan,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,harina_con_polvos_de_hornear,Harina con polvos de hornear,kg,Abarrotes y otros,2018-10-01,2026-12-07,424,49,True,True,2019.0
+16,Ñuble,harina_sin_polvos_de_hornear,Harina sin polvos de hornear,kg,Abarrotes y otros,2018-10-01,2026-12-07,424,49,True,True,2019.0
+16,Ñuble,huachalomo,Huachalomo,kg,Carne bovina,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,huevo_blanco_extra_grande_(extra),Huevo blanco extra grande (extra),un,Lácteos - Huevos - Margarinas,2026-01-12,2026-12-07,42,42,True,True,2026.0
+16,Ñuble,huevo_blanco_grande_(primera),Huevo blanco grande (primera),un,Lácteos - Huevos - Margarinas,2018-10-01,2026-12-07,374,50,True,True,2019.0
+16,Ñuble,kiwi,Kiwi,kg,Frutas,2018-09-10,2026-12-07,267,34,True,True,2024.0
+16,Ñuble,leche_en_polvo_descremada,Leche en Polvo Descremada,kg,Lácteos - Huevos - Margarinas,2018-10-01,2026-12-07,424,49,True,True,2019.0
+16,Ñuble,leche_en_polvo_entera,Leche en Polvo Entera,kg,Lácteos - Huevos - Margarinas,2018-10-01,2026-12-07,424,49,True,True,2019.0
+16,Ñuble,leche_fluida_descremada,Leche Fluida Descremada,l,Lácteos - Huevos - Margarinas,2018-10-01,2026-12-07,424,49,True,True,2019.0
+16,Ñuble,lentejas_6_mm,Lentejas 6 mm,kg,Abarrotes y otros,2018-10-01,2026-12-07,428,52,True,True,2019.0
+16,Ñuble,lomo_liso,Lomo Liso,kg,Carne bovina,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,lomo_vetado,Lomo Vetado,kg,Carne bovina,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,malaya,Malaya,kg,Carne bovina,2018-10-01,2026-12-07,405,49,True,True,2019.0
+16,Ñuble,mango,Mango,kg,Frutas,2018-10-01,2026-12-07,415,48,True,True,2019.0
+16,Ñuble,margarina,Margarina,kg,Lácteos - Huevos - Margarinas,2018-10-01,2026-12-07,424,49,True,True,2019.0
+16,Ñuble,melon,Melón,un,Hortalizas,2019-01-07,2026-04-06,141,17,False,True,
+16,Ñuble,miel,Miel,kg,Abarrotes y otros,2019-01-21,2026-12-07,383,48,True,True,2019.0
+16,Ñuble,nectarin,Nectarín,kg,Frutas,2018-11-26,2026-12-07,166,22,True,True,
+16,Ñuble,osobuco,Osobuco,kg,Carne bovina,2018-09-24,2026-12-07,429,52,True,True,2019.0
+16,Ñuble,palanca,Palanca,kg,Carne bovina,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,pan_amasado,Pan amasado,kg,Pan,2018-09-10,2026-12-07,427,52,True,True,2019.0
+16,Ñuble,papa,Papa,kg,Hortalizas,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,pavo_osobuco,Pavo Osobuco,kg,Carne de Cerdo - Ave - Cordero,2018-09-10,2025-02-17,289,0,False,True,2019.0
+16,Ñuble,pavo_pechuga_s/hueso,Pavo Pechuga s/hueso,kg,Carne de Cerdo - Ave - Cordero,2019-09-02,2025-05-12,29,0,False,True,
+16,Ñuble,pavo_trutro_ala,Pavo Trutro Ala,kg,Carne de Cerdo - Ave - Cordero,2018-09-10,2026-10-19,389,28,False,True,2019.0
+16,Ñuble,pavo_trutro_corto,Pavo Trutro Corto,kg,Carne de Cerdo - Ave - Cordero,2018-09-10,2026-03-30,338,8,False,True,2019.0
+16,Ñuble,plateada,Plateada,kg,Carne bovina,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,pollo_entero,Pollo Entero,kg,Carne de Cerdo - Ave - Cordero,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,pollo_ganso,Pollo Ganso,kg,Carne bovina,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,pollo_pechuga,Pollo Pechuga,kg,Carne de Cerdo - Ave - Cordero,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,pollo_pechuga_deshuesada,Pollo Pechuga Deshuesada,kg,Carne de Cerdo - Ave - Cordero,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,pollo_trutro_entero,Pollo Trutro Entero,kg,Carne de Cerdo - Ave - Cordero,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,poroto_granado,Poroto granado,kg,Hortalizas,2018-12-17,2026-05-25,177,24,False,True,
+16,Ñuble,poroto_hallado,Poroto Hallado,kg,Abarrotes y otros,2018-10-01,2026-12-07,416,52,True,True,2019.0
+16,Ñuble,poroto_negro,Poroto Negro,kg,Abarrotes y otros,2018-10-01,2026-12-07,428,52,True,True,2019.0
+16,Ñuble,poroto_tortola,Poroto Tórtola,kg,Abarrotes y otros,2018-10-01,2026-12-07,402,52,True,True,2019.0
+16,Ñuble,poroto_verde,Poroto verde,kg,Hortalizas,2018-10-01,2026-09-21,394,39,False,True,2019.0
+16,Ñuble,posta_negra,Posta Negra,kg,Carne bovina,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,posta_paleta,Posta Paleta,kg,Carne bovina,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,posta_rosada,Posta Rosada,kg,Carne bovina,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,punta_de_ganso,Punta de Ganso,kg,Carne bovina,2018-10-01,2026-12-07,426,52,True,True,2019.0
+16,Ñuble,punta_paleta,Punta paleta,kg,Carne bovina,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,punta_picana,Punta picana,kg,Carne bovina,2018-10-01,2026-12-07,428,52,True,True,2019.0
+16,Ñuble,queso_chanco,Queso Chanco,kg,Lácteos - Huevos - Margarinas,2018-10-01,2026-12-07,352,39,True,True,2019.0
+16,Ñuble,queso_mantecoso,Queso Mantecoso,kg,Lácteos - Huevos - Margarinas,2018-10-01,2026-12-07,416,46,True,True,2019.0
+16,Ñuble,quinoa,Quinoa,kg,Abarrotes y otros,2019-01-21,2026-12-07,386,49,True,True,2019.0
+16,Ñuble,repollo,Repollo,un,Hortalizas,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,sandia,Sandia,un,Hortalizas,2019-01-21,2026-12-07,144,20,True,True,
+16,Ñuble,sobrecostilla,Sobrecostilla,kg,Carne bovina,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,spaghetti_n°5,Spaghetti N°5,kg,Abarrotes y otros,2018-10-01,2026-12-07,424,49,True,True,2019.0
+16,Ñuble,tapapecho,Tapapecho,kg,Carne bovina,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,tuna,Tuna,kg,Frutas,2023-05-15,2026-08-03,48,20,False,True,
+16,Ñuble,uva,Uva,kg,Frutas,2019-02-04,2026-07-13,173,31,False,True,
+16,Ñuble,yoghurt,Yoghurt,kg,Lácteos - Huevos - Margarinas,2023-07-03,2026-12-07,176,49,True,True,2024.0
+16,Ñuble,yoghurt_(vainilla_o_frutilla),Yoghurt (vainilla ó frutilla),kg,Lácteos - Huevos - Margarinas,2018-10-01,2023-06-26,248,0,False,True,2019.0
+16,Ñuble,zanahoria,Zanahoria,kg,Hortalizas,2018-09-10,2026-12-07,431,52,True,True,2019.0
+16,Ñuble,zapallo,Zapallo,kg,Hortalizas,2018-09-24,2025-12-29,264,3,False,True,2019.0
+16,Ñuble,zapallo_italiano,Zapallo italiano,un,Hortalizas,2018-09-10,2026-12-07,431,52,True,True,2019.0
+8,Biobío,asado_de_tira,Asado de tira,kg,Carne bovina,2015-12-14,2022-02-21,270,0,False,True,2016.0
+8,Biobío,asado_carnicero,Asado carnicero,kg,Carne bovina,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,tomate,Tomate,kg,Hortalizas,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,cebolla,Cebolla,un,Hortalizas,2013-07-22,2026-12-07,612,51,True,True,2014.0
+8,Biobío,palta,Palta,kg,Frutas,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,limon,Limón,kg,Frutas,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,marraqueta,Marraqueta,kg,Pan,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,lechuga,Lechuga,un,Hortalizas,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,pepino,Pepino,un,Hortalizas,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,pimiento,Pimiento,un,Hortalizas,2013-07-22,2026-12-07,680,52,True,True,2014.0
+8,Biobío,manzana,Manzana,kg,Frutas,2013-07-22,2026-12-07,684,52,True,True,2014.0
+8,Biobío,platano,Plátano,kg,Frutas,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,naranja,Naranja,kg,Frutas,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,pera,Pera,kg,Frutas,2013-07-22,2026-12-07,649,45,True,True,2014.0
+8,Biobío,mandarina,Mandarina,kg,Frutas,2013-07-22,2026-12-07,415,51,True,True,2024.0
+8,Biobío,mantequilla,Mantequilla,kg,Lácteos - Huevos - Margarinas,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,queso_gauda,Queso Gauda,kg,Lácteos - Huevos - Margarinas,2013-07-22,2026-12-07,694,52,True,True,2014.0
+8,Biobío,huevos,Huevos,un,Lácteos - Huevos - Margarinas,2014-06-02,2026-12-07,649,52,True,True,2015.0
+8,Biobío,leche_entera,Leche entera,l,Lácteos - Huevos - Margarinas,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,abastero,Abastero,kg,Carne bovina,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,aceite_de_oliva,Aceite de oliva,l,Abarrotes y otros,2024-12-16,2026-12-07,104,52,True,True,2025.0
+8,Biobío,aceite_maravilla,Aceite maravilla,l,Abarrotes y otros,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,aceite_vegetal,Aceite vegetal,l,Abarrotes y otros,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,ajo,Ajo,un,Hortalizas,2013-07-22,2026-12-07,623,52,True,True,2014.0
+8,Biobío,alcachofa,Alcachofa,un,Hortalizas,2014-09-22,2026-11-16,279,27,False,True,
+8,Biobío,apio,Apio,un,Hortalizas,2013-07-22,2026-12-07,692,52,True,True,2014.0
+8,Biobío,arroz_grano_ancho_grado_1,Arroz grano ancho grado 1,kg,Abarrotes y otros,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,arroz_grano_ancho_grado_2,Arroz grano ancho grado 2,kg,Abarrotes y otros,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,arroz_grano_largo_delgado_grado_2,Arroz grano largo delgado grado 2,kg,Abarrotes y otros,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,arvejas_verdes_partidas,Arvejas verdes partidas,kg,Abarrotes y otros,2015-12-14,2026-12-07,570,52,True,True,2016.0
+8,Biobío,arveja_verde,Arveja Verde,kg,Hortalizas,2016-02-08,2020-03-16,64,0,False,True,
+8,Biobío,arandano_(blue),Arándano (blue),kg,Frutas,2016-11-28,2026-03-30,128,10,False,True,
+8,Biobío,asiento,Asiento,kg,Carne bovina,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,azucar,Azúcar,kg,Abarrotes y otros,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,brocoli,Brócoli,un,Hortalizas,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,cerdo_costillar,Cerdo Costillar,kg,Carne de Cerdo - Ave - Cordero,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,cerdo_lomo,Cerdo Lomo,kg,Carne de Cerdo - Ave - Cordero,2013-07-22,2026-12-07,555,52,True,True,2014.0
+8,Biobío,cerdo_pulpa_c/hueso,Cerdo Pulpa c/hueso,kg,Carne de Cerdo - Ave - Cordero,2015-07-13,2024-10-28,334,0,False,True,2016.0
+8,Biobío,cerdo_pulpa_s/hueso,Cerdo Pulpa s/hueso,kg,Carne de Cerdo - Ave - Cordero,2013-07-22,2026-12-07,626,52,True,True,2014.0
+8,Biobío,cereza,Cereza,kg,Frutas,2013-12-16,2026-12-07,148,13,True,True,
+8,Biobío,chirimoya,Chirimoya,kg,Frutas,2013-10-21,2019-12-16,82,0,False,True,
+8,Biobío,choclillo,Choclillo,kg,Carne bovina,2015-09-28,2026-12-07,585,52,True,True,2016.0
+8,Biobío,choclo,Choclo,un,Hortalizas,2013-07-22,2026-04-13,418,12,False,True,2014.0
+8,Biobío,chuleta_(centro),Chuleta (centro),kg,Carne de Cerdo - Ave - Cordero,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,chuleta_(parrillera),Chuleta (Parrillera),kg,Carne de Cerdo - Ave - Cordero,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,ciruela,Ciruela,kg,Frutas,2014-01-13,2026-05-11,204,18,False,True,
+8,Biobío,coliflor,Coliflor,un,Hortalizas,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,cordero,Cordero,kg,Carne de Cerdo - Ave - Cordero,2016-12-26,2020-03-02,132,0,False,True,2017.0
+8,Biobío,damasco,Damasco,kg,Frutas,2013-12-16,2026-12-07,90,7,True,True,
+8,Biobío,durazno,Durazno,kg,Frutas,2013-12-23,2026-12-07,280,29,True,True,
+8,Biobío,espinaca,Espinaca,kg,Hortalizas,2013-07-22,2025-12-08,397,0,False,True,2014.0
+8,Biobío,estomaguillo_(tapabarriga),Estomaguillo (Tapabarriga),kg,Carne bovina,2015-10-05,2022-03-07,281,0,False,True,2016.0
+8,Biobío,filete,Filete,kg,Carne bovina,2013-07-22,2026-12-07,695,52,True,True,2014.0
+8,Biobío,frambuesa,Frambuesa,kg,Frutas,2016-12-12,2024-02-26,53,0,False,True,
+8,Biobío,frutilla,Frutilla,kg,Frutas,2013-10-07,2026-12-07,321,16,True,True,
+8,Biobío,ganso,Ganso,kg,Carne bovina,2015-09-28,2026-12-07,585,52,True,True,2016.0
+8,Biobío,garbanzos_sin_piel,Garbanzos sin piel,kg,Abarrotes y otros,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,haba,Haba,kg,Hortalizas,2014-10-06,2022-12-05,124,0,False,True,
+8,Biobío,hallulla_corriente,Hallulla corriente,kg,Pan,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,hallulla_especial,Hallulla especial,kg,Pan,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,hallulla_integral,Hallulla integral,kg,Pan,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,harina_con_polvos_de_hornear,Harina con polvos de hornear,kg,Abarrotes y otros,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,harina_sin_polvos_de_hornear,Harina sin polvos de hornear,kg,Abarrotes y otros,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,huachalomo,Huachalomo,kg,Carne bovina,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,huevo_blanco_extra_grande_(extra),Huevo blanco extra grande (extra),un,Lácteos - Huevos - Margarinas,2026-01-12,2026-12-07,47,47,True,True,2026.0
+8,Biobío,huevo_blanco_grande_(primera),Huevo blanco grande (primera),un,Lácteos - Huevos - Margarinas,2013-07-22,2026-12-07,694,52,True,True,2014.0
+8,Biobío,kiwi,Kiwi,kg,Frutas,2013-07-22,2026-10-05,349,10,False,True,2016.0
+8,Biobío,leche_en_polvo_descremada,Leche en Polvo Descremada,kg,Lácteos - Huevos - Margarinas,2013-07-22,2026-12-07,697,52,True,True,2014.0
+8,Biobío,leche_en_polvo_entera,Leche en Polvo Entera,kg,Lácteos - Huevos - Margarinas,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,leche_fluida_descremada,Leche Fluida Descremada,l,Lácteos - Huevos - Margarinas,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,lentejas_6_mm,Lentejas 6 mm,kg,Abarrotes y otros,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,lomo_liso,Lomo Liso,kg,Carne bovina,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,lomo_vetado,Lomo Vetado,kg,Carne bovina,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,malaya,Malaya,kg,Carne bovina,2015-12-14,2024-12-16,374,0,False,True,2016.0
+8,Biobío,mango,Mango,kg,Frutas,2014-10-20,2026-07-06,483,28,False,True,2015.0
+8,Biobío,margarina,Margarina,kg,Lácteos - Huevos - Margarinas,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,melon,Melón,un,Hortalizas,2013-12-16,2026-03-30,193,13,False,True,
+8,Biobío,miel,Miel,kg,Abarrotes y otros,2019-01-21,2026-12-07,356,52,True,True,2019.0
+8,Biobío,nectarin,Nectarín,kg,Frutas,2014-01-06,2026-12-07,273,25,True,True,
+8,Biobío,osobuco,Osobuco,kg,Carne bovina,2014-08-25,2026-12-07,637,51,True,True,2015.0
+8,Biobío,palanca,Palanca,kg,Carne bovina,2015-12-14,2026-12-07,517,33,True,True,2016.0
+8,Biobío,pan_amasado,Pan amasado,kg,Pan,2014-09-01,2026-12-07,636,52,True,True,2015.0
+8,Biobío,papa,Papa,kg,Hortalizas,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,pavo_osobuco,Pavo Osobuco,kg,Carne de Cerdo - Ave - Cordero,2015-12-14,2024-12-16,295,0,False,True,2016.0
+8,Biobío,pavo_pechuga_s/hueso,Pavo Pechuga s/hueso,kg,Carne de Cerdo - Ave - Cordero,2013-07-22,2020-01-06,249,0,False,True,2014.0
+8,Biobío,pavo_trutro_ala,Pavo Trutro Ala,kg,Carne de Cerdo - Ave - Cordero,2015-12-14,2024-09-16,299,0,False,True,2016.0
+8,Biobío,pavo_trutro_corto,Pavo Trutro Corto,kg,Carne de Cerdo - Ave - Cordero,2013-07-22,2025-02-03,463,0,False,True,2014.0
+8,Biobío,plateada,Plateada,kg,Carne bovina,2014-08-25,2026-12-07,642,52,True,True,2015.0
+8,Biobío,pollo_entero,Pollo Entero,kg,Carne de Cerdo - Ave - Cordero,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,pollo_ganso,Pollo Ganso,kg,Carne bovina,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,pollo_pechuga,Pollo Pechuga,kg,Carne de Cerdo - Ave - Cordero,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,pollo_pechuga_deshuesada,Pollo Pechuga Deshuesada,kg,Carne de Cerdo - Ave - Cordero,2015-08-03,2026-12-07,416,48,True,True,2016.0
+8,Biobío,pollo_trutro_entero,Pollo Trutro Entero,kg,Carne de Cerdo - Ave - Cordero,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,poroto_granado,Poroto granado,kg,Hortalizas,2014-01-06,2024-05-06,185,0,False,True,
+8,Biobío,poroto_hallado,Poroto Hallado,kg,Abarrotes y otros,2013-07-22,2026-12-07,691,52,True,True,2014.0
+8,Biobío,poroto_negro,Poroto Negro,kg,Abarrotes y otros,2015-12-14,2026-12-07,574,52,True,True,2016.0
+8,Biobío,poroto_tortola,Poroto Tórtola,kg,Abarrotes y otros,2013-07-22,2026-12-07,678,52,True,True,2014.0
+8,Biobío,poroto_verde,Poroto verde,kg,Hortalizas,2013-07-22,2025-03-31,364,0,False,True,2014.0
+8,Biobío,posta_negra,Posta Negra,kg,Carne bovina,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,posta_paleta,Posta Paleta,kg,Carne bovina,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,posta_rosada,Posta Rosada,kg,Carne bovina,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,punta_de_ganso,Punta de Ganso,kg,Carne bovina,2015-12-07,2026-12-07,563,40,True,True,2016.0
+8,Biobío,punta_paleta,Punta paleta,kg,Carne bovina,2015-09-28,2026-12-07,580,52,True,True,2016.0
+8,Biobío,punta_picana,Punta picana,kg,Carne bovina,2015-09-28,2026-12-07,505,19,True,True,2016.0
+8,Biobío,queso_chanco,Queso Chanco,kg,Lácteos - Huevos - Margarinas,2013-07-22,2026-12-07,692,52,True,True,2014.0
+8,Biobío,queso_mantecoso,Queso Mantecoso,kg,Lácteos - Huevos - Margarinas,2013-07-22,2026-12-07,694,52,True,True,2014.0
+8,Biobío,quinoa,Quinoa,kg,Abarrotes y otros,2019-01-21,2026-12-07,412,52,True,True,2019.0
+8,Biobío,repollo,Repollo,un,Hortalizas,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,sandia,Sandia,un,Hortalizas,2013-12-16,2026-03-23,192,12,False,True,
+8,Biobío,sobrecostilla,Sobrecostilla,kg,Carne bovina,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,spaghetti_n°5,Spaghetti N°5,kg,Abarrotes y otros,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,tapapecho,Tapapecho,kg,Carne bovina,2013-07-22,2026-12-07,699,52,True,True,2014.0
+8,Biobío,tuna,Tuna,kg,Frutas,2014-03-10,2017-04-17,15,0,False,True,
+8,Biobío,uva,Uva,kg,Frutas,2014-01-13,2026-05-11,255,15,False,True,
+8,Biobío,yoghurt,Yoghurt,kg,Lácteos - Huevos - Margarinas,2023-07-03,2026-12-07,180,52,True,True,2024.0
+8,Biobío,yoghurt_(vainilla_o_frutilla),Yoghurt (vainilla ó frutilla),kg,Lácteos - Huevos - Margarinas,2013-07-22,2023-06-26,519,0,False,True,2014.0
+8,Biobío,zanahoria,Zanahoria,kg,Hortalizas,2014-10-27,2026-12-07,633,52,True,True,2015.0
+8,Biobío,zapallo,Zapallo,kg,Hortalizas,2013-07-22,2026-10-19,494,10,False,True,2014.0
+8,Biobío,zapallo_italiano,Zapallo italiano,un,Hortalizas,2013-07-22,2026-12-07,699,52,True,True,2014.0
+9,La Araucanía,asado_de_tira,Asado de tira,kg,Carne bovina,2015-12-14,2026-12-07,574,52,True,True,2016.0
+9,La Araucanía,asado_carnicero,Asado carnicero,kg,Carne bovina,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,tomate,Tomate,kg,Hortalizas,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,palta,Palta,kg,Frutas,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,limon,Limón,kg,Frutas,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,marraqueta,Marraqueta,kg,Pan,2014-09-01,2026-12-07,641,52,True,True,2015.0
+9,La Araucanía,lechuga,Lechuga,un,Hortalizas,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,pepino,Pepino,un,Hortalizas,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,pimiento,Pimiento,un,Hortalizas,2014-09-15,2026-12-07,612,52,True,True,2015.0
+9,La Araucanía,manzana,Manzana,kg,Frutas,2014-09-15,2026-12-07,624,52,True,True,2015.0
+9,La Araucanía,platano,Plátano,kg,Frutas,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,naranja,Naranja,kg,Frutas,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,pera,Pera,kg,Frutas,2014-09-15,2026-12-07,615,52,True,True,2015.0
+9,La Araucanía,mandarina,Mandarina,kg,Frutas,2014-09-15,2026-12-07,429,46,True,True,2024.0
+9,La Araucanía,mantequilla,Mantequilla,kg,Lácteos - Huevos - Margarinas,2015-12-21,2026-12-07,573,52,True,True,2016.0
+9,La Araucanía,queso_gauda,Queso Gauda,kg,Lácteos - Huevos - Margarinas,2015-12-21,2026-12-07,573,52,True,True,2016.0
+9,La Araucanía,huevos,Huevos,un,Lácteos - Huevos - Margarinas,2018-08-20,2026-12-07,434,52,True,True,2019.0
+9,La Araucanía,leche_entera,Leche entera,l,Lácteos - Huevos - Margarinas,2015-12-21,2026-12-07,573,52,True,True,2016.0
+9,La Araucanía,abastero,Abastero,kg,Carne bovina,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,aceite_de_oliva,Aceite de oliva,l,Abarrotes y otros,2024-12-16,2026-12-07,104,52,True,True,2025.0
+9,La Araucanía,aceite_maravilla,Aceite maravilla,l,Abarrotes y otros,2015-12-21,2026-12-07,573,52,True,True,2016.0
+9,La Araucanía,aceite_vegetal,Aceite vegetal,l,Abarrotes y otros,2015-12-21,2026-12-07,573,52,True,True,2016.0
+9,La Araucanía,ajo,Ajo,un,Hortalizas,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,alcachofa,Alcachofa,un,Hortalizas,2014-10-06,2026-12-07,368,35,True,True,
+9,La Araucanía,apio,Apio,un,Hortalizas,2014-09-15,2026-12-07,628,52,True,True,2015.0
+9,La Araucanía,arroz_grano_ancho_grado_1,Arroz grano ancho grado 1,kg,Abarrotes y otros,2015-12-21,2026-12-07,573,52,True,True,2016.0
+9,La Araucanía,arroz_grano_ancho_grado_2,Arroz grano ancho grado 2,kg,Abarrotes y otros,2015-12-21,2026-12-07,573,52,True,True,2016.0
+9,La Araucanía,arroz_grano_largo_delgado_grado_2,Arroz grano largo delgado grado 2,kg,Abarrotes y otros,2015-12-21,2026-12-07,573,52,True,True,2016.0
+9,La Araucanía,arvejas_verdes_partidas,Arvejas verdes partidas,kg,Abarrotes y otros,2015-12-21,2026-12-07,573,52,True,True,2016.0
+9,La Araucanía,arveja_verde,Arveja Verde,kg,Hortalizas,2016-02-08,2026-12-07,259,26,True,True,
+9,La Araucanía,arandano_(blue),Arándano (blue),kg,Frutas,2016-11-28,2026-12-07,243,35,True,True,2025.0
+9,La Araucanía,asiento,Asiento,kg,Carne bovina,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,azucar,Azúcar,kg,Abarrotes y otros,2015-12-21,2026-12-07,573,52,True,True,2016.0
+9,La Araucanía,brocoli,Brócoli,un,Hortalizas,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,cerdo_costillar,Cerdo Costillar,kg,Carne de Cerdo - Ave - Cordero,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,cerdo_lomo,Cerdo Lomo,kg,Carne de Cerdo - Ave - Cordero,2014-09-15,2026-12-07,637,52,True,True,2015.0
+9,La Araucanía,cerdo_pulpa_c/hueso,Cerdo Pulpa c/hueso,kg,Carne de Cerdo - Ave - Cordero,2015-07-13,2026-12-07,596,52,True,True,2016.0
+9,La Araucanía,cerdo_pulpa_s/hueso,Cerdo Pulpa s/hueso,kg,Carne de Cerdo - Ave - Cordero,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,cereza,Cereza,kg,Frutas,2014-11-24,2026-12-07,176,18,True,True,
+9,La Araucanía,chirimoya,Chirimoya,kg,Frutas,2014-09-22,2026-12-07,115,19,True,True,
+9,La Araucanía,choclillo,Choclillo,kg,Carne bovina,2015-10-05,2026-12-07,584,52,True,True,2016.0
+9,La Araucanía,choclo,Choclo,un,Hortalizas,2014-12-01,2026-12-07,590,52,True,True,2016.0
+9,La Araucanía,chuleta_(centro),Chuleta (centro),kg,Carne de Cerdo - Ave - Cordero,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,chuleta_(parrillera),Chuleta (Parrillera),kg,Carne de Cerdo - Ave - Cordero,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,ciruela,Ciruela,kg,Frutas,2015-01-12,2026-12-07,231,26,True,True,
+9,La Araucanía,coliflor,Coliflor,un,Hortalizas,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,cordero,Cordero,kg,Carne de Cerdo - Ave - Cordero,2016-12-26,2026-12-07,519,52,True,True,2017.0
+9,La Araucanía,damasco,Damasco,kg,Frutas,2014-12-01,2026-12-07,98,12,True,True,
+9,La Araucanía,durazno,Durazno,kg,Frutas,2014-11-24,2026-12-07,252,19,True,True,
+9,La Araucanía,espinaca,Espinaca,kg,Hortalizas,2014-09-15,2026-12-07,637,52,True,True,2015.0
+9,La Araucanía,esparragos,Espárragos,kg,Hortalizas,2022-11-07,2026-12-07,61,17,True,True,
+9,La Araucanía,estomaguillo_(tapabarriga),Estomaguillo (Tapabarriga),kg,Carne bovina,2015-10-05,2026-12-07,584,52,True,True,2016.0
+9,La Araucanía,filete,Filete,kg,Carne bovina,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,frambuesa,Frambuesa,kg,Frutas,2016-12-05,2025-05-05,148,0,False,True,
+9,La Araucanía,frutilla,Frutilla,kg,Frutas,2014-11-03,2026-12-07,462,41,True,True,2020.0
+9,La Araucanía,ganso,Ganso,kg,Carne bovina,2015-10-05,2026-12-07,584,52,True,True,2016.0
+9,La Araucanía,garbanzos_sin_piel,Garbanzos sin piel,kg,Abarrotes y otros,2015-12-21,2026-12-07,573,52,True,True,2016.0
+9,La Araucanía,haba,Haba,kg,Hortalizas,2014-09-29,2026-12-07,267,13,True,True,
+9,La Araucanía,hallulla_corriente,Hallulla corriente,kg,Pan,2014-09-01,2026-12-07,641,52,True,True,2015.0
+9,La Araucanía,hallulla_especial,Hallulla especial,kg,Pan,2014-09-01,2026-12-07,641,52,True,True,2015.0
+9,La Araucanía,hallulla_integral,Hallulla integral,kg,Pan,2014-09-01,2026-12-07,641,52,True,True,2015.0
+9,La Araucanía,harina_con_polvos_de_hornear,Harina con polvos de hornear,kg,Abarrotes y otros,2015-12-21,2026-12-07,573,52,True,True,2016.0
+9,La Araucanía,harina_sin_polvos_de_hornear,Harina sin polvos de hornear,kg,Abarrotes y otros,2015-12-21,2026-12-07,573,52,True,True,2016.0
+9,La Araucanía,huachalomo,Huachalomo,kg,Carne bovina,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,huevo_blanco_-_extra,Huevo blanco - Extra,un,Lácteos - Huevos - Margarinas,2018-08-27,2026-12-07,433,52,True,False,2019.0
+9,La Araucanía,huevo_blanco_-_jumbo,Huevo blanco - Jumbo,un,Lácteos - Huevos - Margarinas,2022-02-28,2026-07-06,26,6,False,False,
+9,La Araucanía,huevo_blanco_-_primera,Huevo blanco - Primera,un,Lácteos - Huevos - Margarinas,2018-08-27,2026-12-07,428,52,True,False,2019.0
+9,La Araucanía,huevo_blanco_-_segunda,Huevo blanco - Segunda,un,Lácteos - Huevos - Margarinas,2019-10-14,2026-12-07,368,52,True,False,2020.0
+9,La Araucanía,huevo_blanco_-_super,Huevo blanco - Super,un,Lácteos - Huevos - Margarinas,2019-12-02,2026-12-07,334,52,True,False,2021.0
+9,La Araucanía,huevo_blanco_-_tercera,Huevo blanco - Tercera,un,Lácteos - Huevos - Margarinas,2020-11-30,2026-12-07,96,3,True,False,
+9,La Araucanía,huevo_blanco_extra_grande_(extra),Huevo blanco extra grande (extra),un,Lácteos - Huevos - Margarinas,2025-12-29,2026-12-07,50,50,True,True,2026.0
+9,La Araucanía,huevo_blanco_grande_(primera),Huevo blanco grande (primera),un,Lácteos - Huevos - Margarinas,2015-12-21,2026-12-07,573,52,True,True,2016.0
+9,La Araucanía,huevo_de_campo_-_primera,Huevo de campo - Primera,un,Lácteos - Huevos - Margarinas,2022-08-08,2022-11-28,16,0,False,False,
+9,La Araucanía,kiwi,Kiwi,kg,Frutas,2014-09-15,2026-12-07,442,35,True,True,2016.0
+9,La Araucanía,leche_en_polvo_descremada,Leche en Polvo Descremada,kg,Lácteos - Huevos - Margarinas,2015-12-21,2026-12-07,573,52,True,True,2016.0
+9,La Araucanía,leche_en_polvo_entera,Leche en Polvo Entera,kg,Lácteos - Huevos - Margarinas,2015-12-21,2026-12-07,573,52,True,True,2016.0
+9,La Araucanía,leche_fluida_descremada,Leche Fluida Descremada,l,Lácteos - Huevos - Margarinas,2015-12-21,2026-12-07,573,52,True,True,2016.0
+9,La Araucanía,lentejas_6_mm,Lentejas 6 mm,kg,Abarrotes y otros,2015-12-21,2026-12-07,573,52,True,True,2016.0
+9,La Araucanía,lomo_liso,Lomo Liso,kg,Carne bovina,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,lomo_vetado,Lomo Vetado,kg,Carne bovina,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,malaya,Malaya,kg,Carne bovina,2015-12-14,2026-12-07,574,52,True,True,2016.0
+9,La Araucanía,mango,Mango,kg,Frutas,2014-11-17,2026-12-07,601,52,True,True,2016.0
+9,La Araucanía,margarina,Margarina,kg,Lácteos - Huevos - Margarinas,2015-12-21,2026-12-07,573,52,True,True,2016.0
+9,La Araucanía,melon,Melón,un,Hortalizas,2015-01-05,2026-04-13,209,18,False,True,
+9,La Araucanía,miel,Miel,kg,Abarrotes y otros,2019-01-21,2026-12-07,412,52,True,True,2019.0
+9,La Araucanía,nectarin,Nectarín,kg,Frutas,2014-11-24,2026-12-07,256,22,True,True,
+9,La Araucanía,osobuco,Osobuco,kg,Carne bovina,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,palanca,Palanca,kg,Carne bovina,2015-12-14,2026-12-07,574,52,True,True,2016.0
+9,La Araucanía,pan_amasado,Pan amasado,kg,Pan,2014-09-01,2026-12-07,641,52,True,True,2015.0
+9,La Araucanía,papa,Papa,kg,Hortalizas,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,pavo_osobuco,Pavo Osobuco,kg,Carne de Cerdo - Ave - Cordero,2015-12-14,2025-03-17,484,0,False,True,2016.0
+9,La Araucanía,pavo_pechuga_s/hueso,Pavo Pechuga s/hueso,kg,Carne de Cerdo - Ave - Cordero,2015-12-28,2026-12-07,561,49,True,True,2016.0
+9,La Araucanía,pavo_trutro_ala,Pavo Trutro Ala,kg,Carne de Cerdo - Ave - Cordero,2015-12-14,2026-12-07,565,45,True,True,2016.0
+9,La Araucanía,pavo_trutro_corto,Pavo Trutro Corto,kg,Carne de Cerdo - Ave - Cordero,2014-09-15,2026-09-28,585,17,False,True,2015.0
+9,La Araucanía,plateada,Plateada,kg,Carne bovina,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,pollo_entero,Pollo Entero,kg,Carne de Cerdo - Ave - Cordero,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,pollo_ganso,Pollo Ganso,kg,Carne bovina,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,pollo_pechuga,Pollo Pechuga,kg,Carne de Cerdo - Ave - Cordero,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,pollo_pechuga_deshuesada,Pollo Pechuga Deshuesada,kg,Carne de Cerdo - Ave - Cordero,2015-08-03,2026-12-07,593,52,True,True,2016.0
+9,La Araucanía,pollo_trutro_entero,Pollo Trutro Entero,kg,Carne de Cerdo - Ave - Cordero,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,poroto_granado,Poroto granado,kg,Hortalizas,2014-12-29,2026-05-04,253,21,False,True,
+9,La Araucanía,poroto_hallado,Poroto Hallado,kg,Abarrotes y otros,2015-12-21,2026-12-07,573,52,True,True,2016.0
+9,La Araucanía,poroto_negro,Poroto Negro,kg,Abarrotes y otros,2015-12-21,2026-12-07,573,52,True,True,2016.0
+9,La Araucanía,poroto_tortola,Poroto Tórtola,kg,Abarrotes y otros,2015-12-21,2026-12-07,573,52,True,True,2016.0
+9,La Araucanía,poroto_verde,Poroto verde,kg,Hortalizas,2014-10-27,2026-12-07,619,45,True,True,2015.0
+9,La Araucanía,posta_negra,Posta Negra,kg,Carne bovina,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,posta_paleta,Posta Paleta,kg,Carne bovina,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,posta_rosada,Posta Rosada,kg,Carne bovina,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,punta_de_ganso,Punta de Ganso,kg,Carne bovina,2015-12-07,2026-12-07,575,52,True,True,2016.0
+9,La Araucanía,punta_paleta,Punta paleta,kg,Carne bovina,2015-10-05,2026-12-07,584,52,True,True,2016.0
+9,La Araucanía,punta_picana,Punta picana,kg,Carne bovina,2015-10-05,2026-12-07,584,52,True,True,2016.0
+9,La Araucanía,queso_chanco,Queso Chanco,kg,Lácteos - Huevos - Margarinas,2015-12-21,2026-12-07,573,52,True,True,2016.0
+9,La Araucanía,queso_mantecoso,Queso Mantecoso,kg,Lácteos - Huevos - Margarinas,2015-12-21,2026-12-07,573,52,True,True,2016.0
+9,La Araucanía,quinoa,Quinoa,kg,Abarrotes y otros,2019-01-21,2026-12-07,412,52,True,True,2019.0
+9,La Araucanía,repollo,Repollo,un,Hortalizas,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,sandia,Sandia,un,Hortalizas,2015-01-05,2026-12-07,222,24,True,True,
+9,La Araucanía,sobrecostilla,Sobrecostilla,kg,Carne bovina,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,spaghetti_n°5,Spaghetti N°5,kg,Abarrotes y otros,2015-12-21,2026-12-07,573,52,True,True,2016.0
+9,La Araucanía,tapapecho,Tapapecho,kg,Carne bovina,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,tuna,Tuna,kg,Frutas,2017-02-20,2026-12-07,128,43,True,True,2025.0
+9,La Araucanía,uva,Uva,kg,Frutas,2015-01-05,2026-08-03,347,33,False,True,2023.0
+9,La Araucanía,yoghurt,Yoghurt,kg,Lácteos - Huevos - Margarinas,2023-07-03,2026-12-07,180,52,True,True,2024.0
+9,La Araucanía,yoghurt_(vainilla_o_frutilla),Yoghurt (vainilla ó frutilla),kg,Lácteos - Huevos - Margarinas,2015-12-21,2023-06-26,393,0,False,True,2016.0
+9,La Araucanía,zanahoria,Zanahoria,kg,Hortalizas,2014-10-20,2026-12-07,634,52,True,True,2015.0
+9,La Araucanía,zapallo,Zapallo,kg,Hortalizas,2014-09-15,2026-12-07,639,52,True,True,2015.0
+9,La Araucanía,zapallo_italiano,Zapallo italiano,un,Hortalizas,2014-09-15,2026-12-07,639,52,True,True,2015.0
+10,Los Lagos,asado_de_tira,Asado de tira,kg,Carne bovina,2015-12-14,2026-12-07,571,50,True,True,2016.0
+10,Los Lagos,asado_carnicero,Asado carnicero,kg,Carne bovina,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,tomate,Tomate,kg,Hortalizas,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,palta,Palta,kg,Frutas,2014-08-18,2026-12-07,643,52,True,True,2015.0
+10,Los Lagos,limon,Limón,kg,Frutas,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,marraqueta,Marraqueta,kg,Pan,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,lechuga,Lechuga,un,Hortalizas,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,pepino,Pepino,un,Hortalizas,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,pimiento,Pimiento,un,Hortalizas,2014-08-11,2026-12-07,623,52,True,True,2015.0
+10,Los Lagos,manzana,Manzana,kg,Frutas,2014-08-11,2026-12-07,629,52,True,True,2015.0
+10,Los Lagos,platano,Plátano,kg,Frutas,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,naranja,Naranja,kg,Frutas,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,pera,Pera,kg,Frutas,2014-08-11,2026-12-07,620,52,True,True,2015.0
+10,Los Lagos,mandarina,Mandarina,kg,Frutas,2014-08-11,2026-12-07,423,42,True,True,2024.0
+10,Los Lagos,mantequilla,Mantequilla,kg,Lácteos - Huevos - Margarinas,2014-09-01,2026-12-07,639,50,True,True,2015.0
+10,Los Lagos,queso_gauda,Queso Gauda,kg,Lácteos - Huevos - Margarinas,2014-09-01,2026-12-07,639,50,True,True,2015.0
+10,Los Lagos,huevos,Huevos,un,Lácteos - Huevos - Margarinas,2014-09-01,2026-12-07,600,50,True,True,2015.0
+10,Los Lagos,leche_entera,Leche entera,l,Lácteos - Huevos - Margarinas,2014-09-01,2026-12-07,639,50,True,True,2015.0
+10,Los Lagos,abastero,Abastero,kg,Carne bovina,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,aceite_de_oliva,Aceite de oliva,l,Abarrotes y otros,2024-12-16,2026-12-07,102,50,True,True,2025.0
+10,Los Lagos,aceite_maravilla,Aceite maravilla,l,Abarrotes y otros,2014-09-01,2026-12-07,639,50,True,True,2015.0
+10,Los Lagos,aceite_vegetal,Aceite vegetal,l,Abarrotes y otros,2014-09-01,2026-12-07,639,50,True,True,2015.0
+10,Los Lagos,ajo,Ajo,un,Hortalizas,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,alcachofa,Alcachofa,un,Hortalizas,2014-09-29,2026-12-07,340,31,True,True,
+10,Los Lagos,apio,Apio,un,Hortalizas,2014-08-11,2026-12-07,637,52,True,True,2015.0
+10,Los Lagos,arroz_grano_ancho_grado_1,Arroz grano ancho grado 1,kg,Abarrotes y otros,2014-09-01,2026-12-07,639,50,True,True,2015.0
+10,Los Lagos,arroz_grano_ancho_grado_2,Arroz grano ancho grado 2,kg,Abarrotes y otros,2014-09-01,2026-12-07,639,50,True,True,2015.0
+10,Los Lagos,arroz_grano_largo_delgado_grado_2,Arroz grano largo delgado grado 2,kg,Abarrotes y otros,2014-09-01,2026-12-07,634,50,True,True,2015.0
+10,Los Lagos,arvejas_verdes_partidas,Arvejas verdes partidas,kg,Abarrotes y otros,2015-12-07,2026-12-07,552,50,True,True,2016.0
+10,Los Lagos,arveja_verde,Arveja Verde,kg,Hortalizas,2016-10-17,2025-02-17,56,0,False,True,
+10,Los Lagos,arandano_(blue),Arándano (blue),kg,Frutas,2018-12-31,2023-02-13,15,0,False,True,
+10,Los Lagos,asiento,Asiento,kg,Carne bovina,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,azucar,Azúcar,kg,Abarrotes y otros,2014-09-01,2026-12-07,632,50,True,True,2015.0
+10,Los Lagos,brocoli,Brócoli,un,Hortalizas,2014-08-11,2026-12-07,642,52,True,True,2015.0
+10,Los Lagos,cerdo_costillar,Cerdo Costillar,kg,Carne de Cerdo - Ave - Cordero,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,cerdo_lomo,Cerdo Lomo,kg,Carne de Cerdo - Ave - Cordero,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,cerdo_pulpa_c/hueso,Cerdo Pulpa c/hueso,kg,Carne de Cerdo - Ave - Cordero,2015-07-20,2026-12-07,595,52,True,True,2016.0
+10,Los Lagos,cerdo_pulpa_s/hueso,Cerdo Pulpa s/hueso,kg,Carne de Cerdo - Ave - Cordero,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,cereza,Cereza,kg,Frutas,2014-11-24,2026-12-07,150,13,True,True,
+10,Los Lagos,chirimoya,Chirimoya,kg,Frutas,2014-09-15,2026-12-07,120,18,True,True,
+10,Los Lagos,choclillo,Choclillo,kg,Carne bovina,2015-10-05,2026-12-07,583,51,True,True,2016.0
+10,Los Lagos,choclo,Choclo,un,Hortalizas,2014-08-18,2026-04-27,436,20,False,True,2015.0
+10,Los Lagos,chuleta_(centro),Chuleta (centro),kg,Carne de Cerdo - Ave - Cordero,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,chuleta_(parrillera),Chuleta (Parrillera),kg,Carne de Cerdo - Ave - Cordero,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,ciruela,Ciruela,kg,Frutas,2015-01-12,2026-12-07,222,24,True,True,
+10,Los Lagos,coliflor,Coliflor,un,Hortalizas,2014-08-11,2026-12-07,631,50,True,True,2015.0
+10,Los Lagos,cordero,Cordero,kg,Carne de Cerdo - Ave - Cordero,2016-12-26,2026-10-26,233,11,False,True,2017.0
+10,Los Lagos,damasco,Damasco,kg,Frutas,2014-12-01,2026-12-07,89,13,True,True,
+10,Los Lagos,durazno,Durazno,kg,Frutas,2014-12-01,2026-12-07,248,17,True,True,
+10,Los Lagos,espinaca,Espinaca,kg,Hortalizas,2014-08-18,2026-12-07,626,52,True,True,2015.0
+10,Los Lagos,esparragos,Espárragos,kg,Hortalizas,2018-12-10,2024-01-01,13,0,False,True,
+10,Los Lagos,estomaguillo_(tapabarriga),Estomaguillo (Tapabarriga),kg,Carne bovina,2015-10-12,2026-12-07,582,52,True,True,2016.0
+10,Los Lagos,filete,Filete,kg,Carne bovina,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,frutilla,Frutilla,kg,Frutas,2014-12-29,2026-12-07,75,3,True,True,
+10,Los Lagos,ganso,Ganso,kg,Carne bovina,2015-10-05,2026-12-07,584,52,True,True,2016.0
+10,Los Lagos,garbanzos_sin_piel,Garbanzos sin piel,kg,Abarrotes y otros,2014-09-01,2026-12-07,639,50,True,True,2015.0
+10,Los Lagos,haba,Haba,kg,Hortalizas,2015-11-02,2024-01-08,100,0,False,True,
+10,Los Lagos,hallulla_corriente,Hallulla corriente,kg,Pan,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,hallulla_especial,Hallulla especial,kg,Pan,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,hallulla_integral,Hallulla integral,kg,Pan,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,harina_con_polvos_de_hornear,Harina con polvos de hornear,kg,Abarrotes y otros,2014-09-01,2026-12-07,638,50,True,True,2015.0
+10,Los Lagos,harina_sin_polvos_de_hornear,Harina sin polvos de hornear,kg,Abarrotes y otros,2014-09-01,2026-12-07,636,50,True,True,2015.0
+10,Los Lagos,huachalomo,Huachalomo,kg,Carne bovina,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,huevo_blanco_extra_grande_(extra),Huevo blanco extra grande (extra),un,Lácteos - Huevos - Margarinas,2026-01-12,2026-12-07,43,43,True,True,2026.0
+10,Los Lagos,huevo_blanco_grande_(primera),Huevo blanco grande (primera),un,Lácteos - Huevos - Margarinas,2014-09-01,2026-12-07,626,50,True,True,2015.0
+10,Los Lagos,kiwi,Kiwi,kg,Frutas,2014-08-11,2026-12-07,441,34,True,True,2016.0
+10,Los Lagos,leche_en_polvo_descremada,Leche en Polvo Descremada,kg,Lácteos - Huevos - Margarinas,2014-09-01,2026-12-07,639,50,True,True,2015.0
+10,Los Lagos,leche_en_polvo_entera,Leche en Polvo Entera,kg,Lácteos - Huevos - Margarinas,2014-09-01,2026-12-07,639,50,True,True,2015.0
+10,Los Lagos,leche_fluida_descremada,Leche Fluida Descremada,l,Lácteos - Huevos - Margarinas,2014-09-01,2026-12-07,639,50,True,True,2015.0
+10,Los Lagos,lentejas_6_mm,Lentejas 6 mm,kg,Abarrotes y otros,2014-09-01,2026-12-07,617,50,True,True,2015.0
+10,Los Lagos,lomo_liso,Lomo Liso,kg,Carne bovina,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,lomo_vetado,Lomo Vetado,kg,Carne bovina,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,malaya,Malaya,kg,Carne bovina,2015-12-21,2026-12-07,372,49,True,True,2016.0
+10,Los Lagos,mango,Mango,kg,Frutas,2014-11-17,2026-12-07,617,52,True,True,2015.0
+10,Los Lagos,margarina,Margarina,kg,Lácteos - Huevos - Margarinas,2014-09-01,2026-12-07,639,50,True,True,2015.0
+10,Los Lagos,melon,Melón,un,Hortalizas,2015-01-05,2026-03-30,199,16,False,True,
+10,Los Lagos,miel,Miel,kg,Abarrotes y otros,2019-01-21,2026-12-07,410,50,True,True,2019.0
+10,Los Lagos,nectarin,Nectarín,kg,Frutas,2014-11-24,2026-12-07,252,20,True,True,
+10,Los Lagos,osobuco,Osobuco,kg,Carne bovina,2014-08-25,2026-12-07,539,50,True,True,2015.0
+10,Los Lagos,palanca,Palanca,kg,Carne bovina,2015-12-14,2026-12-07,507,52,True,True,2016.0
+10,Los Lagos,pan_amasado,Pan amasado,kg,Pan,2014-08-25,2026-12-07,642,52,True,True,2015.0
+10,Los Lagos,papa,Papa,kg,Hortalizas,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,pavo_osobuco,Pavo Osobuco,kg,Carne de Cerdo - Ave - Cordero,2015-12-14,2025-03-17,362,0,False,True,2016.0
+10,Los Lagos,pavo_pechuga_s/hueso,Pavo Pechuga s/hueso,kg,Carne de Cerdo - Ave - Cordero,2014-09-01,2020-01-13,53,0,False,True,
+10,Los Lagos,pavo_trutro_ala,Pavo Trutro Ala,kg,Carne de Cerdo - Ave - Cordero,2015-12-14,2026-09-07,501,11,False,True,2016.0
+10,Los Lagos,pavo_trutro_corto,Pavo Trutro Corto,kg,Carne de Cerdo - Ave - Cordero,2014-08-11,2025-03-24,540,0,False,True,2015.0
+10,Los Lagos,plateada,Plateada,kg,Carne bovina,2014-08-25,2026-12-07,641,52,True,True,2015.0
+10,Los Lagos,pollo_entero,Pollo Entero,kg,Carne de Cerdo - Ave - Cordero,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,pollo_ganso,Pollo Ganso,kg,Carne bovina,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,pollo_pechuga,Pollo Pechuga,kg,Carne de Cerdo - Ave - Cordero,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,pollo_pechuga_deshuesada,Pollo Pechuga Deshuesada,kg,Carne de Cerdo - Ave - Cordero,2015-08-03,2026-12-07,580,52,True,True,2016.0
+10,Los Lagos,pollo_trutro_entero,Pollo Trutro Entero,kg,Carne de Cerdo - Ave - Cordero,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,poroto_granado,Poroto granado,kg,Hortalizas,2014-12-15,2026-02-09,189,5,False,True,
+10,Los Lagos,poroto_hallado,Poroto Hallado,kg,Abarrotes y otros,2014-09-01,2026-12-07,615,50,True,True,2015.0
+10,Los Lagos,poroto_negro,Poroto Negro,kg,Abarrotes y otros,2015-12-14,2026-12-07,570,50,True,True,2016.0
+10,Los Lagos,poroto_tortola,Poroto Tórtola,kg,Abarrotes y otros,2014-09-01,2026-12-07,606,50,True,True,2015.0
+10,Los Lagos,poroto_verde,Poroto verde,kg,Hortalizas,2014-08-18,2026-08-31,511,19,False,True,2015.0
+10,Los Lagos,posta_negra,Posta Negra,kg,Carne bovina,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,posta_paleta,Posta Paleta,kg,Carne bovina,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,posta_rosada,Posta Rosada,kg,Carne bovina,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,punta_de_ganso,Punta de Ganso,kg,Carne bovina,2015-12-14,2026-12-07,529,52,True,True,2016.0
+10,Los Lagos,punta_paleta,Punta paleta,kg,Carne bovina,2015-10-05,2026-12-07,584,52,True,True,2016.0
+10,Los Lagos,punta_picana,Punta picana,kg,Carne bovina,2015-10-05,2026-12-07,553,52,True,True,2016.0
+10,Los Lagos,queso_chanco,Queso Chanco,kg,Lácteos - Huevos - Margarinas,2014-09-01,2026-12-07,623,41,True,True,2015.0
+10,Los Lagos,queso_mantecoso,Queso Mantecoso,kg,Lácteos - Huevos - Margarinas,2014-09-01,2026-12-07,639,50,True,True,2015.0
+10,Los Lagos,quinoa,Quinoa,kg,Abarrotes y otros,2019-01-21,2026-12-07,406,46,True,True,2019.0
+10,Los Lagos,repollo,Repollo,un,Hortalizas,2014-08-11,2026-12-07,638,52,True,True,2015.0
+10,Los Lagos,sandia,Sandia,un,Hortalizas,2015-01-05,2026-03-30,197,16,False,True,
+10,Los Lagos,sobrecostilla,Sobrecostilla,kg,Carne bovina,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,spaghetti_n°5,Spaghetti N°5,kg,Abarrotes y otros,2014-09-01,2026-12-07,639,50,True,True,2015.0
+10,Los Lagos,tapapecho,Tapapecho,kg,Carne bovina,2014-08-11,2026-12-07,644,52,True,True,2015.0
+10,Los Lagos,tuna,Tuna,kg,Frutas,2017-02-27,2026-10-12,84,14,False,True,
+10,Los Lagos,uva,Uva,kg,Frutas,2015-01-12,2026-06-22,304,25,False,True,
+10,Los Lagos,yoghurt,Yoghurt,kg,Lácteos - Huevos - Margarinas,2023-07-03,2026-12-07,178,50,True,True,2024.0
+10,Los Lagos,yoghurt_(vainilla_o_frutilla),Yoghurt (vainilla ó frutilla),kg,Lácteos - Huevos - Margarinas,2014-09-01,2023-06-26,461,0,False,True,2015.0
+10,Los Lagos,zanahoria,Zanahoria,kg,Hortalizas,2014-10-27,2026-12-07,633,52,True,True,2015.0
+10,Los Lagos,zapallo,Zapallo,kg,Hortalizas,2014-08-11,2026-12-07,643,52,True,True,2015.0
+10,Los Lagos,zapallo_italiano,Zapallo italiano,un,Hortalizas,2014-08-11,2026-12-07,644,52,True,True,2015.0
